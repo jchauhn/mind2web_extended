@@ -1,0 +1,3035 @@
+{
+  "model": "google/gemma-4-31b-it",
+  "shots": 0,
+  "split": "test_task",
+  "mode": "task",
+  "memory": "gt",
+  "n_tasks": 15,
+  "n_steps": 96,
+  "metrics": {
+    "task_completion_rate": 0.13333333333333333,
+    "element_acc": 0.6354166666666666,
+    "op_acc": 0.8020833333333334,
+    "value_acc": 0.96875,
+    "step_acc": 0.5729166666666666,
+    "parse_rate": 1.0
+  },
+  "tasks": [
+    {
+      "annotation_id": "691c18cc-b1ad-44e5-a506-584198162ae1",
+      "overall_goal": "add WWE superstar ALIYAH to your favorite by following her.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 6,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  MORE -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "617",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To add WWE superstar ALIYAH to favorites, I first need to find her profile. The current page is the home page of FOX Sports. I will use the search bar to find \"ALIYAH\".\n\nElement: 617, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  WWE WWE -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15364"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15271",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to follow WWE superstar ALIYAH. Looking at the current page, there is a search input field available. I should use this to search for \"ALIYAH\" to find her profile and then follow her.\n\nElement: 15271, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  SUPERSTARS -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22907"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22681",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to follow WWE superstar ALIYAH. Currently, the agent is on the WWE news page. To find a specific superstar like ALIYAH, the most efficient way is to use the search function. There is a search input field available in the HTML.\n\n1.  Locate the search input field: `backend_node_id=\"22681\"` with the placeholder \"Leagues, teams, players, shows, personalities...\".\n2.  Type \"ALIYAH\" into this field to search for her profile.\n\nElement: 22681, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[heading]  Aliyah -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "25735"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "25735",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to follow the WWE superstar ALIYAH. Looking at the current page HTML, I can see a list of WWE superstars. I need to find the link or element associated with \"Aliyah\" and click it to go to her profile page, where a \"Follow\" button should be available.\n\nIn the HTML, I find:\n`<a backend_node_id=\"25735\">`\n  `<img backend_node_id=\"24999\" alt=\"Aliyah\"/>`\n  `<h3 backend_node_id=\"25014\">`\n    `<text backend_node_id=\"25739\">Aliyah</text>`\n  `</h3>`\n`</a>`\n\nClicking this link will take me to Aliyah's page.\n\nElement: 25735, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[heading]  SOCIAL -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "33038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to follow the WWE superstar ALIYAH. Looking at the current page HTML, I can see a \"FOLLOW\" button associated with ALIYAH's profile.\n\n1.  The page is currently on ALIYAH's profile (as indicated by the heading and the image alt text).\n2.  There is a button with `backend_node_id=\"32999\"` and `aria_label=\"Follow Button\"` which contains the text \"FOLLOW\" (`backend_node_id=\"33002\"`).\n3.  Clicking this button will perform the action of following her.\n\nElement: 32999, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Follow Button -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK",
+            "[heading]  SOCIAL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "38655"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "38655",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to follow WWE superstar ALIYAH. Looking at the current page HTML, there is a \"FOLLOW\" button specifically associated with ALIYAH's profile section.\n\n1.  The element `backend_node_id=\"38655\"` is a button with `aria_label=\"Follow Button\"` and contains the text \"FOLLOW\" (node 39215).\n2.  This button is located within the profile header for ALIYAH (node 39197).\n\nTherefore, clicking this button will complete the task.\n\nElement: 38655, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "ed60077a-1853-4b0d-8174-b339d08de32e",
+      "overall_goal": "Search the latest story about NFL  and share it on facebook.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  National Football League NFL -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5406"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "5406",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To search for the latest story about the NFL, I should first navigate to the NFL section of the website. Looking at the HTML, there are several ways to do this, but the most direct way is to click on the NFL link in the \"Top Leagues\" section or the main navigation.\n\nElement: 5406, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[span]  Stories -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7997"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "8775",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find the latest story about the NFL, I should look for the most recent news item on the current NFL page. Looking at the \"EDITOR'S PICKS\" and other news sections, the story \"2023 NFL Draft prospect rankings: 100 best available players\" (backend_node_id 8775) is listed as \"1 HOUR AGO\", which is the most recent timestamp visible.\n\nElement: 8775, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[div]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15483"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15508",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to search for the latest story about the NFL and share it on Facebook. Looking at the current page, I am in the \"Stories\" section. I can see several stories listed. The most recent NFL story is \"2023 NFL Draft prospect rankings: 100 best available players\", which was posted \"1 hour ago\".\n\nTo complete the task, I first need to click on this story to open it.\n\nElement: 15508, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[img]  share on facebook -> HOVER",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK",
+            "[div]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26588"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32078",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to search for the latest NFL story and share it on Facebook. Looking at the current page, the main story displayed is about Women's College Basketball. However, there is a \"NEXT STORY\" section at the bottom that explicitly mentions an NFL story: \"2023 NFL Draft prospect rankings: 100 best available players\".\n\nTo proceed with the task, I first need to navigate to that NFL story.\n\nElement: 32078, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "961e4feb-2b5b-4372-a5db-c7d3222aac21",
+      "overall_goal": "Check the status of train S92 for any disruptions.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Planned Work -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "179"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "1152",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To check the status of train S92, I need to find the service status for rail. Looking at the current page, there is a \"Service Status\" section with tabs for \"Favorites\", \"Subway\", \"Bus\", and \"Rail\". I should click on the \"Rail\" tab to see the status of rail services.\n\nElement: 1152, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  Search Routes -> TYPE: S92",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3102"
+            ],
+            "operation": "TYPE",
+            "value": "S92"
+          },
+          "prediction": {
+            "element_id": "5761",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to check the status of train S92 for disruptions. I am currently on the \"Planned Service Changes\" page. I can see a search input for routes and a list of checkboxes for various transit options. Looking through the \"Staten Island Buses\" section, I find a checkbox for \"MTA:S92\".\n\nElement: 5761, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  S92 -> CLICK",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK",
+            "[searchbox]  Search Routes -> TYPE: S92"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10809"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "10809",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to check the status of train S92 for disruptions. The previous action was typing \"S92\" into the \"Search Routes\" input field. Looking at the current HTML, an autocomplete suggestion for \"S92\" has appeared as a list item. To proceed with the search for this specific route, the agent should click on the \"S92\" suggestion.\n\nElement: 10809, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "a2500e0b-9244-4f0e-b686-fa290c32b829",
+      "overall_goal": "Find the store location and hours of the closest Gamestop to zip code 90028 and set as home store",
+      "website": "gamestop",
+      "domain": "Shopping",
+      "total_steps": 4,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "396"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "727",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find the closest GameStop to zip code 90028, I need to navigate to the store locator page. Looking at the HTML, there is a \"Find a Store\" link in the header.\n\nElement: 727, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7642"
+            ],
+            "operation": "TYPE",
+            "value": "90028"
+          },
+          "prediction": {
+            "element_id": "7642",
+            "operation": "TYPE",
+            "value": "90028"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find the closest GameStop to zip code 90028, find its location and hours, and set it as the home store. \n\nLooking at the current page, the search results are for stores in Columbus, OH (e.g., Polaris Fashion Place Mall), which is not near zip code 90028 (Los Angeles, CA). The previous action seems to have clicked a store that was not the correct one for the target zip code.\n\nI need to enter the correct zip code \"90028\" into the search input field and perform the search.\n\n1. Locate the search input field for the store locator.\n2. Type \"90028\" into that field.\n3. Click the \"Search\" button.\n\nThe search input field has `backend_node_id=\"7642\"`.\n\nElement: 7642, Action: TYPE, Value: 90028",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  SEARCH -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19719"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "19719",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find the closest GameStop to zip code 90028, find its location and hours, and set it as the home store. \n\nLooking at the current page, the user has already typed \"90028\" into the search box, but the search has not been executed yet (the previous action was just typing). The current results shown on the page (e.g., Polaris Fashion Place Mall) are likely default or from a previous session, as they are in Columbus, OH, which is not near zip code 90028 (Los Angeles, CA).\n\nTherefore, the next step is to click the \"Search\" button to get the correct results for zip code 90028.\n\nElement: 19719, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  SET AS HOME STORE THE SUNSET AND ANDREWS CENTER - ... -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+            "[button]  SEARCH -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31807"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "31807",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find the closest GameStop to zip code 90028, find its location and hours, and set it as the home store. \n\nLooking at the search results:\n1. \"Polaris Fashion Place Mall\" is in Columbus, OH (not closest).\n2. \"Sunset and Andrews Center - GameStop\" is at 5533 W SUNSET BLVD, LOS ANGELES, CA 90028. This is the closest store as it is within the target zip code.\n3. Its hours are listed (e.g., Mon-Thu 12:00 PM - 9:00 PM, etc.).\n4. There is a \"Set as Home Store\" link for this specific location.\n\nThe next step is to set this store as the home store.\n\nElement: 31807, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "1a53fb39-4d08-4722-addd-f04b0025ef81",
+      "overall_goal": "Rent \" The Whale \" movie on demand with format \"high definition\".",
+      "website": "redbox",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  search movies & tv -> TYPE: The Whale",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To rent the movie \"The Whale\" on demand, I first need to find the movie. I can see \"The Whale\" listed under \"New Releases At The Kiosk\" (backend_node_id 693), but the task specifically asks for \"on demand\". I should use the search bar to find the on-demand version of the movie to ensure I can select the \"high definition\" format.\n\nElement: 140, Action: TYPE, Value: The Whale",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[option]  The Whale -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7022"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "7022",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to rent the movie \"The Whale\" on demand in high definition. The previous action was typing \"The Whale\" into the search box. Looking at the current HTML, a search suggestion for \"The Whale\" has appeared in a listbox. Clicking this suggestion is the most direct way to navigate to the movie's page.\n\nElement: 7022, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  select to rent on demand movie -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12569"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12569",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to rent the movie \"The Whale\" on demand in high definition. Looking at the current page, I can see a button for \"Rent On Demand\" with the `backend_node_id` 12569. Clicking this button is the next logical step to proceed with the rental process.\n\nElement: 12569, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[button]  Select to continue rent ondemand -> HOVER",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK",
+            "[button]  select to rent on demand movie -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "18358"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "18848",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to rent the movie \"The Whale\" in \"high definition\". Looking at the current page, the \"Rent On Demand\" process has been initiated, and the user is now presented with the \"What Format?\" section. There are two radio button options: \"High Definition\" and \"Standard Definition\". To proceed with the user's request, the \"High Definition\" option must be selected.\n\nThe radio button for \"High Definition\" has the `backend_node_id` 18848.\n\nElement: 18848, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Careers -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "83"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "1899",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To view the latest job openings, I need to navigate to the job listings page. The current page is the \"MBTA Careers\" landing page, and there is a clear link to \"View MBTA job openings\".\n\nElement: 1899, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  View MBTA job openings -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6886"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "6886",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To view the latest job openings, I need to navigate to the job listings page. On the current \"MBTA Careers\" page, there is a clear link for this purpose.\n\nElement: 6886, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]   Filter -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10868"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "10822",
+            "operation": "TYPE",
+            "value": "safety"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find the latest job openings in safety with a salary above 100k, I need to search for \"safety\" first to filter the list.\n\nElement: 10822, Action: TYPE, Value: safety",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  Filter by Department -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22777"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22777",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to view job openings in \"safety\" with a salary above 100k. The current page has a filter menu open. I need to filter by department (to find safety) and by salary.\n\nLooking at the filter options:\n- `backend_node_id=\"22777\"` is \"Filter by Department\".\n- `backend_node_id=\"22790\"` is \"Filter by Estimated Annual Salary\".\n\nI will start by filtering for the department.\n\nElement: 22777, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[span]  MBTA - Safety -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31893"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "31895",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view job openings in \"safety\" with a salary above 100k. The current page shows a \"Department\" filter open. I need to select the \"MBTA - Safety\" department from the list.\n\nLooking at the HTML, the checkbox for \"MBTA - Safety\" is within `backend_node_id=\"31889\"`. The actual input element is `backend_node_id=\"31895\"`.\n\nElement: 31895, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "37271"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "37910",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k per annum, check the details, and apply.\n\nLooking at the current page, the \"MBTA - Safety\" filter has already been applied, and 5 jobs are found.\nThe jobs listed are:\n1. Deputy Director of Commuter Rail Safety Data: $107,280.00 - $120,000.00 Annually (Above 100k)\n2. Safety Lead Investigator - Heavy Rail: $95,810.00 - $122,637.92 Annually (Can be above 100k)\n3. Safety Lead Investigator - Rail Vehicle Maintenance: $95,810.00 - $122,324.00 Annually (Can be above 100k)\n4. System Safety Analyst: $83,345.60 Annually (Below 100k)\n5. System Safety Analyst - Commuter Rail: $83,345.60 Annually (Below 100k)\n\nThe \"Deputy Director of Commuter Rail Safety Data\" is the most prominent one that is definitely above 100k. I will click on its title to view the details.\n\nElement: 37910, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[link]  Filter by Estimated Annual Salary -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48872"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "46076",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view job openings in safety with a salary above 100k. \nLooking at the current page, the \"MBTA - Safety\" department filter is already applied (as seen in the \"Filter\" section and the job list). \nThe job list shows several positions:\n1. Deputy Director of Commuter Rail Safety Data: $107,280.00 - $120,000.00 (Above 100k)\n2. Safety Lead Investigator - Heavy Rail: $95,810.00 - $122,637.92 (Can be above 100k)\n3. Safety Lead Investigator - Rail Vehicle Maintenance: $95,810.00 - $122,324.00 (Can be above 100k)\n4. System Safety Analyst: $83,345.60 (Below 100k)\n5. System Safety Analyst - Commuter Rail: $83,345.60 (Below 100k)\n\nThe task is to view the latest job openings with a salary above 100k, check details, and apply. The \"Deputy Director of Commuter Rail Safety Data\" clearly fits the criteria. I will click on its title to view the details.\n\nElement: 46076, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[span]  $100,000+ -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "56534"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "56536",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view job openings in safety with a salary above 100k. The current page shows the \"Estimated Annual Salary\" filter. I need to select the \"$100,000+\" option and then apply the filter.\n\n1.  Locate the radio button or label for \"$100,000+\".\n2.  The element with `backend_node_id=\"56536\"` is the radio input for \"$100,000+\".\n3.  After selecting it, I will need to click the \"Apply\" button (`backend_node_id=\"56552\"`).\n\nElement: 56536, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "60771"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "64145",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user has already filtered for \"MBTA - Safety\" and a salary of \"$100,000+\". The current page shows a filter menu is still open (the \"Estimated Annual Salary\" section). To see the results of these filters and view the job openings, the agent needs to apply the filters.\n\nLooking at the HTML, there is an \"Apply\" button within the salary filter section.\n\nElement: 64145, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Close -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "68095"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "68739",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k, check the details, and apply. \n\nLooking at the current page, the filters for \"MBTA - Safety\" and \"$100,000+\" have already been applied (as seen in the previous actions and the \"2 Filters applied\" text in the HTML). \n\nThe search results show 3 jobs:\n1. Deputy Director of Commuter Rail Safety Data ($107,280.00 - $120,000.00)\n2. Safety Lead Investigator - Heavy Rail ($95,810.00 - $122,637.92)\n3. Safety Lead Investigator - Rail Vehicle Maintenance ($95,810.00 - $122,324.00)\n\nThe task is to \"view the latest job openings... check the details, and apply.\" I should click on one of the job titles to view its details. I'll start with the first one.\n\nElement: 68739, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[link]   Sort -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "75866"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "75934",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k, check the details, and apply. \n\nLooking at the current page:\n1. Filters for \"MBTA - Safety\" and \"$100,000+\" have already been applied (as seen in the previous actions and the \"2 Filters applied\" text in the HTML).\n2. There are 3 jobs found.\n3. The first job is \"Deputy Director of Commuter Rail Safety Data\" with a salary of $107,280.00 - $120,000.00.\n4. To \"check the details\", I need to click on the job title.\n\nElement: 75934, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[span]  Posting Date, Newest to Oldest -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "85909"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "85911",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k, check the details, and apply. \n\nLooking at the previous actions, the user has already filtered by \"MBTA - Safety\" and \"$100,000+\". The current page shows 3 jobs found. The user just clicked \"Sort\", and a sort panel is currently open (backend_node_id=\"85845\"). To see the \"latest\" job openings, the user should sort by \"Posting Date, Newest to Oldest\".\n\n1.  The sort panel is open.\n2.  The option \"Posting Date, Newest to Oldest\" is available at `backend_node_id=\"85911\"` (the radio input) or `backend_node_id=\"85907\"` (the button wrapper).\n3.  After selecting the sort option, the user will need to click \"Apply\" (backend_node_id=\"86016\") to apply the sort.\n\nTherefore, the next step is to select the \"Posting Date, Newest to Oldest\" option.\n\nElement: 85911, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "90065"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "90065",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k, check the details, and apply. \n\nLooking at the current page:\n1. Filters for \"MBTA - Safety\" and \"$100,000+\" have already been applied (as seen in the previous actions and the \"2 Filters applied\" text in the HTML).\n2. The results are sorted by \"Posting Date, Newest to Oldest\".\n3. There are 3 jobs found.\n4. The latest job (first in the list) is \"Safety Lead Investigator - Heavy Rail\".\n5. To \"check the details\", I need to click on the job title.\n\nThe job title \"Safety Lead Investigator - Heavy Rail\" is a link with `backend_node_id=\"90065\"`.\n\nElement: 90065, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[button]  APPLY -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK",
+            "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "97486"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "101306",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to view the latest job openings in safety with a salary above 100k, check the details, and apply. \n\nLooking at the previous actions:\n- The user has already filtered by \"MBTA - Safety\" and salary \"$100,000+\".\n- The user sorted by \"Posting Date, Newest to Oldest\".\n- The user clicked on the first result: \"Safety Lead Investigator - Heavy Rail\".\n\nThe current page shows the details for \"Safety Lead Investigator - Heavy Rail\". The salary is listed as \"$95,810.00 - $122,637.92 Annually\", which fits the criteria (above 100k is possible).\n\nThe final step of the task is to \"apply\". There is an \"Apply\" button available in the job details flyout.\n\nElement: 101306, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "total_steps": 10,
+      "steps_correct": 4,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "86"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3513",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find tickets for the next Amy Grant concert, I need to navigate to her specific event page. Looking at the HTML, there are several ways to do this: a search bar, a \"Concerts\" dropdown menu, or a \"Featured Events\" list. The \"Featured Events\" list contains a direct link to \"Amy Grant\".\n\nStep-by-step:\n1. Locate the link for \"Amy Grant\" in the \"Featured Events\" section.\n2. Click the link to go to the Amy Grant tickets page.\n\nElement: 3513, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8723"
+            ],
+            "operation": "TYPE",
+            "value": "Amy Grant"
+          },
+          "prediction": {
+            "element_id": "8935",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find tickets for the next Amy Grant concert within a specific price range ($200-300). Looking at the current page, there are several ways to find Amy Grant. I can see \"Amy Grant\" listed under the \"Concerts\" dropdown menu and also in the \"Featured Events\" section. Clicking on the link for Amy Grant will likely lead to her concert listings where I can then filter by price.\n\nElement: 8935, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Amy Grant -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19609"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "19614",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user has already typed \"Amy Grant\" into the search box. The current HTML shows a dropdown suggestion for \"Amy Grant\" (backend_node_id 19609) and a \"Search\" button (backend_node_id 19614). To proceed to the tickets for Amy Grant, the most direct action is to click the search button or the specific suggestion.\n\nElement: 19614, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  TICKETS -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24270"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "24270",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find tickets for the next Amy Grant concert within a price range of $200-300. I am currently on the Amy Grant tickets page, which lists several upcoming events. The first event listed is on Wednesday, April 26th, at the Mark C. Smith Concert Hall at the Von Braun Center in Huntsville, AL. To find tickets and check their prices, I need to click on the \"Tickets\" link for this event.\n\nElement: 24270, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[p]  $76 - $2,538 -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26790"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "29227",
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find tickets between $200-300, I need to use the price range filter. Looking at the HTML, there are input fields for the price range under the \"Price Range\" section. The minimum price input currently has a value of \"76\" and the maximum price input has a value of \"2,538\". I will first type \"200\" into the minimum price input field.\n\nElement: 29227, Action: TYPE, Value: 200",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48604"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "48604",
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find tickets for the next Amy Grant concert within the price range of $200 to $300. Looking at the current page, the price range filter is open. I need to set the minimum price to 200 and the maximum price to 300.\n\n1.  The minimum price input field is `backend_node_id=\"48604\"`. I will type \"200\" into it.\n2.  The maximum price input field is `backend_node_id=\"51054\"`. I will type \"300\" into it.\n3.  Then I will click the \"Done\" button (`backend_node_id=\"51087\"`) to apply the filters.\n\nThe first step is to set the minimum price.\n\nElement: 48604, Action: TYPE, Value: 200",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> TYPE: 200",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "70420"
+            ],
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "prediction": {
+            "element_id": "70420",
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find tickets for the next Amy Grant concert within the price range of $200 to $300. Looking at the current page, a price filter menu is open. I need to set the minimum price to 200 and the maximum price to 300.\n\n1.  The minimum price input field is `backend_node_id=\"70420\"`.\n2.  The maximum price input field is `backend_node_id=\"72869\"`.\n\nThe first step is to type \"200\" into the minimum price field.\n\nElement: 70420, Action: TYPE, Value: 200",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "92242"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "92242",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find tickets for the next Amy Grant concert priced between $200 and $300. \nLooking at the previous actions, the user has already clicked on the price range and typed \"200\" into the minimum price input field. \nNow, the agent needs to set the maximum price to \"300\". \nIn the current HTML, the maximum price input field is `backend_node_id=\"92242\"`.\n\nElement: 92242, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[input]   -> TYPE: 300",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "108046"
+            ],
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "prediction": {
+            "element_id": "108046",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find tickets between $200 and $300. The previous action was typing \"200\" into the minimum price input. Now, the agent needs to set the maximum price to \"300\". Looking at the HTML, the maximum price input field is located at `backend_node_id=\"108046\"`.\n\nElement: 108046, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Done -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 300"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "117838"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "117838",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already entered the minimum price (200) and maximum price (300) in the price range filter. To apply these filters and see the resulting tickets, the \"Done\" button within the price filter section needs to be clicked.\n\nElement: 117838, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "8dcf6423-262a-439b-9ee7-279a920468fa",
+      "overall_goal": "Tell me more about the Adirondack route.",
+      "website": "amtrak",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  DESTINATIONS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "127"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "2851",
+            "operation": "TYPE",
+            "value": "Adirondack"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To find more information about the Adirondack route, I should use the search functionality provided on the page. There are several search inputs, but the one specifically for stations or routes is the most appropriate. I will type \"Adirondack\" into the route search input.\n\nElement: 2851, Action: TYPE, Value: Adirondack",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]   SEE ALL ROUTES  -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15688"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15614",
+            "operation": "TYPE",
+            "value": "Adirondack"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find more information about the \"Adirondack route\". Looking at the current page, there is a search input specifically for stations or routes within the Destinations menu. I can see an input field with the placeholder \"Enter a city or route name\" (backend_node_id=\"15614\"). I will type \"Adirondack\" into this field to search for the route.\n\nElement: 15614, Action: TYPE, Value: Adirondack",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]  View Details -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK",
+            "[link]   SEE ALL ROUTES  -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23854"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23854",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to know more about the Adirondack route. I have already navigated to the \"See all routes\" page. Looking at the current HTML, I can see a list of routes. I need to find the \"Adirondack\" route and click on its \"View Details\" link to get more information.\n\nThe Adirondack route is located in an article with `backend_node_id=\"28001\"`. Inside this article, there is a \"View Details\" link with `backend_node_id=\"23854\"`.\n\nElement: 23854, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "4357a1ab-c012-47bd-94a8-720150cb8775",
+      "overall_goal": "Add The Wire to the watchlist.",
+      "website": "tvguide",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "78"
+            ],
+            "operation": "TYPE",
+            "value": "The Wire"
+          },
+          "prediction": {
+            "element_id": "78",
+            "operation": "TYPE",
+            "value": "The Wire"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To add \"The Wire\" to the watchlist, I first need to find the show. I will use the search bar to search for \"The Wire\".\n\nElement: 78, Action: TYPE, Value: The Wire",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  The Wire -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23704"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23704",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already typed \"The Wire\" into the search box, and a dropdown list of results has appeared. To proceed with adding \"The Wire\" to the watchlist, the agent first needs to navigate to the show's specific page. The first result in the list is \"The Wire\".\n\nElement: 23704, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[span]  Watchlist -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+            "[div]  The Wire -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "51600"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "50672",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to add \"The Wire\" to their watchlist. Looking at the current page HTML, I can see a \"Watchlist\" element within the show's overview section.\n\n1.  The show \"The Wire\" is already selected (as per previous actions and the `<h1>` tag at `backend_node_id=\"51562\"`).\n2.  There is a \"Watchlist\" button/link located at `backend_node_id=\"50672\"` (inside `li` `backend_node_id=\"51600\"`).\n\nClicking this element should add the show to the watchlist.\n\nElement: 50672, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "c52fcdf7-1f23-4074-91bb-1a121af02a80",
+      "overall_goal": "Plan a trip to reach JFK airport from central park by 11am on April 12",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 8,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  From -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "218"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "218",
+            "operation": "TYPE",
+            "value": "Central Park"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "To plan a trip from Central Park to JFK airport, I need to use the \"Plan a Trip\" tool available on the page. I will start by entering the origin \"Central Park\" into the \"From\" input field.\n\nElement: 218, Action: TYPE, Value: Central Park",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  From -> TYPE: Central park",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6081"
+            ],
+            "operation": "TYPE",
+            "value": "Central park"
+          },
+          "prediction": {
+            "element_id": "6081",
+            "operation": "TYPE",
+            "value": "Central Park"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip from Central Park to JFK airport by 11am on April 12. The previous action was clicking the \"From\" field. I need to type \"Central Park\" into the origin search input.\n\nLooking at the HTML, the input field for the origin is `backend_node_id=\"6081\"`.\n\nElement: 6081, Action: TYPE, Value: Central Park",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  Central Park, New York, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "11954"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12565",
+            "operation": "TYPE",
+            "value": "JFK airport"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user has already typed \"Central park\" into the \"From\" field. The next step in planning the trip is to specify the destination. I need to enter \"JFK airport\" into the \"To\" input field.\n\nElement: 12565, Action: TYPE, Value: JFK airport",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[searchbox]  To -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "17820"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "17820",
+            "operation": "TYPE",
+            "value": "JFK airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to plan a trip from Central Park to JFK airport. The \"From\" field is already filled with \"Central Park, New York, NY, USA\". The next logical step is to enter the destination in the \"To\" field.\n\nLooking at the HTML, the \"To\" input field has `backend_node_id=\"17820\"`.\n\nElement: 17820, Action: TYPE, Value: JFK airport",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[searchbox]  To -> TYPE: JFK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23655"
+            ],
+            "operation": "TYPE",
+            "value": "JFK"
+          },
+          "prediction": {
+            "element_id": "23655",
+            "operation": "TYPE",
+            "value": "JFK airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to plan a trip from Central Park to JFK airport. The \"From\" field is already filled with \"Central Park, New York, NY, USA\". The next step is to enter the destination \"JFK airport\" into the \"To\" input field.\n\nElement: 23655, Action: TYPE, Value: JFK airport",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "29557"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "29557",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nThe \"From\" field is already set to \"Central Park, New York, NY, USA\".\nThe \"To\" field currently has \"JFK\" typed in, and a list of suggestions is visible. I should select the most appropriate destination from the list. \"JFK Airport (JFK), Queens, NY, USA\" is the best match.\n\nElement: 29557, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]  Leave now Change Time -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "35403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "36068",
+            "operation": "TYPE",
+            "value": "04/12/2023"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nThe \"From\" and \"To\" fields are already filled.\nNow I need to set the date to April 12 and the time to 11:00 AM.\nThe current date in the input field `36068` is \"04/06/2023\". I need to change this to \"04/12/2023\".\n\nElement: 36068, Action: TYPE, Value: 04/12/2023",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[radio]  Arrive by -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "41324"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "41324",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nLooking at the current page, the \"Change Time\" options are visible.\n1. The user wants to arrive *by* 11am, so I need to select the \"Arrive by\" radio button.\n2. The date needs to be set to April 12. The current date in the input is \"04/06/2023\".\n3. The time needs to be set to 11:00 AM.\n\nThe first step is to change the trip type from \"Leave at\" to \"Arrive by\".\n\nElement: 41324, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  04/06/2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "47780"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "47778",
+            "operation": "TYPE",
+            "value": "04/12/2023"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nLooking at the current state:\n- \"From\" is set to \"Central Park, New York, NY, USA\".\n- \"To\" is set to \"JFK Airport (JFK), Queens, NY, USA\".\n- \"Arrive by\" is selected.\n- The current date in the input field `backend_node_id=\"47778\"` is \"04/06/2023\". The user wants April 12.\n- The current hour in the select `backend_node_id=\"47107\"` is \"4\". The user wants 11am.\n- The current minute in the select `backend_node_id=\"47108\"` is \"24\". The user wants 11:00.\n- The current AM/PM in the select `backend_node_id=\"47109\"` is \"PM\". The user wants AM.\n\nThe next logical step is to change the date to April 12.\n\nElement: 47778, Action: TYPE, Value: 04/12/2023",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[link]  12, Wednesday April 2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "53956"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "53956",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12. \nLooking at the previous actions, the user has already set the origin to Central Park, the destination to JFK, and selected \"Arrive by\". \nThe last action was clicking the date button, and the calendar is now open. \nThe current date in the input is 04/06/2023. The target date is April 12.\nIn the HTML, the calendar table shows the date \"12\" for Wednesday, April 2023.\nThe element for the date \"12\" is `backend_node_id=\"53956\"` (the `td` element) or `backend_node_id=\"53232\"` (the `span` inside it). Usually, clicking the cell or the text works.\n\nElement: 53956, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[select]  1 -> SELECT: 11",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "59237"
+            ],
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "prediction": {
+            "element_id": "59237",
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nLooking at the current state:\n- From: Central Park, New York, NY, USA (Correct)\n- To: JFK Airport (JFK), Queens, NY, USA (Correct)\n- Arrive by: Selected (Correct)\n- Date: 4/12/2023 (Correct)\n- Time: Currently shows 4:24 PM (Incorrect, needs to be 11:00 AM)\n\nI need to change the hour to 11 and the period to AM.\nThe hour dropdown is `backend_node_id=\"59237\"`. I need to select \"11\".\nThe period dropdown is `backend_node_id=\"59239\"`. I need to select \"AM\".\n\nFirst, I will change the hour to 11.\n\nElement: 59237, Action: SELECT, Value: 11",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[select]  00 -> SELECT: 00",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "65149"
+            ],
+            "operation": "SELECT",
+            "value": "00"
+          },
+          "prediction": {
+            "element_id": "65149",
+            "operation": "SELECT",
+            "value": "00"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nLooking at the previous actions and the current HTML:\n1. Origin is set to \"Central Park, New York, NY, USA\".\n2. Destination is set to \"JFK Airport (JFK), Queens, NY, USA\".\n3. \"Arrive by\" is selected.\n4. Date is set to \"4/12/2023\".\n5. Hour is set to \"11\".\n6. The current minute is \"24\" (backend_node_id 65939 is selected) and the period is \"PM\" (backend_node_id 66051 is selected).\n7. The task specifies \"11am\".\n\nTherefore, the next steps are to change the minutes to \"00\" and the period to \"AM\".\nFirst, I will change the minutes to \"00\".\n\nElement: 65149, Action: SELECT, Value: 00",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[select]  AM -> SELECT: AM",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "71061"
+            ],
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "prediction": {
+            "element_id": "71061",
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip to JFK airport from Central Park by 11am on April 12.\nLooking at the previous actions:\n- Origin set to Central Park.\n- Destination set to JFK.\n- \"Arrive by\" selected.\n- Date set to April 12, 2023.\n- Hour set to 11.\n- Minutes set to 00.\n\nLooking at the current HTML, the time is currently set to \"11:00 PM\" (backend_node_id 71965 shows `value=\"11:00 PM\"` and the select for AM/PM (backend_node_id 71061) has \"PM\" selected). The task specifies 11am.\n\nTherefore, the next step is to change the AM/PM selector to \"AM\".\n\nElement: 71061, Action: SELECT, Value: AM",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[link]  Plan my Trip - Press enter key to submit the form ... -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00",
+            "[select]  AM -> SELECT: AM"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "76999"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "76999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already entered the origin (Central Park), destination (JFK Airport), and the desired arrival time (April 12 at 11:00 AM). The final step to complete the task is to submit the form to get the trip plan.\n\nElement: 76999, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "e39333ef-a5a5-4117-9af2-3bb243b364f2",
+      "overall_goal": "Find the movie Donnie Darko and show its complete cast.",
+      "website": "imdb",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To find the movie \"Donnie Darko\" and show its complete cast, the first step is to search for the movie using the search bar.\n\nElement: 140, Action: TYPE, Value: Donnie Darko",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "5302",
+              "5751"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "5302",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find the movie \"Donnie Darko\" and see its complete cast. The previous action was typing \"Donnie Darko\" into the search bar. Looking at the current HTML, a search suggestion dropdown has appeared. The first option in the list is the movie \"Donnie Darko\" (2001), which matches the user's request.\n\nElement: 5302, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  Top cast -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+            "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9478"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "8733",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to see the complete cast of the movie \"Donnie Darko\". I am currently on the movie's main page. I can see a \"Cast & crew\" button in the top navigation bar of the movie section, and also an \"All cast & crew\" link further down the page. Clicking either of these will lead to the complete cast list.\n\nElement: 8733, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "0572899e-7c07-4a2f-a77b-bba4f432a7ad",
+      "overall_goal": "find my trip with confirmation number SFTBAO including first and last name Joe Lukeman",
+      "website": "delta",
+      "domain": "Travel",
+      "total_steps": 7,
+      "steps_correct": 5,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[tab]  MY TRIPS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "136"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "136",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To find a trip, the user needs to navigate to the \"My Trips\" section of the website. Looking at the navigation menu, there is a link specifically for \"MY TRIPS\".\n\nElement: 136, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[combobox]  Find Your Trip By -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "2554"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "2573",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find a trip using a confirmation number and a name. Looking at the current page, there is a \"Find Your Trip\" form. The \"Confirmation Number\" option is already selected in the dropdown. I need to enter the confirmation number \"SFTBAO\", the first name \"Joe\", and the last name \"Lukeman\".\n\nThe first step is to enter the confirmation number into the corresponding input field.\n\nElement: 2573, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Confirmation Number -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4361"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "4564",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to find a trip using a confirmation number and a name. The \"Find Your Trip By\" dropdown is already set to \"Confirmation Number\" (as seen in the HTML `option_selected=\"true\"` for `backend_node_id=\"4537\"`). The next step is to enter the confirmation number \"SFTBAO\" into the corresponding input field.\n\nElement: 4564, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: SFTBAO",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6352"
+            ],
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "prediction": {
+            "element_id": "6352",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find a trip using a confirmation number and a name. The previous actions have already set the search option to \"Confirmation Number\". Now, I need to enter the confirmation number \"SFTBAO\" into the corresponding input field.\n\nLooking at the HTML, the input field for the confirmation number is:\n`<input backend_node_id=\"6352\" name=\"confirmationNo\" placeholder=\"ex. SFTORB\" type=\"text\"/>`\n\nElement: 6352, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: Joe",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8358"
+            ],
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "prediction": {
+            "element_id": "8358",
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find a trip using a confirmation number and the name \"Joe Lukeman\". \nThe confirmation number \"SFTBAO\" has already been entered into the confirmation number field (backend_node_id 8562). \nThe next step is to enter the first name \"Joe\" into the first name input field.\n\nLooking at the HTML:\n- First Name input field: `backend_node_id=\"8358\"`\n- Last Name input field: `backend_node_id=\"8575\"`\n\nThe next logical action is to type \"Joe\" into the first name field.\n\nElement: 8358, Action: TYPE, Value: Joe",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: Lukeman",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10361"
+            ],
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "prediction": {
+            "element_id": "10361",
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to find a trip using a confirmation number and the name \"Joe Lukeman\". \nLooking at the previous actions:\n1. \"MY TRIPS\" was clicked.\n2. \"Confirmation Number\" was selected as the search method.\n3. The confirmation number \"SFTBAO\" was typed into the confirmation number field (backend_node_id 10567).\n4. The first name \"Joe\" was typed into the first name field (backend_node_id 10576).\n\nThe next step is to enter the last name \"Lukeman\" into the last name field.\nLooking at the HTML, the last name input field is:\n`<input backend_node_id=\"10361\" name=\"lastName\" type=\"text\" placeholder=\"Last Name\"/>`\n\nElement: 10361, Action: TYPE, Value: Lukeman",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]   SUBMIT -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe",
+            "[input]   -> TYPE: Lukeman"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12355",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already entered the confirmation number, first name, and last name into the form. The final step to find the trip is to submit the form. Looking at the HTML, there is a submit button with `backend_node_id=\"12355\"`.\n\nElement: 12355, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "total_steps": 9,
+      "steps_correct": 9,
+      "task_complete": true,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[generic]  Profile menu -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "403",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To complete the task, I first need to access the user's profile. Looking at the HTML, there is a profile menu button in the navigation header.\n\nElement: 403, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Profile -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3889"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3889",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to update their profile with birthday, allergy, and bio information. The previous action was clicking the profile menu, and the current HTML shows the profile menu is open. The next logical step is to navigate to the \"Profile\" page to access these fields.\n\nElement: 3889, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6539"
+            ],
+            "operation": "SELECT",
+            "value": "January"
+          },
+          "prediction": {
+            "element_id": "6539",
+            "operation": "SELECT",
+            "value": "January"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To complete the task, I need to fill in the birthday, bio, and allergies. I will start by selecting the birth month.\n\n1.  **Birthday**: January 5, 1980.\n    *   Month: January (backend_node_id 6539)\n    *   Day: 05 (backend_node_id 7388)\n    *   Year: 1980 (backend_node_id 7459)\n2.  **Bio**: \"love ramen noodles\" (backend_node_id 7721)\n3.  **Allergies**: Dairy and Peanut.\n    *   All Dairy (backend_node_id 7727)\n    *   Peanuts (backend_node_id 7739)\n4.  **Save**: Click the Save button (backend_node_id 7798).\n\nThe first step is to select \"January\" from the month dropdown.\n\nElement: 6539, Action: SELECT, Value: January",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[combobox]  Day -> SELECT: 05",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9886"
+            ],
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "prediction": {
+            "element_id": "9886",
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add their birthday (January 5, 1980), allergies (dairy and peanut), and a bio (\"love ramen noodles\"). \nThe previous action was selecting \"January\" for the birthday month. \nThe next step is to select the day \"05\" from the birthday day dropdown.\n\nElement: 9886, Action: SELECT, Value: 05",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[combobox]  Year -> SELECT: 1980",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "13233"
+            ],
+            "operation": "SELECT",
+            "value": "1980"
+          },
+          "prediction": {
+            "element_id": "13233",
+            "operation": "SELECT",
+            "value": "1980"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add their birthday (January 5, 1980), allergies (dairy and peanut), and a bio (\"love ramen noodles\") to their profile. \n\nLooking at the previous actions, the month (January) and day (05) have already been selected. The next step for the birthday is to select the year 1980.\n\n1.  **Birthday Year**: The year dropdown is `backend_node_id=\"13233\"`. I need to select \"1980\".\n2.  **Bio**: The bio textarea is `backend_node_id=\"14415\"`. I will need to type \"love ramen noodles\" there.\n3.  **Allergies**: I need to click the checkboxes for \"All Dairy\" (`backend_node_id=\"14421\"`) and \"Peanuts\" (`backend_node_id=\"14433\"`).\n4.  **Save**: Finally, click the save button (`backend_node_id=\"14492\"`).\n\nThe immediate next action is to select the year 1980.\n\nElement: 13233, Action: SELECT, Value: 1980",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "16580"
+            ],
+            "operation": "TYPE",
+            "value": "Love Ramen Noodles"
+          },
+          "prediction": {
+            "element_id": "16580",
+            "operation": "TYPE",
+            "value": "love ramen noodles"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already set the birthday. The remaining tasks are to add \"dairy and peanut allergy\" in the allergies section, add \"love ramen noodles\" to the bio, and then save.\n\nLooking at the HTML:\n- The \"Short Bio\" textarea is `backend_node_id=\"16580\"`.\n- The \"All Dairy\" checkbox is `backend_node_id=\"17768\"`.\n- The \"Peanuts\" checkbox is `backend_node_id=\"17780\"`.\n- The \"Save\" button is `backend_node_id=\"17839\"`.\n\nI will start by typing the bio.\n\nElement: 16580, Action: TYPE, Value: love ramen noodles",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[checkbox]  All Dairy -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "21117"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "21117",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add \"dairy\" and \"peanut\" allergies to their profile. Looking at the HTML, there are checkboxes for allergies. \"All Dairy\" is at `backend_node_id=\"21117\"` and \"Peanuts\" is at `backend_node_id=\"21128\"`. I will first click on \"All Dairy\".\n\nElement: 21117, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[checkbox]  Peanuts -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24476"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "24476",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add their birthday (January 5, 1980), allergies (dairy and peanut), and a bio (\"love ramen noodles\"), and then save the profile.\n\nLooking at the previous actions:\n- Birthday has been set (January 5, 1980).\n- Bio has been set (\"Love Ramen Noodles\").\n- \"All Dairy\" allergy has been clicked.\n\nThe remaining tasks are:\n1. Add \"peanut allergy\".\n2. Save the profile.\n\nIn the current HTML, the \"Peanuts\" allergy checkbox is located at `backend_node_id=\"24476\"`.\n\nElement: 24476, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Save -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK",
+            "[checkbox]  Peanuts -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "27882"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "27882",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already entered their birthday (January 5, 1980), added \"Love Ramen Noodles\" to their bio, and selected the dairy and peanut allergies. The final step requested in the task is to save these changes. Looking at the HTML, there is a submit button with the text \"Save\".\n\nElement: 27882, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "7ac28815-ae2a-4eef-afed-d75ec2d11b2b",
+      "overall_goal": "Browse the used inventory of the Model Y with performance all-wheel drive.",
+      "website": "tesla",
+      "domain": "Shopping",
+      "total_steps": 3,
+      "steps_correct": 3,
+      "task_complete": true,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  View Inventory -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "89"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "89",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To browse the used inventory of the Model Y, I need to navigate to the Model Y inventory page. Looking at the current HTML, there are several \"View Inventory\" links associated with the Model Y section.\n\n1. The page is currently on a Model Y focused section (indicated by `h1` with text \"Model Y\" at `backend_node_id=\"3611\"`).\n2. There is a \"View Inventory\" link at `backend_node_id=\"89\"`.\n\nClicking this link should take me to the inventory page where I can then filter for \"performance all-wheel drive\".\n\nElement: 89, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[radio]  Used -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4621"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "4621",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To browse the used inventory of the Model Y with performance all-wheel drive, I need to apply the following filters:\n1.  **Inventory Type**: Change from \"New\" to \"Used\".\n2.  **Trim**: Select \"Performance All-Wheel Drive\".\n\nLooking at the HTML:\n- The \"Used\" radio button for Inventory Type is `backend_node_id=\"4621\"`.\n- The \"Performance All-Wheel Drive\" checkbox for Trim is `backend_node_id=\"5025\"`.\n\nI will start by selecting \"Used\".\n\nElement: 4621, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[checkbox]  Performance All-Wheel Drive -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK",
+            "[radio]  Used -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12038",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to browse the used inventory of the Model Y with \"performance all-wheel drive\". \nLooking at the current page:\n1. The \"Used\" inventory type is already selected (backend_node_id 12536).\n2. The \"Model Y\" model is already selected (backend_node_id 12524).\n3. There is a \"Trim\" filter section. Under \"Trim\", there is a checkbox for \"Performance All-Wheel Drive\" with `backend_node_id=\"12038\"`.\n\nTherefore, the next logical step is to click the \"Performance All-Wheel Drive\" checkbox to filter the results.\n\nElement: 12038, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "18fc60d7-aa69-4c07-9bf1-64543eae52c9",
+      "overall_goal": "Add a e-gift card to bag of $100 for recipient John and email address abc@test.com from buckeye.foobar@gmail.com with message gift card.",
+      "website": "underarmour",
+      "domain": "Shopping",
+      "total_steps": 9,
+      "steps_correct": 8,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Gift Cards -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "139"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "139",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To complete the task of adding an e-gift card, I first need to navigate to the Gift Cards section of the website. Looking at the footer of the current page, there is a link for \"Gift Cards\" under the \"Need Help?\" section.\n\nElement: 139, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  SHOP NOW -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "14065",
+              "8898"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "14065",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag. Looking at the current page, there are two \"SHOP NOW\" options: one for general \"UA Gift Cards\" and one specifically for \"UA eGift Cards\". Since the task specifies an \"e-gift card\", I should click the \"SHOP NOW\" link associated with \"UA eGift Cards\".\n\nElement: 14065, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[input]   -> TYPE: John",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15001"
+            ],
+            "operation": "TYPE",
+            "value": "John"
+          },
+          "prediction": {
+            "element_id": "15001",
+            "operation": "TYPE",
+            "value": "John"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag. I need to fill out the gift card form with the provided details:\n- Recipient's Name: John\n- Recipient's Email: abc@test.com\n- From: buckeye.foobar@gmail.com\n- Amount: 100\n- Message: gift card\n\nLooking at the HTML, the form `dwfrm_giftcards` has the following fields:\n- Recipient's Name: `backend_node_id=\"15001\"`\n- Recipient's Email: `backend_node_id=\"20752\"`\n- From: `backend_node_id=\"20764\"`\n- Amount: `backend_node_id=\"20781\"`\n- Message: `backend_node_id=\"20808\"`\n\nThe first step is to enter the recipient's name.\n\nElement: 15001, Action: TYPE, Value: John",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: abc@test.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "30831"
+            ],
+            "operation": "TYPE",
+            "value": "abc@test.com"
+          },
+          "prediction": {
+            "element_id": "30831",
+            "operation": "TYPE",
+            "value": "abc@test.com"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag.\nThe previous action was typing \"John\" into the Recipient's Name field.\nLooking at the current HTML, the next required fields are:\n1. Recipient's Email: `abc@test.com` (backend_node_id: 30831)\n2. From: `buckeye.foobar@gmail.com` (backend_node_id: 36594)\n3. Amount: `100` (backend_node_id: 36611)\n4. Message: `gift card` (backend_node_id: 36638)\n\nThe next logical step is to fill in the Recipient's Email.\n\nElement: 30831, Action: TYPE, Value: abc@test.com",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: buckeye.foobar@gmail.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "46658"
+            ],
+            "operation": "TYPE",
+            "value": "buckeye.foobar@gmail.com"
+          },
+          "prediction": {
+            "element_id": "46658",
+            "operation": "TYPE",
+            "value": "buckeye.foobar@gmail.com"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag.\nLooking at the current page:\n- Recipient's Name is already filled as \"John\" (backend_node_id 52398).\n- Recipient's Email is already filled as \"abc@test.com\" (backend_node_id 52410).\n- The \"From\" field (backend_node_id 46658) is empty. The task specifies it should be from \"buckeye.foobar@gmail.com\".\n- The \"Amount\" field (backend_node_id 52438) is empty. The task specifies $100.\n- The \"Message\" field (backend_node_id 52465) is empty. The task specifies \"gift card\".\n\nThe next logical step is to fill in the \"From\" field.\n\nElement: 46658, Action: TYPE, Value: buckeye.foobar@gmail.com",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: 100",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "62445"
+            ],
+            "operation": "TYPE",
+            "value": "100"
+          },
+          "prediction": {
+            "element_id": "62445",
+            "operation": "TYPE",
+            "value": "100"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag. Looking at the current page, the recipient's name, recipient's email, and sender's email have already been filled in. The next required fields are the amount and the message.\n\n1.  **Amount**: The task specifies $100. The input field for amount is `backend_node_id=\"62445\"`.\n2.  **Message**: The task specifies \"gift card\". The input field for the message is `backend_node_id=\"68252\"`.\n\nThe next logical step is to enter the amount.\n\nElement: 62445, Action: TYPE, Value: 100",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "78248"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "78248",
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag.\nLooking at the previous actions, the recipient's name (\"John\"), recipient's email (\"abc@test.com\"), sender's email (\"buckeye.foobar@gmail.com\"), and the amount (\"100\") have already been entered.\nThe remaining part of the task is to add the message \"gift card\" and then add the item to the bag.\n\nIn the current HTML, the \"Message\" input field has `backend_node_id=\"78248\"`.\nThe \"Add to Bag\" button has `backend_node_id=\"84069\"`.\n\nThe next step is to type the message \"gift card\" into the message input field.\n\nElement: 78248, Action: TYPE, Value: gift card",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> TYPE: gift card",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "94035"
+            ],
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "prediction": {
+            "element_id": "94035",
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to add a $100 e-gift card to the bag.\nLooking at the previous actions, the recipient's name (\"John\"), recipient's email (\"abc@test.com\"), sender's email (\"buckeye.foobar@gmail.com\"), and amount (\"100\") have already been entered.\nThe only remaining piece of information from the task is the message: \"gift card\".\nIn the current HTML, there is a message input field with `backend_node_id=\"94035\"`.\n\nTherefore, the next action is to type \"gift card\" into that input field.\n\nElement: 94035, Action: TYPE, Value: gift card",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Add to Bag -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: gift card"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "109831"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "109831",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has already filled in the recipient's name (\"John\"), recipient's email (\"abc@test.com\"), sender's email (\"buckeye.foobar@gmail.com\"), the amount (\"100\"), and the message (\"gift card\"). The final step to complete the task is to add the e-gift card to the bag.\n\nLooking at the HTML, there is a submit button within the gift card form with the text \"Add to Bag\".\n\nElement: 109831, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    }
+  ]
+}

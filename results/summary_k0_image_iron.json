@@ -1,0 +1,17 @@
+[
+  {
+    "n": 30,
+    "element_n": 1,
+    "element_acc": 0.03333333333333333,
+    "op_n": 25,
+    "op_acc": 0.8333333333333334,
+    "value_n": 26,
+    "value_acc": 0.8666666666666667,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 30,
+    "parse_rate": 1.0,
+    "model": "google/gemini-2.5-pro",
+    "shots": 0
+  }
+]

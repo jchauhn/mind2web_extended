@@ -1,0 +1,372 @@
+{
+  "model": "google/gemma-3-27b-it:free",
+  "shots": 0,
+  "split": "test_task",
+  "n": 10,
+  "metrics": {
+    "element_acc": 0.0,
+    "op_acc": 0.0,
+    "value_acc": 0.6,
+    "step_acc": 0.0,
+    "parse_rate": 0.0
+  },
+  "steps": [
+    {
+      "annotation_id": "a52fcf7a-50aa-4256-8796-654b3dc3adac",
+      "overall_goal": "Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",
+      "website": "sixflags",
+      "domain": "Travel",
+      "action_uid": "785f1d35-1819-4359-ab52-2fc28c38331a",
+      "step_index": 13,
+      "step_description": "[button]  Continue -> CLICK",
+      "prior_actions": [
+        "[button]  Browse the Parks Below -> CLICK",
+        "[span]  Great Escape -> CLICK",
+        "[button]  Go! -> CLICK",
+        "[link]  Tickets & Passes  -> CLICK",
+        "[link]  Tickets & Passes -> CLICK",
+        "[span]  Purchase Pass -> CLICK",
+        "[button]  Next -> CLICK",
+        "[input]   -> TYPE: Jame",
+        "[input]   -> TYPE: Jones",
+        "[input]   -> TYPE: jame_jones@hotmail.com",
+        "[input]   -> TYPE: 10005",
+        "[input]   -> TYPE: 35",
+        "[label]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "256458"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3",
+      "overall_goal": "Search for a paid fishing class event on chicago",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "ba977a13-3d28-4e66-8e82-bdcfa8139aae",
+      "step_index": 1,
+      "step_description": "[textbox]  Search events -> TYPE: fishing",
+      "prior_actions": [
+        "[div]  Search for events -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "2063"
+        ],
+        "operation": "TYPE",
+        "value": "fishing"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "91695df8-f256-47c9-8c37-06e8d0fc758f",
+      "overall_goal": "Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",
+      "website": "budget",
+      "domain": "Travel",
+      "action_uid": "80dbf05d-11da-46e9-aeb1-f86bc1aea411",
+      "step_index": 9,
+      "step_description": "[input]   -> TYPE: 100",
+      "prior_actions": [
+        "[button]  Reservations -> HOVER",
+        "[link]  Budget Truck -> CLICK",
+        "[textbox]  US City,State or Zip Code -> TYPE: 08817",
+        "[textbox]  mm/dd/yyyy -> CLICK",
+        "[link]  12 -> CLICK",
+        "[select]  Select Pick-up Time -> SELECT: 02:30 PM",
+        "[input]   -> CLICK",
+        "[button]  Find Your Truck -> CLICK",
+        "[button]  Select Truck -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "87879"
+        ],
+        "operation": "TYPE",
+        "value": "100"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "action_uid": "4488889e-52f7-4b33-ae25-9d99d67b299d",
+      "step_index": 7,
+      "step_description": "[span]  $100,000+ -> CLICK",
+      "prior_actions": [
+        "[link]  Careers -> CLICK",
+        "[link]  View MBTA job openings -> CLICK",
+        "[link]   Filter -> CLICK",
+        "[link]  Filter by Department -> CLICK",
+        "[span]  MBTA - Safety -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[link]  Filter by Estimated Annual Salary -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "56534"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "94f88670-09a4-4926-9353-f5eed2d81c01",
+      "overall_goal": "Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.",
+      "website": "booking",
+      "domain": "Travel",
+      "action_uid": "1e873414-f0c8-4abd-9440-f4a71725f757",
+      "step_index": 2,
+      "step_description": "[button]  Thu 1 Jun -> CLICK",
+      "prior_actions": [
+        "[textbox]  Where are you going? -> TYPE: seoul",
+        "[div]  Seoul -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "23370"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "f8c2907e-caea-49cc-abcc-14607b0922d8",
+      "step_index": 1,
+      "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8723"
+        ],
+        "operation": "TYPE",
+        "value": "Amy Grant"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "105d3ad2-9a1b-4eef-9215-30d432a47e73",
+      "overall_goal": "Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "2f388a6d-7dbb-485c-93fa-c929e19ea9a1",
+      "step_index": 2,
+      "step_description": "[div]  Chester -> CLICK",
+      "prior_actions": [
+        "[link]  Find your next event -> CLICK",
+        "[combobox]  autocomplete -> TYPE: Chester, UK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8743"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "1aeb6856-1aac-496b-a9f0-b562b171a594",
+      "step_index": 9,
+      "step_description": "[button]  Done -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK",
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+        "[option]  Amy Grant -> CLICK",
+        "[link]  TICKETS -> CLICK",
+        "[p]  $76 - $2,538 -> CLICK",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 200",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 300"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "117838"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "a29533ef-86ae-42fd-a7d2-a6a62ffe689d",
+      "overall_goal": "Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "action_uid": "0682bb45-82e3-4940-9358-91bccf791855",
+      "step_index": 1,
+      "step_description": "[link]  Projects -> CLICK",
+      "prior_actions": [
+        "[svg]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "5984"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "747ace4e-d903-4608-9cca-bc6f3fa28d99",
+      "step_index": 2,
+      "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK",
+        "[link]  Profile -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "6539"
+        ],
+        "operation": "SELECT",
+        "value": "January"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": null,
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "",
+      "error": "RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-27b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}"
+    }
+  ]
+}

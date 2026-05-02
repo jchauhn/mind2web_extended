@@ -1,0 +1,39 @@
+action_uid,annotation_id,website,domain,task,step_index,step_description,gt_element_ids,gt_op,gt_value,pred_element,pred_action,pred_value,element_ok,op_ok,value_ok,step_ok,parse_ok,error,raw_response
+785f1d35-1819-4359-ab52-2fc28c38331a,a52fcf7a-50aa-4256-8796-654b3dc3adac,sixflags,Travel,"Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",13,[button]  Continue -> CLICK,256458,CLICK,,,,,0,0,1,0,0,"RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}",
+ba977a13-3d28-4e66-8e82-bdcfa8139aae,4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3,eventbrite,Entertainment,Search for a paid fishing class event on chicago,1,[textbox]  Search events -> TYPE: fishing,2063,TYPE,fishing,2063,TYPE,fishing class,1,1,0,0,1,,"To search for a paid fishing class event in Chicago, I first need to enter the search query into the search bar and update the location.
+
+1.  **Search Query**: I will type ""fishing class"" into the search input field (element 2063).
+2.  **Location**: I will then need to change the location from ""Columbus"" to ""Chicago"" (element 3208).
+
+Starting with the search query:
+
+Element: 2063, Action: TYPE, Value: fishing class"
+80dbf05d-11da-46e9-aeb1-f86bc1aea411,91695df8-f256-47c9-8c37-06e8d0fc758f,budget,Travel,"Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",9,[input]   -> TYPE: 100,87879,TYPE,100,,,,0,0,0,0,0,"RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}",
+4488889e-52f7-4b33-ae25-9d99d67b299d,c094948f-afc6-415c-968a-9e105e2db118,mbta,Travel,"View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",7,"[span]  $100,000+ -> CLICK",56534,CLICK,,56536,CLICK,,0,1,1,0,1,,"The user wants to view job openings in safety with a salary above 100k. The previous action was to open the ""Filter by Estimated Annual Salary"" menu. Looking at the current screenshot, there is a checkbox for ""$100,000+ (3 Jobs)"".
+
+Element: 56536, Action: CLICK, Value: NULL"
+1e873414-f0c8-4abd-9440-f4a71725f757,94f88670-09a4-4926-9353-f5eed2d81c01,booking,Travel,Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.,2,[button]  Thu 1 Jun -> CLICK,23370,CLICK,,,,,0,0,1,0,0,"RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}",
+f8c2907e-caea-49cc-abcc-14607b0922d8,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,1,"[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",8723,TYPE,Amy Grant,11560,CLICK,,0,0,0,0,1,,"The user wants to find tickets for the next Amy Grant concert within a specific price range. Looking at the current page, there is a search bar at the top and a list of ""CONCERT TICKETS"" in the ""FEATURED EVENTS"" section. Amy Grant is listed in the concert tickets section.
+
+1.  **Identify the target**: Amy Grant is listed under ""CONCERT TICKETS"" at `backend_node_id` 11560.
+2.  **Action**: Clicking on ""Amy Grant"" will likely lead to the event page where tickets and prices can be filtered.
+
+Element: 11560, Action: CLICK, Value: NULL"
+2f388a6d-7dbb-485c-93fa-c929e19ea9a1,105d3ad2-9a1b-4eef-9215-30d432a47e73,eventbrite,Entertainment,"Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",2,[div]  Chester -> CLICK,8743,CLICK,,8760,CLICK,,0,1,1,0,1,,"The user has typed ""Chester, UK"" into the location autocomplete, but the page is currently showing events for ""Columbus"". To update the location to Chester, UK, the user needs to select the correct suggestion from the dropdown menu.
+
+Element: 8760, Action: CLICK, Value: NULL"
+1aeb6856-1aac-496b-a9f0-b562b171a594,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,9,[button]  Done -> CLICK,117838,CLICK,,,,,0,0,1,0,0,"RuntimeError: OpenRouter call failed after 8 retries: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3CDy0tOwcivb4dAXP7lNRfupKaq'}",
+0682bb45-82e3-4940-9358-91bccf791855,a29533ef-86ae-42fd-a7d2-a6a62ffe689d,new.mta.info,Travel,Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.,1,[link]  Projects -> CLICK,5984,CLICK,,6864,CLICK,,0,1,1,0,1,,"To find the report for the Jamaica Bus Depot expansion's final environmental impact statement, I need to navigate to the ""Projects"" or ""Transparency"" section of the MTA website. Looking at the sidebar, ""Projects"" is a direct link.
+
+Element: 6864, Action: CLICK, Value: NULL"
+747ace4e-d903-4608-9cca-bc6f3fa28d99,790ba0ec-4e7d-4df0-ac86-ea52b3a73532,resy,Travel,"Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",2,[combobox]  BIRTHDAY Month -> SELECT: January,6539,SELECT,January,6830,SELECT,January,0,1,1,0,1,,"The user wants to update their profile with a birthday (January 5, 1980), allergies (dairy and peanut), and a bio (""love ramen noodles"").
+
+Looking at the screenshot:
+1.  **Birthday**: There are dropdowns for Month (6830), Day (7344), and Year (7711).
+2.  **Bio**: There is a text area for the bio (7221).
+3.  **Allergies**: There are checkboxes/buttons for allergies. ""Dairy"" is 7727 and ""Peanuts"" is 7739.
+4.  **Save**: There is a save button (7798).
+
+The first step is to set the birthday month to January.
+
+Element: 6830, Action: SELECT, Value: January"

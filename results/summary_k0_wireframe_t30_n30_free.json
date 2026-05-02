@@ -1,0 +1,47 @@
+[
+  {
+    "n": 30,
+    "element_n": 4,
+    "element_acc": 0.13333333333333333,
+    "op_n": 22,
+    "op_acc": 0.7333333333333333,
+    "value_n": 26,
+    "value_acc": 0.8666666666666667,
+    "step_n": 2,
+    "step_acc": 0.06666666666666667,
+    "parse_n": 29,
+    "parse_rate": 0.9666666666666667,
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "shots": 0
+  },
+  {
+    "n": 30,
+    "element_n": 3,
+    "element_acc": 0.1,
+    "op_n": 14,
+    "op_acc": 0.4666666666666667,
+    "value_n": 24,
+    "value_acc": 0.8,
+    "step_n": 2,
+    "step_acc": 0.06666666666666667,
+    "parse_n": 16,
+    "parse_rate": 0.5333333333333333,
+    "model": "google/gemma-4-31b-it:free",
+    "shots": 0
+  },
+  {
+    "n": 30,
+    "element_n": 2,
+    "element_acc": 0.06666666666666667,
+    "op_n": 13,
+    "op_acc": 0.43333333333333335,
+    "value_n": 23,
+    "value_acc": 0.7666666666666667,
+    "step_n": 2,
+    "step_acc": 0.06666666666666667,
+    "parse_n": 28,
+    "parse_rate": 0.9333333333333333,
+    "model": "baidu/qianfan-ocr-fast:free",
+    "shots": 0
+  }
+]

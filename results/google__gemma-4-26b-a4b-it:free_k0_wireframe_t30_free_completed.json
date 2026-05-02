@@ -1,0 +1,372 @@
+{
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "shots": 0,
+  "split": "test_task",
+  "n": 10,
+  "metrics": {
+    "element_acc": 0.2,
+    "op_acc": 0.8,
+    "value_acc": 0.8,
+    "step_acc": 0.1,
+    "parse_rate": 1.0
+  },
+  "steps": [
+    {
+      "annotation_id": "a52fcf7a-50aa-4256-8796-654b3dc3adac",
+      "overall_goal": "Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",
+      "website": "sixflags",
+      "domain": "Travel",
+      "action_uid": "785f1d35-1819-4359-ab52-2fc28c38331a",
+      "step_index": 13,
+      "step_description": "[button]  Continue -> CLICK",
+      "prior_actions": [
+        "[button]  Browse the Parks Below -> CLICK",
+        "[span]  Great Escape -> CLICK",
+        "[button]  Go! -> CLICK",
+        "[link]  Tickets & Passes  -> CLICK",
+        "[link]  Tickets & Passes -> CLICK",
+        "[span]  Purchase Pass -> CLICK",
+        "[button]  Next -> CLICK",
+        "[input]   -> TYPE: Jame",
+        "[input]   -> TYPE: Jones",
+        "[input]   -> TYPE: jame_jones@hotmail.com",
+        "[input]   -> TYPE: 10005",
+        "[input]   -> TYPE: 35",
+        "[label]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "256458"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "256502",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user has provided personal information and is on the checkout page for a 2023 Diamond Pass. The next logical step is to proceed to the next stage of the purchase process.\n\nElement: 256502, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3",
+      "overall_goal": "Search for a paid fishing class event on chicago",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "ba977a13-3d28-4e66-8e82-bdcfa8139aae",
+      "step_index": 1,
+      "step_description": "[textbox]  Search events -> TYPE: fishing",
+      "prior_actions": [
+        "[div]  Search for events -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "2063"
+        ],
+        "operation": "TYPE",
+        "value": "fishing"
+      },
+      "prediction": {
+        "element_id": "2063",
+        "operation": "TYPE",
+        "value": "fishing class"
+      },
+      "evaluation": {
+        "element_correct": true,
+        "operation_correct": true,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to search for a paid fishing class event in Chicago.\nI have already clicked \"Search for events\".\nNow I need to:\n1. Type \"fishing class\" into the search bar.\n2. Type \"Chicago\" into the location bar.\n3. Click the search button.\n\nLooking at the current page:\n- The search bar (for keywords) is element 2063.\n- The location bar is element 3208.\n- The search button (arrow) is element 2894.\n\nI will start by typing the search term.\n\nElement: 2063, Action: TYPE, Value: fishing class",
+      "error": null
+    },
+    {
+      "annotation_id": "91695df8-f256-47c9-8c37-06e8d0fc758f",
+      "overall_goal": "Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",
+      "website": "budget",
+      "domain": "Travel",
+      "action_uid": "80dbf05d-11da-46e9-aeb1-f86bc1aea411",
+      "step_index": 9,
+      "step_description": "[input]   -> TYPE: 100",
+      "prior_actions": [
+        "[button]  Reservations -> HOVER",
+        "[link]  Budget Truck -> CLICK",
+        "[textbox]  US City,State or Zip Code -> TYPE: 08817",
+        "[textbox]  mm/dd/yyyy -> CLICK",
+        "[link]  12 -> CLICK",
+        "[select]  Select Pick-up Time -> SELECT: 02:30 PM",
+        "[input]   -> CLICK",
+        "[button]  Find Your Truck -> CLICK",
+        "[button]  Select Truck -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "87879"
+        ],
+        "operation": "TYPE",
+        "value": "100"
+      },
+      "prediction": {
+        "element_id": "88504",
+        "operation": "TYPE",
+        "value": "100"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to rent a truck with the lowest rent, 100 miles, and two dozen furniture pads.\nLooking at the current page:\n- A 12' Moving Truck is selected for $19.99 per day and $0.79 per mile.\n- There is a mileage estimator. I need to enter 100 miles.\n- The next step in the process is \"2 Find a location\", but I need to complete the current step's requirements (mileage and add-ons).\n- The task specifies \"two dozen furniture pads\". I should look for add-ons. The current step is \"1 Pick your truck\". The next step is \"2 Find a location\", then \"3 Choose add-ons\".\n- However, I first need to set the mileage to 100.\n\nThe mileage input field is at `88504`.\n\nWait, looking at the screenshot, the mileage input field is `88504`. Let's try to type 100 there.\n\nActually, I should check if there are other trucks available that might be cheaper, but the previous action was \"Select Truck\" which seems to have selected this one.\n\nLet's enter the mileage first.\n\nElement: 88504, Action: TYPE, Value: 100",
+      "error": null
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "action_uid": "4488889e-52f7-4b33-ae25-9d99d67b299d",
+      "step_index": 7,
+      "step_description": "[span]  $100,000+ -> CLICK",
+      "prior_actions": [
+        "[link]  Careers -> CLICK",
+        "[link]  View MBTA job openings -> CLICK",
+        "[link]   Filter -> CLICK",
+        "[link]  Filter by Department -> CLICK",
+        "[span]  MBTA - Safety -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[link]  Filter by Estimated Annual Salary -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "56534"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "56536",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to filter job openings by salary. I have already clicked on \"Filter by Estimated Annual Salary\". Now, a dropdown menu is visible. The task is to find jobs with a salary above 100k. Looking at the options in the dropdown:\n- $0+ (5 Jobs)\n- $20,000+ (5 Jobs)\n- $40,000+ (5 Jobs)\n- $60,000+ (5 Jobs)\n- $80,000+ (5 Jobs)\n- $100,000+ (3 Jobs)\n\nI should select \"$100,000+ (3 Jobs)\".\n\nElement: 56536, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "94f88670-09a4-4926-9353-f5eed2d81c01",
+      "overall_goal": "Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.",
+      "website": "booking",
+      "domain": "Travel",
+      "action_uid": "1e873414-f0c8-4abd-9440-f4a71725f757",
+      "step_index": 2,
+      "step_description": "[button]  Thu 1 Jun -> CLICK",
+      "prior_actions": [
+        "[textbox]  Where are you going? -> TYPE: seoul",
+        "[div]  Seoul -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "23370"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "23371",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to find a hotel in Seoul for 1 adult from April 10th to 12th with specific criteria: free wifi, no prepayment, and a review score of 7+.\n\nCurrently, the destination \"Seoul, South Korea\" is set.\nThe next step is to set the dates.\n\nLooking at the screenshot:\n- Destination: Seoul, South Korea (Element 23370)\n- Dates: Thu 1 Jun - Thu 8 Jun (Element 23371)\n- Guests: 2 adults - 0 children - 1 room (Element 23372)\n- Search button (Element 23373)\n\nI need to click on the date picker to change the dates to April 10th - 12th.\n\nElement: 23371, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "f8c2907e-caea-49cc-abcc-14607b0922d8",
+      "step_index": 1,
+      "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8723"
+        ],
+        "operation": "TYPE",
+        "value": "Amy Grant"
+      },
+      "prediction": {
+        "element_id": "10962",
+        "operation": "TYPE",
+        "value": "Amy Grant"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to find tickets for Amy Grant between $200-300. I have already clicked the search box in the previous step (though the screenshot shows the search box is still there, the action was recorded). Now I need to type \"Amy Grant\" into the search box.\n\nLooking at the screenshot, the search input field is located at the top center.\n\nElement: 10962, Action: TYPE, Value: Amy Grant",
+      "error": null
+    },
+    {
+      "annotation_id": "105d3ad2-9a1b-4eef-9215-30d432a47e73",
+      "overall_goal": "Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "2f388a6d-7dbb-485c-93fa-c929e19ea9a1",
+      "step_index": 2,
+      "step_description": "[div]  Chester -> CLICK",
+      "prior_actions": [
+        "[link]  Find your next event -> CLICK",
+        "[combobox]  autocomplete -> TYPE: Chester, UK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8743"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "8589",
+        "operation": "TYPE",
+        "value": "performing and visual arts"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to find performing and visual arts events in Chester, UK for this weekend.\nThe current page shows \"Popular in Columbus\" and \"This Weekend\" events, but they seem to be for Columbus, OH based on the location in the search bar and the event details.\nWait, looking at the search bar (element 8758), it says \"Chester, UK\". However, the results below are for Columbus.\nActually, looking at the screenshot, the location dropdown (8758) is open and shows \"Chester, UK\" selected.\nThe user's task is to find performing and visual arts events.\nI need to find a way to filter by category or search specifically for performing and visual arts.\nThere is no obvious category filter visible on the main page.\nLet's look at the search bar at the top (8589). I can type \"performing and visual arts\" there.\nAlternatively, I can try to find a \"Categories\" menu if it exists.\nLooking at the top, there's a search bar (8589).\nLet's try to search for the category directly in the search bar.\n\nWait, I should first check if I can filter the current view.\nThe current view is showing \"This Weekend\" (10163).\nI'll try to use the search bar to find the specific category.\n\nElement: 8589, Action: TYPE, Value: performing and visual arts",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "1aeb6856-1aac-496b-a9f0-b562b171a594",
+      "step_index": 9,
+      "step_description": "[button]  Done -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK",
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+        "[option]  Amy Grant -> CLICK",
+        "[link]  TICKETS -> CLICK",
+        "[p]  $76 - $2,538 -> CLICK",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 200",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 300"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "117838"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "117838",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": true,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": true
+      },
+      "raw_response": "The user has set the price range from $200 to $300. To apply this filter and see the relevant tickets, I need to click the \"Done\" button.\n\nElement: 117838, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "a29533ef-86ae-42fd-a7d2-a6a62ffe689d",
+      "overall_goal": "Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "action_uid": "0682bb45-82e3-4940-9358-91bccf791855",
+      "step_index": 1,
+      "step_description": "[link]  Projects -> CLICK",
+      "prior_actions": [
+        "[svg]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "5984"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "6834",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to find a specific report regarding the \"Jamaica Bus Depot expansion\" environmental impact statement. Looking at the current page, there is a \"Projects\" section in the sidebar and a \"Featured projects\" section on the main page. However, the most direct way to find specific documents or information about projects is often through a search or by navigating to a dedicated projects page.\n\nOn the left sidebar, there is a \"Projects\" link.\n\nElement: 6834, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "747ace4e-d903-4608-9cca-bc6f3fa28d99",
+      "step_index": 2,
+      "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK",
+        "[link]  Profile -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "6539"
+        ],
+        "operation": "SELECT",
+        "value": "January"
+      },
+      "prediction": {
+        "element_id": "6530",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to update their profile with a birthday, allergies, and a bio.\n\n1.  **Birthday**: January 5, 1980.\n    *   Month: Select \"January\" (Element 6530)\n    *   Day: Select \"5\" (Element 4654)\n    *   Year: Type \"1980\" (Element 7711)\n2.  **Allergies**: Dairy and peanut.\n    *   Click \"Dairy\" (Element 7727)\n    *   Click \"Peanuts\" (Element 7739)\n3.  **Bio**: \"love ramen noodles\"\n    *   Type \"love ramen noodles\" in the Bio field (Element 7721)\n4.  **Save**: Click \"Save\" (Element 7798)\n\nStarting with the birthday month.\n\nElement: 6530, Action: CLICK, Value: NULL",
+      "error": null
+    }
+  ]
+}

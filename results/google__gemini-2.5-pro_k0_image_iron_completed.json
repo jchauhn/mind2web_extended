@@ -1,0 +1,1155 @@
+{
+  "model": "google/gemini-2.5-pro",
+  "shots": 0,
+  "split": "test_task",
+  "n": 30,
+  "metrics": {
+    "element_acc": 0.03333333333333333,
+    "op_acc": 0.8333333333333334,
+    "value_acc": 0.8666666666666667,
+    "step_acc": 0.0,
+    "parse_rate": 1.0
+  },
+  "steps": [
+    {
+      "annotation_id": "91695df8-f256-47c9-8c37-06e8d0fc758f",
+      "overall_goal": "Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",
+      "website": "budget",
+      "domain": "Travel",
+      "action_uid": "80dbf05d-11da-46e9-aeb1-f86bc1aea411",
+      "step_index": 9,
+      "step_description": "[input]   -> TYPE: 100",
+      "prior_actions": [
+        "[button]  Reservations -> HOVER",
+        "[link]  Budget Truck -> CLICK",
+        "[textbox]  US City,State or Zip Code -> TYPE: 08817",
+        "[textbox]  mm/dd/yyyy -> CLICK",
+        "[link]  12 -> CLICK",
+        "[select]  Select Pick-up Time -> SELECT: 02:30 PM",
+        "[input]   -> CLICK",
+        "[button]  Find Your Truck -> CLICK",
+        "[button]  Select Truck -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "87879"
+        ],
+        "operation": "TYPE",
+        "value": "100"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "100",
+        "x": 410,
+        "y": 450
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to rent a truck and has already selected the truck type, date, and time. The current page asks for the estimated mileage for the trip. The task specifies that the trip will be 100 miles. Therefore, the next action is to enter \"100\" into the mileage input field.\n\n1.  **Identify the relevant UI element:** The page has a section called \"Mileage Estimator\" with an input field labeled \"miles\".\n2.  **Determine the action:** The task requires inputting text, so the action is `TYPE`.\n3.  **Determine the value:** The task specifies \"100 miles\", so the value to type is \"100\".\n4.  **Determine the coordinates:** The input field is located under the text \"Enter the number of miles for your trip to see the estimated rate.\" and to the left of the word \"miles\". I will estimate the center of this input box for the coordinates. The box is located at approximately X=410, Y=450.\n\nAction: TYPE, X: 410, Y: 450, Value: 100",
+      "error": null
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "action_uid": "4488889e-52f7-4b33-ae25-9d99d67b299d",
+      "step_index": 7,
+      "step_description": "[span]  $100,000+ -> CLICK",
+      "prior_actions": [
+        "[link]  Careers -> CLICK",
+        "[link]  View MBTA job openings -> CLICK",
+        "[link]   Filter -> CLICK",
+        "[link]  Filter by Department -> CLICK",
+        "[span]  MBTA - Safety -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[link]  Filter by Estimated Annual Salary -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "56534"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 818,
+        "y": 331
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 818, Y: 331, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3",
+      "overall_goal": "Search for a paid fishing class event on chicago",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "ba977a13-3d28-4e66-8e82-bdcfa8139aae",
+      "step_index": 1,
+      "step_description": "[textbox]  Search events -> TYPE: fishing",
+      "prior_actions": [
+        "[div]  Search for events -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "2063"
+        ],
+        "operation": "TYPE",
+        "value": "fishing"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "paid fishing class",
+        "x": 200,
+        "y": 70
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 200, Y: 70, Value: paid fishing class",
+      "error": null
+    },
+    {
+      "annotation_id": "a52fcf7a-50aa-4256-8796-654b3dc3adac",
+      "overall_goal": "Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",
+      "website": "sixflags",
+      "domain": "Travel",
+      "action_uid": "785f1d35-1819-4359-ab52-2fc28c38331a",
+      "step_index": 13,
+      "step_description": "[button]  Continue -> CLICK",
+      "prior_actions": [
+        "[button]  Browse the Parks Below -> CLICK",
+        "[span]  Great Escape -> CLICK",
+        "[button]  Go! -> CLICK",
+        "[link]  Tickets & Passes  -> CLICK",
+        "[link]  Tickets & Passes -> CLICK",
+        "[span]  Purchase Pass -> CLICK",
+        "[button]  Next -> CLICK",
+        "[input]   -> TYPE: Jame",
+        "[input]   -> TYPE: Jones",
+        "[input]   -> TYPE: jame_jones@hotmail.com",
+        "[input]   -> TYPE: 10005",
+        "[input]   -> TYPE: 35",
+        "[label]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "256458"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 805,
+        "y": 335
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 805, Y: 335, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "1aeb6856-1aac-496b-a9f0-b562b171a594",
+      "step_index": 9,
+      "step_description": "[button]  Done -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK",
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+        "[option]  Amy Grant -> CLICK",
+        "[link]  TICKETS -> CLICK",
+        "[p]  $76 - $2,538 -> CLICK",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 200",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 300"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "117838"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 825,
+        "y": 286
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 825, Y: 286, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "f8c2907e-caea-49cc-abcc-14607b0922d8",
+      "step_index": 1,
+      "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8723"
+        ],
+        "operation": "TYPE",
+        "value": "Amy Grant"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "Amy Grant",
+        "x": 450,
+        "y": 80
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 450, Y: 80, Value: Amy Grant",
+      "error": null
+    },
+    {
+      "annotation_id": "105d3ad2-9a1b-4eef-9215-30d432a47e73",
+      "overall_goal": "Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "2f388a6d-7dbb-485c-93fa-c929e19ea9a1",
+      "step_index": 2,
+      "step_description": "[div]  Chester -> CLICK",
+      "prior_actions": [
+        "[link]  Find your next event -> CLICK",
+        "[combobox]  autocomplete -> TYPE: Chester, UK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8743"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 192,
+        "y": 100
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 192, Y: 100, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "747ace4e-d903-4608-9cca-bc6f3fa28d99",
+      "step_index": 2,
+      "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK",
+        "[link]  Profile -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "6539"
+        ],
+        "operation": "SELECT",
+        "value": "January"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 405,
+        "y": 405
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 405, Y: 405, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "a29533ef-86ae-42fd-a7d2-a6a62ffe689d",
+      "overall_goal": "Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "action_uid": "0682bb45-82e3-4940-9358-91bccf791855",
+      "step_index": 1,
+      "step_description": "[link]  Projects -> CLICK",
+      "prior_actions": [
+        "[svg]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "5984"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 54,
+        "y": 426
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 54, Y: 426, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "94f88670-09a4-4926-9353-f5eed2d81c01",
+      "overall_goal": "Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.",
+      "website": "booking",
+      "domain": "Travel",
+      "action_uid": "1e873414-f0c8-4abd-9440-f4a71725f757",
+      "step_index": 2,
+      "step_description": "[button]  Thu 1 Jun -> CLICK",
+      "prior_actions": [
+        "[textbox]  Where are you going? -> TYPE: seoul",
+        "[div]  Seoul -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "23370"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 470,
+        "y": 95
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 470, Y: 95, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "a52fcf7a-50aa-4256-8796-654b3dc3adac",
+      "overall_goal": "Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",
+      "website": "sixflags",
+      "domain": "Travel",
+      "action_uid": "2a214570-f725-478e-b1c1-7c72b53df487",
+      "step_index": 15,
+      "step_description": "[button]  Continue -> CLICK",
+      "prior_actions": [
+        "[button]  Browse the Parks Below -> CLICK",
+        "[span]  Great Escape -> CLICK",
+        "[button]  Go! -> CLICK",
+        "[link]  Tickets & Passes  -> CLICK",
+        "[link]  Tickets & Passes -> CLICK",
+        "[span]  Purchase Pass -> CLICK",
+        "[button]  Next -> CLICK",
+        "[input]   -> TYPE: Jame",
+        "[input]   -> TYPE: Jones",
+        "[input]   -> TYPE: jame_jones@hotmail.com",
+        "[input]   -> TYPE: 10005",
+        "[input]   -> TYPE: 35",
+        "[label]   -> CLICK",
+        "[button]  Continue -> CLICK",
+        "[label]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "305341"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 826,
+        "y": 333
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 826, Y: 333, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "9223f1b4-43ad-4636-9541-99ff9e6ad918",
+      "overall_goal": "Browse the venues that are playing the Wicked show from Oct 5 to Oct 24 2023",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "c21aa18b-a3e6-44f9-a068-9169f5483c81",
+      "step_index": 9,
+      "step_description": "[input]   -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Wicked",
+        "[option]  Wicked -> CLICK",
+        "[button]  All dates -> CLICK",
+        "[textbox]  Select Date Range -> CLICK",
+        "[columnheader]   -> CLICK",
+        "[columnheader]   -> CLICK",
+        "[columnheader]   -> CLICK",
+        "[gridcell]  1 -> CLICK",
+        "[gridcell]  24 -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "97344"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 458,
+        "y": 128
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 458, Y: 128, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "479bced5-7c1a-4cd0-b65d-d98ee3924769",
+      "step_index": 0,
+      "step_description": "[generic]  Profile menu -> CLICK",
+      "prior_actions": [],
+      "ground_truth": {
+        "element_ids": [
+          "403"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 955,
+        "y": 20
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to add their birthday, allergies, and a bio to their profile. To do this, I first need to access the profile page. The standard way to do this on most websites is to click on the profile icon, which is usually located in the top-right corner of the page. I can see a profile icon in the top-right corner of the current screenshot. I will click on it to proceed.\n\nAction: CLICK, X: 955, Y: 20, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "5383c123-9677-4085-800f-8f74b83554d5",
+      "step_index": 5,
+      "step_description": "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK",
+        "[link]  Profile -> CLICK",
+        "[combobox]  BIRTHDAY Month -> SELECT: January",
+        "[combobox]  Day -> SELECT: 05",
+        "[combobox]  Year -> SELECT: 1980"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "16580"
+        ],
+        "operation": "TYPE",
+        "value": "Love Ramen Noodles"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 383,
+        "y": 542
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 383, Y: 542, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "8dcf6423-262a-439b-9ee7-279a920468fa",
+      "overall_goal": "Tell me more about the Adirondack route.",
+      "website": "amtrak",
+      "domain": "Travel",
+      "action_uid": "da8eff8e-1bb8-40ce-b226-2b4f45c8c5ee",
+      "step_index": 2,
+      "step_description": "[link]  View Details -> CLICK",
+      "prior_actions": [
+        "[button]  DESTINATIONS -> CLICK",
+        "[link]   SEE ALL ROUTES  -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "23854"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 498,
+        "y": 115
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 498, Y: 115, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "94f88670-09a4-4926-9353-f5eed2d81c01",
+      "overall_goal": "Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.",
+      "website": "booking",
+      "domain": "Travel",
+      "action_uid": "05c9f6e1-92c6-41ab-9b98-c37a0fc4c5a0",
+      "step_index": 16,
+      "step_description": "[link]  See availability -> CLICK",
+      "prior_actions": [
+        "[textbox]  Where are you going? -> TYPE: seoul",
+        "[div]  Seoul -> CLICK",
+        "[button]  Thu 1 Jun -> CLICK",
+        "[svg]   -> CLICK",
+        "[svg]   -> CLICK",
+        "[checkbox]  10 April 2023 -> CLICK",
+        "[checkbox]  12 April 2023 -> CLICK",
+        "[button]  2 adults · 0 children · 1 room -> CLICK",
+        "[svg]   -> CLICK",
+        "[button]  Done -> CLICK",
+        "[span]   -> CLICK",
+        "[button]  Search -> CLICK",
+        "[label]  Hotels -> CLICK",
+        "[span]   -> CLICK",
+        "[span]   -> CLICK",
+        "[span]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "215591"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 390,
+        "y": 295
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 390, Y: 295, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "4843ebbb-50e6-44cf-ad1a-3244ae3d402e",
+      "step_index": 7,
+      "step_description": "[input]   -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK",
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+        "[option]  Amy Grant -> CLICK",
+        "[link]  TICKETS -> CLICK",
+        "[p]  $76 - $2,538 -> CLICK",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 200"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "92242"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "300",
+        "x": 825,
+        "y": 233
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 825, Y: 233, Value: 300",
+      "error": null
+    },
+    {
+      "annotation_id": "4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3",
+      "overall_goal": "Search for a paid fishing class event on chicago",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "c184c76e-cea2-4485-b234-537d5fe23e71",
+      "step_index": 0,
+      "step_description": "[div]  Search for events -> CLICK",
+      "prior_actions": [],
+      "ground_truth": {
+        "element_ids": [
+          "350",
+          "362"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "fishing class",
+        "x": 315,
+        "y": 28
+      },
+      "evaluation": {
+        "element_correct": true,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 315, Y: 28, Value: fishing class",
+      "error": null
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "action_uid": "8538e479-4847-4097-b24b-b62624c29f27",
+      "step_index": 8,
+      "step_description": "[button]  Back To Filter Categories -> CLICK",
+      "prior_actions": [
+        "[link]  Careers -> CLICK",
+        "[link]  View MBTA job openings -> CLICK",
+        "[link]   Filter -> CLICK",
+        "[link]  Filter by Department -> CLICK",
+        "[span]  MBTA - Safety -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[link]  Filter by Estimated Annual Salary -> CLICK",
+        "[span]  $100,000+ -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "60771"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 975,
+        "y": 21
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 975, Y: 21, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "c4380ce9-af36-4025-936d-354bf768c8b9",
+      "overall_goal": "Look for a business class flight to Paris from Salt Lake City on June 2, with a return on June 7, and checkout",
+      "website": "jetblue",
+      "domain": "Travel",
+      "action_uid": "02c43e3f-3853-4c67-88c1-f3e8212d4a76",
+      "step_index": 5,
+      "step_description": "[button]  depart Friday, June 2, 2023 -> CLICK",
+      "prior_actions": [
+        "[textbox]  From -> TYPE: SALT LAKE CITY",
+        "[textbox]  To -> TYPE: PARIS",
+        "[div]  Paris -> CLICK",
+        "[polygon]   -> CLICK",
+        "[polygon]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "23382"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 610,
+        "y": 130
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 610, Y: 130, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "4fa7cab9-8448-4cdb-842f-dba109b3a13e",
+      "overall_goal": "Find a private room in New York for 1 April and checkout on 2 April for 2 adults",
+      "website": "airbnb",
+      "domain": "Travel",
+      "action_uid": "b1fc35d3-a1ec-4f1e-baf0-a27ee2e0fe99",
+      "step_index": 2,
+      "step_description": "[textbox]  Where -> TYPE: New York",
+      "prior_actions": [
+        "[button]  Location Anywhere -> CLICK",
+        "[textbox]  Where -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "19227"
+        ],
+        "operation": "TYPE",
+        "value": "New York"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "New York",
+        "x": 265,
+        "y": 49
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 265, Y: 49, Value: New York",
+      "error": null
+    },
+    {
+      "annotation_id": "91695df8-f256-47c9-8c37-06e8d0fc758f",
+      "overall_goal": "Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",
+      "website": "budget",
+      "domain": "Travel",
+      "action_uid": "c70a5d9b-8777-4ff7-a17d-1f76012e14ba",
+      "step_index": 2,
+      "step_description": "[textbox]  US City,State or Zip Code -> TYPE: 08817",
+      "prior_actions": [
+        "[button]  Reservations -> HOVER",
+        "[link]  Budget Truck -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "19433"
+        ],
+        "operation": "TYPE",
+        "value": "08817"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "08817",
+        "x": 220,
+        "y": 140
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 220, Y: 140, Value: 08817",
+      "error": null
+    },
+    {
+      "annotation_id": "b674adf9-8950-4d27-b888-b789ccd49479",
+      "overall_goal": "Look for an intern career within Newegg in City of Industry, California, USA, and bookmark it.",
+      "website": "newegg",
+      "domain": "Shopping",
+      "action_uid": "2b586b17-3cf1-4f01-9798-b597215a5598",
+      "step_index": 6,
+      "step_description": "[checkbox]  Interns (1)  -> CLICK",
+      "prior_actions": [
+        "[link]  Newegg Careers -> CLICK",
+        "[link]  SEE ALL JOB LISTINGS -> CLICK",
+        "[checkbox]  USA (35)  -> CLICK",
+        "[checkbox]  CA (34)  -> CLICK",
+        "[button]  SEE MORE CITY OPTIONS -> CLICK",
+        "[checkbox]  City Of Industry (33)  City Of Industry (33)  -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "43371"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 89,
+        "y": 798
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 89, Y: 798, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "2fa8bb1f-fa59-4fe6-aac2-1340ce6be393",
+      "step_index": 1,
+      "step_description": "[link]  Profile -> CLICK",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "3889"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 850,
+        "y": 183
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 850, Y: 183, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "b674adf9-8950-4d27-b888-b789ccd49479",
+      "overall_goal": "Look for an intern career within Newegg in City of Industry, California, USA, and bookmark it.",
+      "website": "newegg",
+      "domain": "Shopping",
+      "action_uid": "bdeed673-d1f2-405b-abc4-8d2f09914c72",
+      "step_index": 4,
+      "step_description": "[button]  SEE MORE CITY OPTIONS -> CLICK",
+      "prior_actions": [
+        "[link]  Newegg Careers -> CLICK",
+        "[link]  SEE ALL JOB LISTINGS -> CLICK",
+        "[checkbox]  USA (35)  -> CLICK",
+        "[checkbox]  CA (34)  -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "32543"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 510,
+        "y": 100
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 510, Y: 100, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "1a53fb39-4d08-4722-addd-f04b0025ef81",
+      "overall_goal": "Rent \" The Whale \" movie on demand with format \"high definition\".",
+      "website": "redbox",
+      "domain": "Entertainment",
+      "action_uid": "caa08a3b-af00-4b44-9f2a-d5bf9a0c1c32",
+      "step_index": 2,
+      "step_description": "[button]  select to rent on demand movie -> CLICK",
+      "prior_actions": [
+        "[searchbox]  search movies & tv -> TYPE: The Whale",
+        "[option]  The Whale -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "12569"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 170,
+        "y": 199
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 170, Y: 199, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "961e4feb-2b5b-4372-a5db-c7d3222aac21",
+      "overall_goal": "Check the status of train S92 for any disruptions.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "action_uid": "d930d55c-6f17-45be-8f59-db83ebdd5393",
+      "step_index": 1,
+      "step_description": "[searchbox]  Search Routes -> TYPE: S92",
+      "prior_actions": [
+        "[link]  Planned Work -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "3102"
+        ],
+        "operation": "TYPE",
+        "value": "S92"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "TYPE",
+        "value": "S92",
+        "x": 260,
+        "y": 134
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: TYPE, X: 260, Y: 134, Value: S92",
+      "error": null
+    },
+    {
+      "annotation_id": "1a53fb39-4d08-4722-addd-f04b0025ef81",
+      "overall_goal": "Rent \" The Whale \" movie on demand with format \"high definition\".",
+      "website": "redbox",
+      "domain": "Entertainment",
+      "action_uid": "8ae8bddf-6611-4d75-9349-2436c311ae86",
+      "step_index": 3,
+      "step_description": "[button]  Select to continue rent ondemand -> HOVER",
+      "prior_actions": [
+        "[searchbox]  search movies & tv -> TYPE: The Whale",
+        "[option]  The Whale -> CLICK",
+        "[button]  select to rent on demand movie -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "18358"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 822,
+        "y": 381
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 822, Y: 381, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "c52fcdf7-1f23-4074-91bb-1a121af02a80",
+      "overall_goal": "Plan a trip to reach JFK airport from central park by 11am on April 12",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "action_uid": "2c54cb02-2e79-4489-8773-3390776d51d8",
+      "step_index": 12,
+      "step_description": "[select]  AM -> SELECT: AM",
+      "prior_actions": [
+        "[searchbox]  From -> CLICK",
+        "[searchbox]  From -> TYPE: Central park",
+        "[listitem]  Central Park, New York, NY, USA -> CLICK",
+        "[searchbox]  To -> CLICK",
+        "[searchbox]  To -> TYPE: JFK",
+        "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+        "[button]  Leave now Change Time -> CLICK",
+        "[radio]  Arrive by -> CLICK",
+        "[button]  04/06/2023 -> CLICK",
+        "[link]  12, Wednesday April 2023 -> CLICK",
+        "[select]  1 -> SELECT: 11",
+        "[select]  00 -> SELECT: 00"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "71061"
+        ],
+        "operation": "SELECT",
+        "value": "AM"
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 250,
+        "y": 190
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 250, Y: 190, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "a5dd5729-415a-4fe2-a840-4935bf9428d4",
+      "overall_goal": "Browse spider-man toys for kids and sort by lowest price.",
+      "website": "kohls",
+      "domain": "Shopping",
+      "action_uid": "bdbf74ee-4f56-4942-a9ee-2f9892a17645",
+      "step_index": 4,
+      "step_description": "[link]  Sort by: Featured -> CLICK",
+      "prior_actions": [
+        "[textbox]  Search by keyword or web id -> TYPE: spider-man toy",
+        "[li]  spiderman toy -> CLICK",
+        "[div]  Age Range -> CLICK",
+        "[link]  Kids (21) -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "63144"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": null,
+        "operation": "CLICK",
+        "value": null,
+        "x": 880,
+        "y": 452
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Action: CLICK, X: 880, Y: 452, Value: NULL",
+      "error": null
+    }
+  ]
+}

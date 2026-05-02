@@ -1,0 +1,14 @@
+action_uid,annotation_id,website,domain,task,step_index,step_description,gt_element_ids,gt_op,gt_value,pred_element,pred_action,pred_value,element_ok,op_ok,value_ok,step_ok,parse_ok,error,raw_response
+ba977a13-3d28-4e66-8e82-bdcfa8139aae,4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3,eventbrite,Entertainment,Search for a paid fishing class event on chicago,1,[textbox]  Search events -> TYPE: fishing,2063,TYPE,fishing,6,TYPE,paid fishing class chicago,0,1,0,0,1,,"The user wants to search for a paid fishing class event in Chicago. The current page shows a search bar. I need to type the search query into the search input field.
+
+1. The search input field is labeled with `backend_node_id` 6.
+2. I will type ""paid fishing class chicago"" into this field.
+
+Element: 6, Action: TYPE, Value: paid fishing class chicago"
+785f1d35-1819-4359-ab52-2fc28c38331a,a52fcf7a-50aa-4256-8796-654b3dc3adac,sixflags,Travel,"Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",13,[button]  Continue -> CLICK,256458,CLICK,,71,CLICK,,0,1,1,0,1,,"The user wants to buy a diamond pass, add a meal dining plan, and select a flexible payment plan for Jame Jones. 
+
+Looking at the current screenshot, a modal is open for the user ""Jame Jones"". The user has already entered the personal details. Now, the user needs to proceed to the next step to select the pass type and add-ons.
+
+The ""Continue"" button (element 71) in the modal is the logical next step to move forward in the purchase process.
+
+Element: 71, Action: CLICK, Value: NULL"

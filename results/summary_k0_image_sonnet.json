@@ -1,0 +1,17 @@
+[
+  {
+    "n": 5,
+    "element_n": 0,
+    "element_acc": 0.0,
+    "op_n": 4,
+    "op_acc": 0.8,
+    "value_n": 3,
+    "value_acc": 0.6,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 5,
+    "parse_rate": 1.0,
+    "model": "anthropic/claude-sonnet-4.6",
+    "shots": 0
+  }
+]

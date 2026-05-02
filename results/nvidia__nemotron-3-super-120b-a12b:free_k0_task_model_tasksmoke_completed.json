@@ -1,0 +1,320 @@
+{
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "shots": 0,
+  "split": "test_task",
+  "mode": "task",
+  "memory": "model",
+  "n_tasks": 2,
+  "n_steps": 10,
+  "metrics": {
+    "task_completion_rate": 0.0,
+    "element_acc": 0.1,
+    "op_acc": 0.7,
+    "value_acc": 1.0,
+    "step_acc": 0.1,
+    "parse_rate": 0.9
+  },
+  "tasks": [
+    {
+      "annotation_id": "ed60077a-1853-4b0d-8174-b339d08de32e",
+      "overall_goal": "Search the latest story about NFL  and share it on facebook.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 0,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  National Football League NFL -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5406"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "618",
+            "operation": "TYPE",
+            "value": "NFL"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 618, Action: TYPE, Value: NFL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[span]  Stories -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=618] -> TYPE: NFL"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7997"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "8084",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 8084, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[div]   -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=618] -> TYPE: NFL",
+            "[element backend_node_id=8084] -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15483"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15508",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 15508, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[img]  share on facebook -> HOVER",
+          "prior_actions_used": [
+            "[element backend_node_id=618] -> TYPE: NFL",
+            "[element backend_node_id=8084] -> CLICK",
+            "[element backend_node_id=15508] -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26588"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32078",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "We need to find the latest story about NFL and share it on Facebook. The user has already typed \"NFL\" in a search box (element 618), clicked something (8084), then clicked something (15508). The current page shows a lot of content, but we need to locate the latest NFL story. Looking at the HTML, there is a section with stories. I see a headline: \"Caitlin Clarks triple-double helps send Iowa to the Final Four\" which is about women's college basketball, not NFL. There's also a \"NEXT STORY\" section with \"2023 NFL Draft prospect rankings: 100 best available players\". That seems like an NFL story. Let's examine that.\n\nIn the HTML, I see:\n\n<div backend_node_id=\"32068\">\n  <div backend_node_id=\"32069\">\n    <div backend_node_id=\"32070\">\n      <div backend_node_id=\"32071\">\n        <text backend_node_id=\"32072\">NEXT STORY</text>\n      </div>\n      <a backend_node_id=\"32074\">\n        <img backend_node_id=\"26596\" alt=\"Next Story Image: 2023 NFL Draft prospect rankings: 100 best available players\"/>\n      </a>\n      <a backend_node_id=\"32078\">\n        <text backend_node_id=\"32079\">2023 NFL Draft prospect rankings: 100 best available players</text>\n      </a>\n    </div>\n    ...\n\nSo the link to the NFL story is at backend_node_id=32078 (the <a> element containing the text). However, we need to click that to open the story, then share it on Facebook.\n\nBut the task says \"Search the latest story about NFL and share it on facebook.\" The user already searched for NFL (typed NFL, clicked search, clicked something). The current page might be the search results page. We need to find the latest NFL story among the results and share it.\n\nLooking at the page, there is a section with stories. I see a lot of sports teams and leagues, but not explicit story list. However, there is a \"Stories\" link in the navigation: earlier in the HTML, there is a list item with \"Stories\". Let's find that.\n\nIn the HTML, I see:\n\n<li backend_node_id=\"26931\">\n  <a backend_node_id=\"26932\">\n    <span backend_node_id=\"26937\">\n        <text backend_node_id=\"26938\">Stories</text>\n      </span>\n    </a>\n  </li>\n\nThat's a navigation item for Stories. Clicking that might take us to a stories page. But the user already clicked element 8084 and 15508 after typing NFL. We don't know what those clicks did. However, the current page shows a lot of content, including a headline about Caitlin Clark (women's basketball) and a \"NEXT STORY\" about NFL Draft. That suggests the current page might be a story page (maybe the women's basketball story) and the \"NEXT STORY\" is a recommendation.\n\nBut the task is to search for the latest NFL story and share it on Facebook. We might need to click the \"Stories\" navigation item, then find an NFL story, then share.\n\nAlternatively, maybe the search results are already shown, and we need to click on an NFL story from the results. Let's look for any elements that contain NFL story titles.\n\nScanning the HTML, I see many links with alt text and text for various teams, but not story headlines. There is a section with \"Top Leagues\" that includes NFL, but that's just a link to the league page.\n\nThere is also a \"Top Shows\" section.\n\nThe page seems to be a mix of navigation, sports leagues, shows, and then a main content area with the women's basketball story and a \"NEXT STORY\" about NFL Draft.\n\nPerhaps the latest NFL story is the \"2023 NFL Draft prospect rankings: 100 best available players\". That is likely an NFL story. To share it on Facebook, we need to click that story link, then find a Facebook share button on that story page.\n\nBut we are currently on a page that shows that story as a \"NEXT STORY\" link. Clicking that link (backend_node_id=32078) would take us to the NFL Draft story page.\n\nThen on that page, we would need to find a Facebook share button and click it.\n\nAlternatively, there might be a share button already visible for the NFL Draft story in the \"NEXT STORY\" section? I don't see a share button there; it's just a link.\n\nThus, the next action should be to click the link to the NFL story: backend_node_id=32078.\n\nLet's verify: The element is an <a> tag with backend_node_id=32078, containing the text \"2023 NFL Draft prospect rankings: 100 best available players\". That seems like a story link.\n\nAfter clicking that, we would be on the story page, and then we could share.\n\nBut the task says \"share it on facebook.\" So we need to eventually click a Facebook share button. However, we can only predict one next action. So we need to decide: is clicking the story link the correct next step, or should we look for a Facebook share button on the current page?\n\nLooking at the current page, there is a share section for the women's basketball story: I see a div with backend_node_id=\"26539\" that contains share options (facebook, twitter, etc.). That's for the current story (women's basketball). There's also another share section at backend_node_id=\"31932\" with buttons for sharing to Facebook, Twitter, etc. That also appears to be for the women's basketball story (since it's under the same article). There's an input with the URL of the women's basketball story.\n\nThus, the current page is displaying the women's basketball story, not an NFL story. The \"NEXT STORY\" is a suggestion for another story.\n\nTherefore, to get to an NFL story, we need to click the \"NEXT STORY\" link (or perhaps navigate to the Stories section and find an NFL story).\n\nGiven that the user searched for NFL, the search results might have been shown earlier, but the current page is not the search results; it's a story page. Maybe the clicks after typing NFL navigated to this story page? That seems unlikely because the story is about women's basketball.\n\nAlternatively, maybe the search for NFL returned no results or something, and the page defaulted to something else.\n\nNevertheless, the task is to search for the latest NFL story and share it on Facebook. We have already performed the search (typed NFL, clicked search, clicked something). The current page is what we have after those actions. We need to now find the latest NFL story on this page and share it.\n\nIf there is no NFL story visible, we might need to navigate to the Stories section or click a different link.\n\nLet's examine the navigation bar again. There is a \"Stories\" link (backend_node_id=26932). Clicking that might take us to a stories page where we can filter by NFL or see NFL stories.\n\nAlso, there is a \"Search\" link in the navigation (backend_node_id=26941) with a search button inside (backend_node_id=26610). But we already searched.\n\nPerhaps the best next step is to click the \"Stories\" navigation item to go to the stories page, then look for an NFL story.\n\nBut we need to pick one action. Let's see if there is any NFL story headline visible in the current page besides the \"NEXT STORY\". I don't see any.\n\nThere is a section with \"Top Leagues\" that includes NFL, but that's just a link to the league page, not a story.\n\nThus, I think clicking the \"Stories\" link (backend_node_id=26932) is a reasonable next step to get to a page where we can find NFL stories.\n\nAlternatively, maybe the \"NEXT STORY\" link is the latest NFL story, and we should click that.\n\nGiven that the \"NEXT STORY\" is explicitly about the NFL Draft, which is NFL-related, and it's likely a recent story, I think clicking that link is the most direct way to get to an NFL story.\n\nLet's check the backend_node_id for that link: it's 32078.\n\nThus, the next action should be to click element 32078.\n\nAfter that, we would be on the NFL story page, and then we could share.\n\nBut we need to output the action in the required format.\n\nSo: Element: 32078, Action: CLICK, Value: NULL\n\nLet's double-check if there is any other more obvious NFL story link.\n\nI also see in the \"Top Leagues\" section, there is an NFL link: <a backend_node_id=\"32589\"> with img alt=\"NFL\" and text \"NFL\". That's backend_node_id=32589. Clicking that would take us to the NFL league page, which might have stories. But the \"NEXT STORY\" link is more specific to a story.\n\nGiven the task says \"latest story\", the \"NEXT STORY\" seems like be",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "691c18cc-b1ad-44e5-a506-584198162ae1",
+      "overall_goal": "add WWE superstar ALIYAH to your favorite by following her.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 6,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  MORE -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "624",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 624, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  WWE WWE -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=624] -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15364"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15271",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 15271, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  SUPERSTARS -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=624] -> CLICK",
+            "[element backend_node_id=15271] -> TYPE: ALIYAH"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22907"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22679",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 22679, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[heading]  Aliyah -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=624] -> CLICK",
+            "[element backend_node_id=15271] -> TYPE: ALIYAH",
+            "[element backend_node_id=22679] -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "25735"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3",
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "We need to add WWE superstar ALIYAH to your favorite by following her. The previous actions: clicked something (backend_node_id=624), typed \"ALIYAH\" into element 15271, clicked element 22679. Likely that was a search flow: clicked search icon, typed ALIYAH, clicked search button or something. Now we are on a page showing results? The current HTML shows a WWE section with many superstars. I see an element for Aliyah: there's an <a> with backend_node_id=25735 containing an img alt=\"Aliyah\" and an h3 with text \"Aliyah\". That's likely the link to her profile. To follow her, we need to click a follow button on her card. Look within that <a> element: after the img and h3, is there a button? The HTML for that <a> is:\n\n<a backend_node_id=\"25735\">\n  <img backend_node_id=\"24999\" alt=\"Aliyah\"/>\n  <h3 backend_node_id=\"25014\">\n      <text backend_node_id=\"25739\">Aliyah</text>\n    </h3>\n</a>\n\nNo button inside. However, maybe the follow button is elsewhere on the page, like a generic \"Follow\" button near the top? There's a button with aria_label=\"Follow\" at backend_node_id=25012, and another at 25294, and another at 25307 with text \"Add now\". Those might be for following topics? But we need to follow Aliyah specifically.\n\nPerhaps after clicking her link, we go to her profile page where there is a follow button. But we haven't clicked her link yet. The previous actions: we typed ALIYAH and clicked search (maybe). Now we are on a search results page showing many wrestlers? Actually the HTML shows a big list of WWE superstars under a heading \"WWE SUPERSTARS\". That seems like the results page for searching \"ALIYAH\"? But the list includes many superstars, not just Aliyah. However, the list is alphabetical? It starts with AJ Styles, Adam Pearce, Akira Tozawa, Alba Fyre, Aleah James, Alexa Bliss, Alicia Taylor, Aliyah, etc. So indeed the list is showing all WWE superstars, and Aliyah is in the list. So we are on the WWE superstars page (maybe the default page). The search might have navigated to this page? Actually the search might have been for \"ALIYAH\" and the page shows all superstars (maybe the search didn't filter). But we see Aliyah in the list.\n\nThus to follow Aliyah, we need to click the follow button associated with her entry. Look at the structure: each superstar is an <a> element containing an <img> and an <h3>. There's no follow button inside. Perhaps the follow button is a sibling or parent? Let's examine the surrounding HTML for Aliyah's entry:\n\n<a backend_node_id=\"25735\">\n  <img backend_node_id=\"24999\" alt=\"Aliyah\"/>\n  <h3 backend_node_id=\"25014\">\n      <text backend_node_id=\"25739\">Aliyah</text>\n    </h3>\n</a>\n\nIt's directly inside a div backend_node_id=\"25685\"? Actually looking at the hierarchy:\n\n<div backend_node_id=\"25682\">\n  <div backend_node_id=\"25684\">\n    <div backend_node_id=\"25685\">\n      <div backend_node_id=\"25686\"> ... (first superstar AJ Styles)\n      </div>\n      <div backend_node_id=\"25693\"> ... (Adam Pearce)\n      </div>\n      ... each superstar is a div backend_node_id=\"25686\", \"25693\", \"25700\", etc.\n\nLet's see: after the div for Alicia Taylor (backend_node_id=\"25728\"), we have:\n\n<a backend_node_id=\"25735\">\n  <img backend_node_id=\"24999\" alt=\"Aliyah\"/>\n  <h3 backend_node_id=\"25014\">\n      <text backend_node_id=\"25739\">Aliyah</text>\n    </h3>\n</a>\n\nThat is inside a div? Let's look at the snippet:\n\n                        <a backend_node_id=\"25728\">\n                          <img backend_node_id=\"24997\" alt=\"Alicia Taylor\"/>\n                          <h3 backend_node_id=\"25732\">\n                              <text backend_node_id=\"25733\">Alicia Taylor</text>\n                            </h3>\n                        </a>\n                        <a backend_node_id=\"25735\">\n                          <img backend_node_id=\"24999\" alt=\"Aliyah\"/>\n                          <h3 backend_node_id=\"25014\">\n                              <text backend_node_id=\"25739\">Aliyah</text>\n                            </h3>\n                        </a>\n                        <a backend_node_id=\"25741\">\n                          <img backend_node_id=\"25001\" alt=\"Amari Miller\"/>\n                          <h3 backend_node_id=\"25745\">\n                              <text backend_node_id=\"25746\">Amari Miller</text>\n                            </h3>\n                          </a>\n\nThese are likely each wrapped in a div? Actually looking at the HTML, each superstar seems to be inside a <div backend_node_id=\"...\"> that contains the <a>. For example, for AJ Styles:\n\n<div backend_node_id=\"25686\">\n  <a backend_node_id=\"25686\">\n    <img backend_node_id=\"24984\" alt=\"AJ Styles\"/>\n    <h3 backend_node_id=\"25690\">\n        <text backend_node_id=\"25691\">AJ Styles</text>\n      </h3>\n  </a>\n</div>\n\nWait, the a's backend_node_id matches the div? Actually the div backend_node_id=\"25686\" contains an a backend_node_id=\"25686\"? That seems odd; maybe the HTML is malformed in the representation. But likely each superstar is in a div with its own backend_node_id, and inside that div is an a element (maybe with same id? but that can't be). However, we can see pattern: after the div for Alicia Taylor (backend_node_id=\"25728\"? Actually let's find Alicia Taylor's div: earlier we saw:\n\n<a backend_node_id=\"25728\">\n  <img backend_node_id=\"24997\" alt=\"Alicia Taylor\"/>\n  <h3 backend_node_id=\"25732\">\n      <text backend_node_id=\"25733\">Alicia Taylor</text>\n    </h3>\n</a>\n\nThat a is likely inside a div. Let's look at the lines before Alicia Taylor:\n\n                        <a backend_node_id=\"25721\">\n                          <img backend_node_id=\"24995\" alt=\"Alexa Bliss\"/>\n                          <h3 backend_node_id=\"25725\">\n                              <text backend_node_id=\"25726\">Alexa Bliss</text>\n                            </h3>\n                        </a>\n                        <a backend_node_id=\"25728\">\n                          <img backend_node_id=\"24997\" alt=\"Alicia Taylor\"/>\n                          <h3 backend_node_id=\"25732\">\n                              <text backend_node_id=\"25733\">Alicia Taylor</text>\n                            </h3>\n                        </a>\n\nThus each a is directly under the div backend_node_id=\"25685\"? Actually the parent div backend_node_id=\"25685\" contains many a elements as children, each representing a superstar. So the structure is:\n\n<div backend_node_id=\"25685\">\n  <a backend_node_id=\"25686\"> ... </a>\n  <a backend_node_id=\"25693\"> ... </a>\n  ...\n  <a backend_node_id=\"25735\"> ... </a>   (Aliyah)\n  ...\n</div\n\nThus to follow Aliyah, we need to find a follow button associated with her entry. Perhaps there is a button that appears when you hover? But not in the HTML. Maybe the follow button is the same as the generic \"Follow\" buttons at the top? But those are for following categories like \"WWE\" etc.\n\nAlternatively, maybe the follow action is done by clicking the superstar's name or image, which then leads to a page where there is a follow button. That seems plausible: you click on Aliyah's link to go to her profile, then follow her there.\n\nThus the next action should be to click on Aliyah's link (the a element with backend_node_id=25735). Then on her profile page, we can click a follow button.\n\nBut we need to predict the single next action. The task: \"add WWE superstar ALIYAH to your favorite by following her.\" So we need to follow her. The immediate next step could be to click her profile link.\n\nLet's see if there is any follow button already visible for her in the current HTML. I don't see any button with aria like",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[heading]  SOCIAL -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=624] -> CLICK",
+            "[element backend_node_id=15271] -> TYPE: ALIYAH",
+            "[element backend_node_id=22679] -> CLICK",
+            "PARSE_ERROR (model output could not be parsed)"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "33038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 32999, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Follow Button -> CLICK",
+          "prior_actions_used": [
+            "[element backend_node_id=624] -> CLICK",
+            "[element backend_node_id=15271] -> TYPE: ALIYAH",
+            "[element backend_node_id=22679] -> CLICK",
+            "PARSE_ERROR (model output could not be parsed)",
+            "[element backend_node_id=32999] -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "38655"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "38655",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 38655, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    }
+  ]
+}

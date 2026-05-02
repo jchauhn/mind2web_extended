@@ -1,0 +1,46 @@
+action_uid,annotation_id,website,domain,task,step_index,step_description,gt_element_ids,gt_op,gt_value,pred_element,pred_action,pred_value,element_ok,op_ok,value_ok,step_ok,parse_ok,error,raw_response
+ba977a13-3d28-4e66-8e82-bdcfa8139aae,4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3,eventbrite,Entertainment,Search for a paid fishing class event on chicago,1,[textbox]  Search events -> TYPE: fishing,2063,TYPE,fishing,3208,CLICK,,0,0,0,0,1,,"Looking at the current page, I can see a search interface with a location field currently set to ""Columbus"". Since the task is to search for a paid fishing class event in Chicago, I need to first change the location from Columbus to Chicago.
+
+The logical next action is to click on the location input field (showing ""Columbus"") so I can clear it and enter ""Chicago"" instead. This is the first step in setting up the search parameters correctly.
+
+Element: 3208, Action: CLICK, Value: NULL"
+80dbf05d-11da-46e9-aeb1-f86bc1aea411,91695df8-f256-47c9-8c37-06e8d0fc758f,budget,Travel,"Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",9,[input]   -> TYPE: 100,87879,TYPE,100,87879,TYPE,100,1,1,1,1,1,,"Looking at the current page, I can see we're on the truck selection page where we need to enter the mileage for the trip. The task specifies 100 miles, and I can see there's a mileage estimator section with an empty text field (labeled 87879) where we need to enter the number of miles.
+
+The previous actions show we've already selected the truck, and now we need to enter the mileage to see the estimated rate before continuing to location selection.
+
+Element: 87879, Action: TYPE, Value: 100"
+4488889e-52f7-4b33-ae25-9d99d67b299d,c094948f-afc6-415c-968a-9e105e2db118,mbta,Travel,"View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",7,"[span]  $100,000+ -> CLICK",56534,CLICK,,56536,CLICK,,0,1,1,0,1,,"Looking at the current state, I can see the ""Estimated Annual Salary"" filter panel is now open on the right side. I can see various salary range options including ""$100,000+ (3 Jobs)"" which is exactly what I need to filter for jobs with salaries above 100k per annum.
+
+The logical next action is to click on the ""$100,000+ (3 Jobs)"" option to apply this salary filter. This will show only the safety department jobs that pay over $100,000 annually.
+
+Element: 56536, Action: CLICK, Value: NULL"
+785f1d35-1819-4359-ab52-2fc28c38331a,a52fcf7a-50aa-4256-8796-654b3dc3adac,sixflags,Travel,"Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",13,[button]  Continue -> CLICK,256458,CLICK,,,,,0,0,1,0,0,,
+1e873414-f0c8-4abd-9440-f4a71725f757,94f88670-09a4-4926-9353-f5eed2d81c01,booking,Travel,Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.,2,[button]  Thu 1 Jun -> CLICK,23370,CLICK,,2433,CLICK,,0,1,1,0,1,," Looking at the current state, I can see that Seoul has been selected as the destination. Now I need to change the dates from the current ""Thu 1 Jun"" - ""Thu 8 Jun"" to April 10-12 as required by the task.
+
+The next logical step is to click on the date field to open the calendar picker so I can select the correct dates (April 10-12).
+
+Element: 2433, Action: CLICK, Value: NULL"
+f8c2907e-caea-49cc-abcc-14607b0922d8,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,1,"[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",8723,TYPE,Amy Grant,8723,TYPE,Amy Grant,1,1,1,1,1,," Element: 8723, Action: TYPE, Value: Amy Grant"
+2f388a6d-7dbb-485c-93fa-c929e19ea9a1,105d3ad2-9a1b-4eef-9215-30d432a47e73,eventbrite,Entertainment,"Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",2,[div]  Chester -> CLICK,8743,CLICK,,3760,CLICK,,0,1,1,0,1,," Looking at the current state, I can see that:
+1. The location search field has been typed with ""Chester, UK""
+2. A dropdown menu is now showing with location options including ""Chester"" (UK) and ""Chester"" (USA)
+
+To progress toward the goal of finding performing and visual arts events this weekend near Chester, UK, I need to:
+1. First, select ""Chester"" (UK) from the dropdown to set the location
+2. Then look for category filters to select ""Performing and Visual Arts""
+3. Then filter by ""This Weekend""
+
+The dropdown is currently open showing the Chester options. I need to click on the first ""Chester"" option (which is Chester, UK) to select it.
+
+Element: 3760, Action: CLICK, Value: NULL"
+1aeb6856-1aac-496b-a9f0-b562b171a594,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,9,[button]  Done -> CLICK,117838,CLICK,,117838,CLICK,,1,1,1,1,1,," Looking at the current state, I can see that the price filter has been set with minimum $200 and maximum $300. The next logical step is to apply this filter by clicking the ""Done"" button to see the filtered ticket results.
+
+Element: 117838, Action: CLICK, Value: NULL"
+747ace4e-d903-4608-9cca-bc6f3fa28d99,790ba0ec-4e7d-4df0-ac86-ea52b3a73532,resy,Travel,"Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",2,[combobox]  BIRTHDAY Month -> SELECT: January,6539,SELECT,January,7363,CLICK,,0,0,0,0,1,," Looking at the profile page, I need to add the birthday information first. I can see the birthday section with three dropdown fields for Month, Day, and Year. I'll start by clicking on the Month dropdown to select January.
+
+Element: 7363, Action: CLICK, Value: NULL"
+0682bb45-82e3-4940-9358-91bccf791855,a29533ef-86ae-42fd-a7d2-a6a62ffe689d,new.mta.info,Travel,Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.,1,[link]  Projects -> CLICK,5984,CLICK,,8541,CLICK,,0,1,1,0,1,," Looking at the current state, I need to find the final environmental impact statement for the Jamaica Bus Depot expansion. This type of document would typically be found in the **Projects** section of the MTA website.
+
+I can see the ""Projects"" link in the left navigation menu. This would be the logical place to start looking for information about the Jamaica Bus Depot expansion and its environmental impact statement.
+
+Element: 8541, Action: CLICK, Value: NULL"

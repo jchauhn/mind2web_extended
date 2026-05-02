@@ -1,0 +1,21 @@
+[
+  {
+    "n": 96,
+    "element_n": 48,
+    "element_acc": 0.5,
+    "op_n": 78,
+    "op_acc": 0.8125,
+    "value_n": 86,
+    "value_acc": 0.8958333333333334,
+    "step_n": 45,
+    "step_acc": 0.46875,
+    "parse_n": 96,
+    "parse_rate": 1.0,
+    "total_tasks": 15,
+    "tasks_complete": 1,
+    "task_completion_rate": 0.06666666666666667,
+    "model": "openai/gpt-5.4",
+    "shots": 0,
+    "memory": "model"
+  }
+]

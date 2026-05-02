@@ -1,0 +1,107 @@
+action_uid,annotation_id,website,domain,task,step_index,step_description,gt_element_ids,gt_op,gt_value,pred_element,pred_action,pred_value,element_ok,op_ok,value_ok,step_ok,parse_ok,error,raw_response
+785f1d35-1819-4359-ab52-2fc28c38331a,a52fcf7a-50aa-4256-8796-654b3dc3adac,sixflags,Travel,"Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",13,[button]  Continue -> CLICK,256458,CLICK,,256502,CLICK,,0,1,1,0,1,,"The user has provided personal information and is on the checkout page for a 2023 Diamond Pass. The next logical step is to proceed to the next stage of the purchase process.
+
+Element: 256502, Action: CLICK, Value: NULL"
+ba977a13-3d28-4e66-8e82-bdcfa8139aae,4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3,eventbrite,Entertainment,Search for a paid fishing class event on chicago,1,[textbox]  Search events -> TYPE: fishing,2063,TYPE,fishing,2063,TYPE,fishing class,1,1,0,0,1,,"The user wants to search for a paid fishing class event in Chicago.
+I have already clicked ""Search for events"".
+Now I need to:
+1. Type ""fishing class"" into the search bar.
+2. Type ""Chicago"" into the location bar.
+3. Click the search button.
+
+Looking at the current page:
+- The search bar (for keywords) is element 2063.
+- The location bar is element 3208.
+- The search button (arrow) is element 2894.
+
+I will start by typing the search term.
+
+Element: 2063, Action: TYPE, Value: fishing class"
+80dbf05d-11da-46e9-aeb1-f86bc1aea411,91695df8-f256-47c9-8c37-06e8d0fc758f,budget,Travel,"Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",9,[input]   -> TYPE: 100,87879,TYPE,100,88504,TYPE,100,0,1,1,0,1,,"The user wants to rent a truck with the lowest rent, 100 miles, and two dozen furniture pads.
+Looking at the current page:
+- A 12' Moving Truck is selected for $19.99 per day and $0.79 per mile.
+- There is a mileage estimator. I need to enter 100 miles.
+- The next step in the process is ""2 Find a location"", but I need to complete the current step's requirements (mileage and add-ons).
+- The task specifies ""two dozen furniture pads"". I should look for add-ons. The current step is ""1 Pick your truck"". The next step is ""2 Find a location"", then ""3 Choose add-ons"".
+- However, I first need to set the mileage to 100.
+
+The mileage input field is at `88504`.
+
+Wait, looking at the screenshot, the mileage input field is `88504`. Let's try to type 100 there.
+
+Actually, I should check if there are other trucks available that might be cheaper, but the previous action was ""Select Truck"" which seems to have selected this one.
+
+Let's enter the mileage first.
+
+Element: 88504, Action: TYPE, Value: 100"
+4488889e-52f7-4b33-ae25-9d99d67b299d,c094948f-afc6-415c-968a-9e105e2db118,mbta,Travel,"View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",7,"[span]  $100,000+ -> CLICK",56534,CLICK,,56536,CLICK,,0,1,1,0,1,,"The user wants to filter job openings by salary. I have already clicked on ""Filter by Estimated Annual Salary"". Now, a dropdown menu is visible. The task is to find jobs with a salary above 100k. Looking at the options in the dropdown:
+- $0+ (5 Jobs)
+- $20,000+ (5 Jobs)
+- $40,000+ (5 Jobs)
+- $60,000+ (5 Jobs)
+- $80,000+ (5 Jobs)
+- $100,000+ (3 Jobs)
+
+I should select ""$100,000+ (3 Jobs)"".
+
+Element: 56536, Action: CLICK, Value: NULL"
+1e873414-f0c8-4abd-9440-f4a71725f757,94f88670-09a4-4926-9353-f5eed2d81c01,booking,Travel,Get the cheapest hotel room for 1 adult with a free wifi in Seoul from 10th to 12th April for work purposes with no prepayment and a review score of 7+.,2,[button]  Thu 1 Jun -> CLICK,23370,CLICK,,23371,CLICK,,0,1,1,0,1,,"The user wants to find a hotel in Seoul for 1 adult from April 10th to 12th with specific criteria: free wifi, no prepayment, and a review score of 7+.
+
+Currently, the destination ""Seoul, South Korea"" is set.
+The next step is to set the dates.
+
+Looking at the screenshot:
+- Destination: Seoul, South Korea (Element 23370)
+- Dates: Thu 1 Jun - Thu 8 Jun (Element 23371)
+- Guests: 2 adults - 0 children - 1 room (Element 23372)
+- Search button (Element 23373)
+
+I need to click on the date picker to change the dates to April 10th - 12th.
+
+Element: 23371, Action: CLICK, Value: NULL"
+f8c2907e-caea-49cc-abcc-14607b0922d8,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,1,"[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",8723,TYPE,Amy Grant,10962,TYPE,Amy Grant,0,1,1,0,1,,"The user wants to find tickets for Amy Grant between $200-300. I have already clicked the search box in the previous step (though the screenshot shows the search box is still there, the action was recorded). Now I need to type ""Amy Grant"" into the search box.
+
+Looking at the screenshot, the search input field is located at the top center.
+
+Element: 10962, Action: TYPE, Value: Amy Grant"
+2f388a6d-7dbb-485c-93fa-c929e19ea9a1,105d3ad2-9a1b-4eef-9215-30d432a47e73,eventbrite,Entertainment,"Find out what popular events are being held this weekend in the category performing and visual arts near Chester, UK",2,[div]  Chester -> CLICK,8743,CLICK,,8589,TYPE,performing and visual arts,0,0,1,0,1,,"The user wants to find performing and visual arts events in Chester, UK for this weekend.
+The current page shows ""Popular in Columbus"" and ""This Weekend"" events, but they seem to be for Columbus, OH based on the location in the search bar and the event details.
+Wait, looking at the search bar (element 8758), it says ""Chester, UK"". However, the results below are for Columbus.
+Actually, looking at the screenshot, the location dropdown (8758) is open and shows ""Chester, UK"" selected.
+The user's task is to find performing and visual arts events.
+I need to find a way to filter by category or search specifically for performing and visual arts.
+There is no obvious category filter visible on the main page.
+Let's look at the search bar at the top (8589). I can type ""performing and visual arts"" there.
+Alternatively, I can try to find a ""Categories"" menu if it exists.
+Looking at the top, there's a search bar (8589).
+Let's try to search for the category directly in the search bar.
+
+Wait, I should first check if I can filter the current view.
+The current view is showing ""This Weekend"" (10163).
+I'll try to use the search bar to find the specific category.
+
+Element: 8589, Action: TYPE, Value: performing and visual arts"
+1aeb6856-1aac-496b-a9f0-b562b171a594,6bf5cdf6-abc8-4425-b813-1a0b51ed16bb,ticketcenter,Entertainment,Find tickets between $200-300 for next Amy Grant concert,9,[button]  Done -> CLICK,117838,CLICK,,117838,CLICK,,1,1,1,1,1,,"The user has set the price range from $200 to $300. To apply this filter and see the relevant tickets, I need to click the ""Done"" button.
+
+Element: 117838, Action: CLICK, Value: NULL"
+0682bb45-82e3-4940-9358-91bccf791855,a29533ef-86ae-42fd-a7d2-a6a62ffe689d,new.mta.info,Travel,Get the report from the final environmental impact statement for the Jamaica Bus Depot expansion.,1,[link]  Projects -> CLICK,5984,CLICK,,6834,CLICK,,0,1,1,0,1,,"The user wants to find a specific report regarding the ""Jamaica Bus Depot expansion"" environmental impact statement. Looking at the current page, there is a ""Projects"" section in the sidebar and a ""Featured projects"" section on the main page. However, the most direct way to find specific documents or information about projects is often through a search or by navigating to a dedicated projects page.
+
+On the left sidebar, there is a ""Projects"" link.
+
+Element: 6834, Action: CLICK, Value: NULL"
+747ace4e-d903-4608-9cca-bc6f3fa28d99,790ba0ec-4e7d-4df0-ac86-ea52b3a73532,resy,Travel,"Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",2,[combobox]  BIRTHDAY Month -> SELECT: January,6539,SELECT,January,6530,CLICK,,0,0,0,0,1,,"The user wants to update their profile with a birthday, allergies, and a bio.
+
+1.  **Birthday**: January 5, 1980.
+    *   Month: Select ""January"" (Element 6530)
+    *   Day: Select ""5"" (Element 4654)
+    *   Year: Type ""1980"" (Element 7711)
+2.  **Allergies**: Dairy and peanut.
+    *   Click ""Dairy"" (Element 7727)
+    *   Click ""Peanuts"" (Element 7739)
+3.  **Bio**: ""love ramen noodles""
+    *   Type ""love ramen noodles"" in the Bio field (Element 7721)
+4.  **Save**: Click ""Save"" (Element 7798)
+
+Starting with the birthday month.
+
+Element: 6530, Action: CLICK, Value: NULL"

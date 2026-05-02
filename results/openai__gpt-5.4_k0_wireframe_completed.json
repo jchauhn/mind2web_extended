@@ -1,0 +1,366 @@
+{
+  "model": "openai/gpt-5.4",
+  "shots": 0,
+  "split": "test_task",
+  "n": 10,
+  "metrics": {
+    "element_acc": 0.0,
+    "op_acc": 0.8,
+    "value_acc": 0.8,
+    "step_acc": 0.0,
+    "parse_rate": 1.0
+  },
+  "steps": [
+    {
+      "annotation_id": "691c18cc-b1ad-44e5-a506-584198162ae1",
+      "overall_goal": "add WWE superstar ALIYAH to your favorite by following her.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "action_uid": "8a67f0a9-5943-45c0-8f41-e2d2c358415c",
+      "step_index": 5,
+      "step_description": "[button]  Follow Button -> CLICK",
+      "prior_actions": [
+        "[button]  MORE -> CLICK",
+        "[link]  WWE WWE -> CLICK",
+        "[heading]  SUPERSTARS -> CLICK",
+        "[heading]  Aliyah -> CLICK",
+        "[heading]  SOCIAL -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "38655"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "39029",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 39029, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "c4a23ff1-31e7-43f1-aba4-97f4352b113f",
+      "step_index": 8,
+      "step_description": "[input]   -> TYPE: 300",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK",
+        "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+        "[option]  Amy Grant -> CLICK",
+        "[link]  TICKETS -> CLICK",
+        "[p]  $76 - $2,538 -> CLICK",
+        "[input]   -> CLICK",
+        "[input]   -> TYPE: 200",
+        "[input]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "108046"
+        ],
+        "operation": "TYPE",
+        "value": "300"
+      },
+      "prediction": {
+        "element_id": "110472",
+        "operation": "TYPE",
+        "value": "300"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 110472, Action: TYPE, Value: 300",
+      "error": null
+    },
+    {
+      "annotation_id": "2daa15a5-649e-43fa-912f-00111b163fb6",
+      "overall_goal": "Add formula 1 to my followed sports.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "action_uid": "aceb910a-6141-4ed9-85d0-4076ac2ba7de",
+      "step_index": 1,
+      "step_description": "[searchbox]  Leagues, teams, players, shows, personalities... -> CLICK",
+      "prior_actions": [
+        "[span]  Search -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "29355"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "17",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 17, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "action_uid": "f8c2907e-caea-49cc-abcc-14607b0922d8",
+      "step_index": 1,
+      "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+      "prior_actions": [
+        "[textbox]  Search for artists, teams or venues... -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "8723"
+        ],
+        "operation": "TYPE",
+        "value": "Amy Grant"
+      },
+      "prediction": {
+        "element_id": "1204",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Element: 1204, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "action_uid": "d7462465-b717-4c52-832c-35198c49642b",
+      "step_index": 11,
+      "step_description": "[span]  Posting Date, Newest to Oldest -> CLICK",
+      "prior_actions": [
+        "[link]  Careers -> CLICK",
+        "[link]  View MBTA job openings -> CLICK",
+        "[link]   Filter -> CLICK",
+        "[link]  Filter by Department -> CLICK",
+        "[span]  MBTA - Safety -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[link]  Filter by Estimated Annual Salary -> CLICK",
+        "[span]  $100,000+ -> CLICK",
+        "[button]  Back To Filter Categories -> CLICK",
+        "[button]  Close -> CLICK",
+        "[link]   Sort -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "85909"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "85984",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 85984, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "e8b1cc02-1143-47cf-a7bb-9a16d08e155a",
+      "overall_goal": "Browse the list of top 250 movies and add the first one to my watchlist.",
+      "website": "imdb",
+      "domain": "Entertainment",
+      "action_uid": "d8f56437-243c-41e3-a77c-8d19b22fd1c8",
+      "step_index": 0,
+      "step_description": "[button]  Open Navigation Drawer -> CLICK",
+      "prior_actions": [],
+      "ground_truth": {
+        "element_ids": [
+          "202"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "42",
+        "operation": "TYPE",
+        "value": "top 250 movies"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": false,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 42, Action: TYPE, Value: top 250 movies",
+      "error": null
+    },
+    {
+      "annotation_id": "d6545454-33e8-4a35-988e-fa6cc0eb5873",
+      "overall_goal": "check available hotels with one room for two adult in Harlem less than $200 to check in on Mar 17th and check out on Mar 20th",
+      "website": "nyc",
+      "domain": "Entertainment",
+      "action_uid": "ecfb6b06-df9a-4ef7-9bec-1aa66938ede2",
+      "step_index": 3,
+      "step_description": "[textbox]   Sun Mar 19  -> CLICK",
+      "prior_actions": [
+        "[link]  hotels. -> CLICK",
+        "[textbox]   Sat Mar 18  -> CLICK",
+        "[link]  17 -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "166162"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "262",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 262, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "91695df8-f256-47c9-8c37-06e8d0fc758f",
+      "overall_goal": "Rent a truck with the lowest rent with two dozen furniture pads for 100 miles at zip 08817 on April 12 at 2:30 pm rented truck is to be returned to the exact location and date, and the pickup and drop off will be at the nearest location.",
+      "website": "budget",
+      "domain": "Travel",
+      "action_uid": "7b0eb3e3-17d9-4793-b85a-92f67764f9f0",
+      "step_index": 7,
+      "step_description": "[button]  Find Your Truck -> CLICK",
+      "prior_actions": [
+        "[button]  Reservations -> HOVER",
+        "[link]  Budget Truck -> CLICK",
+        "[textbox]  US City,State or Zip Code -> TYPE: 08817",
+        "[textbox]  mm/dd/yyyy -> CLICK",
+        "[link]  12 -> CLICK",
+        "[select]  Select Pick-up Time -> SELECT: 02:30 PM",
+        "[input]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "66686"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "67307",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 67307, Action: CLICK, Value: NULL",
+      "error": null
+    },
+    {
+      "annotation_id": "0572899e-7c07-4a2f-a77b-bba4f432a7ad",
+      "overall_goal": "find my trip with confirmation number SFTBAO including first and last name Joe Lukeman",
+      "website": "delta",
+      "domain": "Travel",
+      "action_uid": "aa40812d-f178-4d28-b6de-6ec9ca1b2758",
+      "step_index": 3,
+      "step_description": "[input]   -> TYPE: SFTBAO",
+      "prior_actions": [
+        "[tab]  MY TRIPS -> CLICK",
+        "[combobox]  Find Your Trip By -> CLICK",
+        "[option]  Confirmation Number -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "6352"
+        ],
+        "operation": "TYPE",
+        "value": "SFTBAO"
+      },
+      "prediction": {
+        "element_id": "6652",
+        "operation": "TYPE",
+        "value": "SFTBAO"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "Element: 6652, Action: TYPE, Value: SFTBAO",
+      "error": null
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "action_uid": "bf51c8b2-da59-4486-935a-f876215b0afd",
+      "step_index": 3,
+      "step_description": "[combobox]  Day -> SELECT: 05",
+      "prior_actions": [
+        "[generic]  Profile menu -> CLICK",
+        "[link]  Profile -> CLICK",
+        "[combobox]  BIRTHDAY Month -> SELECT: January"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "9886"
+        ],
+        "operation": "SELECT",
+        "value": "05"
+      },
+      "prediction": {
+        "element_id": "10801",
+        "operation": "SELECT",
+        "value": "5"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "Element: 10801, Action: SELECT, Value: 5",
+      "error": null
+    }
+  ]
+}

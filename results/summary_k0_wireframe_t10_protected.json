@@ -1,0 +1,32 @@
+[
+  {
+    "n": 10,
+    "element_n": 3,
+    "element_acc": 0.3,
+    "op_n": 10,
+    "op_acc": 1.0,
+    "value_n": 9,
+    "value_acc": 0.9,
+    "step_n": 2,
+    "step_acc": 0.2,
+    "parse_n": 10,
+    "parse_rate": 1.0,
+    "model": "google/gemini-2.5-pro",
+    "shots": 0
+  },
+  {
+    "n": 10,
+    "element_n": 0,
+    "element_acc": 0.0,
+    "op_n": 7,
+    "op_acc": 0.7,
+    "value_n": 8,
+    "value_acc": 0.8,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 10,
+    "parse_rate": 1.0,
+    "model": "openai/gpt-4o",
+    "shots": 0
+  }
+]

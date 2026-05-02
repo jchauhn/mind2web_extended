@@ -1,0 +1,91 @@
+{
+  "model": "google/gemma-4-31b-it",
+  "shots": 0,
+  "split": "test_task",
+  "n": 2,
+  "metrics": {
+    "element_acc": 0.0,
+    "op_acc": 1.0,
+    "value_acc": 0.5,
+    "step_acc": 0.0,
+    "parse_rate": 1.0
+  },
+  "steps": [
+    {
+      "annotation_id": "4b8fb0aa-7d7c-4a22-bfd5-f09316a050c3",
+      "overall_goal": "Search for a paid fishing class event on chicago",
+      "website": "eventbrite",
+      "domain": "Entertainment",
+      "action_uid": "ba977a13-3d28-4e66-8e82-bdcfa8139aae",
+      "step_index": 1,
+      "step_description": "[textbox]  Search events -> TYPE: fishing",
+      "prior_actions": [
+        "[div]  Search for events -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "2063"
+        ],
+        "operation": "TYPE",
+        "value": "fishing"
+      },
+      "prediction": {
+        "element_id": "6",
+        "operation": "TYPE",
+        "value": "paid fishing class chicago"
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": false,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to search for a paid fishing class event in Chicago. The current page shows a search bar. I need to type the search query into the search input field.\n\n1. The search input field is labeled with `backend_node_id` 6.\n2. I will type \"paid fishing class chicago\" into this field.\n\nElement: 6, Action: TYPE, Value: paid fishing class chicago",
+      "error": null
+    },
+    {
+      "annotation_id": "a52fcf7a-50aa-4256-8796-654b3dc3adac",
+      "overall_goal": "Buy a diamond pass in New York's, Great escape park, add one meal dining plan to it, and select the flexible payment plan for Jame Jones. The email address is jame_jones@hotmail.com, zip code 10005 and age is 35.",
+      "website": "sixflags",
+      "domain": "Travel",
+      "action_uid": "785f1d35-1819-4359-ab52-2fc28c38331a",
+      "step_index": 13,
+      "step_description": "[button]  Continue -> CLICK",
+      "prior_actions": [
+        "[button]  Browse the Parks Below -> CLICK",
+        "[span]  Great Escape -> CLICK",
+        "[button]  Go! -> CLICK",
+        "[link]  Tickets & Passes  -> CLICK",
+        "[link]  Tickets & Passes -> CLICK",
+        "[span]  Purchase Pass -> CLICK",
+        "[button]  Next -> CLICK",
+        "[input]   -> TYPE: Jame",
+        "[input]   -> TYPE: Jones",
+        "[input]   -> TYPE: jame_jones@hotmail.com",
+        "[input]   -> TYPE: 10005",
+        "[input]   -> TYPE: 35",
+        "[label]   -> CLICK"
+      ],
+      "ground_truth": {
+        "element_ids": [
+          "256458"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      "prediction": {
+        "element_id": "71",
+        "operation": "CLICK",
+        "value": null
+      },
+      "evaluation": {
+        "element_correct": false,
+        "operation_correct": true,
+        "value_correct": true,
+        "step_correct": false
+      },
+      "raw_response": "The user wants to buy a diamond pass, add a meal dining plan, and select a flexible payment plan for Jame Jones. \n\nLooking at the current screenshot, a modal is open for the user \"Jame Jones\". The user has already entered the personal details. Now, the user needs to proceed to the next step to select the pass type and add-ons.\n\nThe \"Continue\" button (element 71) in the modal is the logical next step to move forward in the purchase process.\n\nElement: 71, Action: CLICK, Value: NULL",
+      "error": null
+    }
+  ]
+}

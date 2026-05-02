@@ -1,0 +1,17 @@
+[
+  {
+    "n": 10,
+    "element_n": 2,
+    "element_acc": 0.2,
+    "op_n": 8,
+    "op_acc": 0.8,
+    "value_n": 7,
+    "value_acc": 0.7,
+    "step_n": 1,
+    "step_acc": 0.1,
+    "parse_n": 10,
+    "parse_rate": 1.0,
+    "model": "openai/gpt-5.4-mini",
+    "shots": 0
+  }
+]

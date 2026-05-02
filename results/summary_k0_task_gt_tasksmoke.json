@@ -1,0 +1,21 @@
+[
+  {
+    "n": 10,
+    "element_n": 3,
+    "element_acc": 0.3,
+    "op_n": 9,
+    "op_acc": 0.9,
+    "value_n": 10,
+    "value_acc": 1.0,
+    "step_n": 3,
+    "step_acc": 0.3,
+    "parse_n": 10,
+    "parse_rate": 1.0,
+    "total_tasks": 2,
+    "tasks_complete": 0,
+    "task_completion_rate": 0.0,
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "shots": 0,
+    "memory": "gt"
+  }
+]

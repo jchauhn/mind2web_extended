@@ -1,0 +1,62 @@
+[
+  {
+    "n": 10,
+    "element_n": 3,
+    "element_acc": 0.3,
+    "op_n": 4,
+    "op_acc": 0.4,
+    "value_n": 8,
+    "value_acc": 0.8,
+    "step_n": 3,
+    "step_acc": 0.3,
+    "parse_n": 5,
+    "parse_rate": 0.5,
+    "model": "moonshotai/kimi-k2.6",
+    "shots": 0
+  },
+  {
+    "n": 10,
+    "element_n": 0,
+    "element_acc": 0.0,
+    "op_n": 0,
+    "op_acc": 0.0,
+    "value_n": 6,
+    "value_acc": 0.6,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 0,
+    "parse_rate": 0.0,
+    "model": "deepseek/deepseek-v4-pro",
+    "shots": 0
+  },
+  {
+    "n": 10,
+    "element_n": 0,
+    "element_acc": 0.0,
+    "op_n": 0,
+    "op_acc": 0.0,
+    "value_n": 6,
+    "value_acc": 0.6,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 0,
+    "parse_rate": 0.0,
+    "model": "deepseek/deepseek-v4-flash",
+    "shots": 0
+  },
+  {
+    "n": 10,
+    "element_n": 0,
+    "element_acc": 0.0,
+    "op_n": 0,
+    "op_acc": 0.0,
+    "value_n": 6,
+    "value_acc": 0.6,
+    "step_n": 0,
+    "step_acc": 0.0,
+    "parse_n": 0,
+    "parse_rate": 0.0,
+    "model": "minimax/minimax-m2.7",
+    "shots": 0
+  }
+]

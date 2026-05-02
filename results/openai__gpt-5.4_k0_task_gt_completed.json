@@ -1,0 +1,3035 @@
+{
+  "model": "openai/gpt-5.4",
+  "shots": 0,
+  "split": "test_task",
+  "mode": "task",
+  "memory": "gt",
+  "n_tasks": 15,
+  "n_steps": 96,
+  "metrics": {
+    "task_completion_rate": 0.13333333333333333,
+    "element_acc": 0.6875,
+    "op_acc": 0.84375,
+    "value_acc": 0.96875,
+    "step_acc": 0.625,
+    "parse_rate": 1.0
+  },
+  "tasks": [
+    {
+      "annotation_id": "a2500e0b-9244-4f0e-b686-fa290c32b829",
+      "overall_goal": "Find the store location and hours of the closest Gamestop to zip code 90028 and set as home store",
+      "website": "gamestop",
+      "domain": "Shopping",
+      "total_steps": 4,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "396"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "727",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 727, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7642"
+            ],
+            "operation": "TYPE",
+            "value": "90028"
+          },
+          "prediction": {
+            "element_id": "7642",
+            "operation": "TYPE",
+            "value": "90028"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 7642, Action: TYPE, Value: 90028",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  SEARCH -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19719"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "19719",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The zip has been entered but results still show Columbus stores, so the next step is to submit the store search for 90028 to refresh results to the correct nearby GameStop locations.\n\nElement: 19719, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  SET AS HOME STORE THE SUNSET AND ANDREWS CENTER - ... -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+            "[button]  SEARCH -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31807"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "31807",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 31807, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "ed60077a-1853-4b0d-8174-b339d08de32e",
+      "overall_goal": "Search the latest story about NFL  and share it on facebook.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  National Football League NFL -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5406"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "5406",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 5406, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[span]  Stories -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7997"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "8775",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 8775, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[div]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15483"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15404",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 15404, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[img]  share on facebook -> HOVER",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK",
+            "[div]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26588"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32078",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 32078, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "691c18cc-b1ad-44e5-a506-584198162ae1",
+      "overall_goal": "add WWE superstar ALIYAH to your favorite by following her.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 6,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  MORE -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "617",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 617, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  WWE WWE -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15364"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15271",
+            "operation": "TYPE",
+            "value": "ALIYAH"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "We need to find ALIYAH, likely a WWE player, and the search drawer is open with a search input available. The fastest next step is to type her name into the search box.\n\nElement: 15271, Action: TYPE, Value: ALIYAH",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  SUPERSTARS -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22907"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22907",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 22907, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[heading]  Aliyah -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "25735"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "25735",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 25735, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[heading]  SOCIAL -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "33038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 32999, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Follow Button -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK",
+            "[heading]  SOCIAL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "38655"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "38655",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 38655, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "961e4feb-2b5b-4372-a5db-c7d3222aac21",
+      "overall_goal": "Check the status of train S92 for any disruptions.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Planned Work -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "179"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "1152",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 1152, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  Search Routes -> TYPE: S92",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3102"
+            ],
+            "operation": "TYPE",
+            "value": "S92"
+          },
+          "prediction": {
+            "element_id": "5761",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "Element: 5761, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  S92 -> CLICK",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK",
+            "[searchbox]  Search Routes -> TYPE: S92"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10809"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "10809",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 10809, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "1a53fb39-4d08-4722-addd-f04b0025ef81",
+      "overall_goal": "Rent \" The Whale \" movie on demand with format \"high definition\".",
+      "website": "redbox",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  search movies & tv -> TYPE: The Whale",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 140, Action: TYPE, Value: The Whale",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[option]  The Whale -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7022"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "7022",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The search term is already entered, and the page shows a direct autocomplete/search result option for “The Whale.” The most relevant next step is to click that result to navigate to the movie details page where rental format can be chosen.\n\nElement: 7022, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  select to rent on demand movie -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12569"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12569",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 12569, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[button]  Select to continue rent ondemand -> HOVER",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK",
+            "[button]  select to rent on demand movie -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "18358"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "18848",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 18848, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "total_steps": 10,
+      "steps_correct": 6,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "86"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "86",
+            "operation": "TYPE",
+            "value": "Amy Grant"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The quickest path to find Amy Grant tickets is to use the main search box and search for \"Amy Grant\" first; filtering by $200–300 would come after reaching the artist/event page.\n\nElement: 86, Action: TYPE, Value: Amy Grant",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8723"
+            ],
+            "operation": "TYPE",
+            "value": "Amy Grant"
+          },
+          "prediction": {
+            "element_id": "8723",
+            "operation": "TYPE",
+            "value": "Amy Grant"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 8723, Action: TYPE, Value: Amy Grant",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Amy Grant -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19609"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "19609",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has typed \"Amy Grant\" and there is an autocomplete suggestion exactly matching the artist. The next step to find the concert is to click that suggestion rather than search generally.\n\nElement: 19609, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  TICKETS -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24270"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "24270",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The task is to find tickets between $200–300 for the next Amy Grant concert. On the schedule page, the next concert is the first listed event (Wed Apr 26). To get to ticket listings where price filters can likely be applied, the next step is to click that first event’s Tickets link.\n\nElement: 24270, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[p]  $76 - $2,538 -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26790"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "29080",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "There is a modal dialog with an \"OK\" button likely blocking interaction. To proceed toward finding tickets in the $200–300 range, dismiss the dialog first.\n\nElement: 29080, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48604"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "51054",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 51054, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> TYPE: 200",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "70420"
+            ],
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "prediction": {
+            "element_id": "70420",
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 70420, Action: TYPE, Value: 200",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "92242"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "92242",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 92242, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[input]   -> TYPE: 300",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "108046"
+            ],
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "prediction": {
+            "element_id": "108046",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 108046, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Done -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 300"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "117838"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "117838",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 117838, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Careers -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "83"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "1899",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 1899, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  View MBTA job openings -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6886"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "6886",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The careers landing page shows a direct link to the job listings. To find safety jobs over 100k and apply, the next step is to open the actual job openings page.\n\nElement: 6886, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]   Filter -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10868"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "13970",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The Privacy Policy/Terms modal is blocking interaction. To proceed toward viewing job details and applying, first accept it by checking the required checkbox.\n\nElement: 13970, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  Filter by Department -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22777"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22790",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 22790, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[span]  MBTA - Safety -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31893"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "31895",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 31895, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "37271"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "41317",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 41317, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[link]  Filter by Estimated Annual Salary -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48872"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "48872",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 48872, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[span]  $100,000+ -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "56534"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "56536",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 56536, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "60771"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "64145",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 64145, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Close -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "68095"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "71373",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 71373, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[link]   Sort -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "75866"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "78309",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 78309, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[span]  Posting Date, Newest to Oldest -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "85909"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "85911",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 85911, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "90065"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "93052",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 93052, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[button]  APPLY -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK",
+            "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "97486"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "97486",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 97486, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "8dcf6423-262a-439b-9ee7-279a920468fa",
+      "overall_goal": "Tell me more about the Adirondack route.",
+      "website": "amtrak",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  DESTINATIONS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "127"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "5895",
+            "operation": "TYPE",
+            "value": "Adirondack route"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 5895, Action: TYPE, Value: Adirondack route",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]   SEE ALL ROUTES  -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15688"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15614",
+            "operation": "TYPE",
+            "value": "Adirondack"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 15614, Action: TYPE, Value: Adirondack",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]  View Details -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK",
+            "[link]   SEE ALL ROUTES  -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23854"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23854",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 23854, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "4357a1ab-c012-47bd-94a8-720150cb8775",
+      "overall_goal": "Add The Wire to the watchlist.",
+      "website": "tvguide",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "78"
+            ],
+            "operation": "TYPE",
+            "value": "The Wire"
+          },
+          "prediction": {
+            "element_id": "10290",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "The cookie/privacy dialog is blocking the page, so the next step is to dismiss it by accepting cookies.\n\nElement: 10290, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  The Wire -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23704"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23704",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 23704, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[span]  Watchlist -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+            "[div]  The Wire -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "51600"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "51600",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 51600, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "c52fcdf7-1f23-4074-91bb-1a121af02a80",
+      "overall_goal": "Plan a trip to reach JFK airport from central park by 11am on April 12",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 10,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  From -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "218"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "218",
+            "operation": "TYPE",
+            "value": "Central Park"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 218, Action: TYPE, Value: Central Park",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  From -> TYPE: Central park",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6081"
+            ],
+            "operation": "TYPE",
+            "value": "Central park"
+          },
+          "prediction": {
+            "element_id": "6081",
+            "operation": "TYPE",
+            "value": "Central Park"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 6081, Action: TYPE, Value: Central Park",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  Central Park, New York, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "11954"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "11954",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has entered the origin and a suggestion list is open. To continue planning the trip, the next step is to select the correct Central Park address suggestion before filling destination/time details.\n\nElement: 11954, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[searchbox]  To -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "17820"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "17820",
+            "operation": "TYPE",
+            "value": "JFK Airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 17820, Action: TYPE, Value: JFK Airport",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[searchbox]  To -> TYPE: JFK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23655"
+            ],
+            "operation": "TYPE",
+            "value": "JFK"
+          },
+          "prediction": {
+            "element_id": "23655",
+            "operation": "TYPE",
+            "value": "JFK Airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "Element: 23655, Action: TYPE, Value: JFK Airport",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "29557"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "29557",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 29557, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]  Leave now Change Time -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "35403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "35403",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 35403, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[radio]  Arrive by -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "41324"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "41324",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 41324, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  04/06/2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "47780"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "47778",
+            "operation": "TYPE",
+            "value": "04/12/2023"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 47778, Action: TYPE, Value: 04/12/2023",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[link]  12, Wednesday April 2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "53956"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "53956",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The calendar dialog is open and the user needs April 12. The next step is to select the date cell for 12 before adjusting the time to 11:00 AM.\n\nElement: 53956, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[select]  1 -> SELECT: 11",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "59237"
+            ],
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "prediction": {
+            "element_id": "59237",
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 59237, Action: SELECT, Value: 11",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[select]  00 -> SELECT: 00",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "65149"
+            ],
+            "operation": "SELECT",
+            "value": "00"
+          },
+          "prediction": {
+            "element_id": "65149",
+            "operation": "SELECT",
+            "value": "00"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 65149, Action: SELECT, Value: 00",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[select]  AM -> SELECT: AM",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "71061"
+            ],
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "prediction": {
+            "element_id": "71061",
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The hour and minute are set, but the meridiem is incorrectly on PM; to arrive by 11am, the next step is to change AM/PM to AM.\n\nElement: 71061, Action: SELECT, Value: AM",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[link]  Plan my Trip - Press enter key to submit the form ... -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00",
+            "[select]  AM -> SELECT: AM"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "76999"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "76999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 76999, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "0572899e-7c07-4a2f-a77b-bba4f432a7ad",
+      "overall_goal": "find my trip with confirmation number SFTBAO including first and last name Joe Lukeman",
+      "website": "delta",
+      "domain": "Travel",
+      "total_steps": 7,
+      "steps_correct": 5,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[tab]  MY TRIPS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "136"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "136",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 136, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[combobox]  Find Your Trip By -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "2554"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "2573",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 2573, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Confirmation Number -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4361"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "4564",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 4564, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: SFTBAO",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6352"
+            ],
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "prediction": {
+            "element_id": "6352",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 6352, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: Joe",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8358"
+            ],
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "prediction": {
+            "element_id": "8358",
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 8358, Action: TYPE, Value: Joe",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: Lukeman",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10361"
+            ],
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "prediction": {
+            "element_id": "10361",
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 10361, Action: TYPE, Value: Lukeman",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]   SUBMIT -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe",
+            "[input]   -> TYPE: Lukeman"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12355",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 12355, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "e39333ef-a5a5-4117-9af2-3bb243b364f2",
+      "overall_goal": "Find the movie Donnie Darko and show its complete cast.",
+      "website": "imdb",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 140, Action: TYPE, Value: Donnie Darko",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "5302",
+              "5751"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "5302",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 5302, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  Top cast -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+            "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9478"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "9831",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Element: 9831, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "7ac28815-ae2a-4eef-afed-d75ec2d11b2b",
+      "overall_goal": "Browse the used inventory of the Model Y with performance all-wheel drive.",
+      "website": "tesla",
+      "domain": "Shopping",
+      "total_steps": 3,
+      "steps_correct": 3,
+      "task_complete": true,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  View Inventory -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "89"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "89",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To browse used inventory for Model Y, the first step is to open the Model Y inventory page by clicking the visible “View Inventory” link in the Model Y section.\n\nElement: 89, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[radio]  Used -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4621"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "4621",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To browse the used inventory for Model Y Performance AWD, first switch the inventory type from New to Used.\n\nElement: 4621, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[checkbox]  Performance All-Wheel Drive -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK",
+            "[radio]  Used -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12038",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To browse the used inventory of Model Y with performance all-wheel drive, the next step is to apply the Trim filter for “Performance All-Wheel Drive.” The corresponding checkbox input is backend_node_id **12038**.\n\nElement: 12038, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "total_steps": 9,
+      "steps_correct": 9,
+      "task_complete": true,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[generic]  Profile menu -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "403",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 403, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Profile -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3889"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3889",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 3889, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6539"
+            ],
+            "operation": "SELECT",
+            "value": "January"
+          },
+          "prediction": {
+            "element_id": "6539",
+            "operation": "SELECT",
+            "value": "January"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 6539, Action: SELECT, Value: January",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[combobox]  Day -> SELECT: 05",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9886"
+            ],
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "prediction": {
+            "element_id": "9886",
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 9886, Action: SELECT, Value: 05",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[combobox]  Year -> SELECT: 1980",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "13233"
+            ],
+            "operation": "SELECT",
+            "value": "1980"
+          },
+          "prediction": {
+            "element_id": "13233",
+            "operation": "SELECT",
+            "value": "1980"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 13233, Action: SELECT, Value: 1980",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "16580"
+            ],
+            "operation": "TYPE",
+            "value": "Love Ramen Noodles"
+          },
+          "prediction": {
+            "element_id": "16580",
+            "operation": "TYPE",
+            "value": "love ramen noodles"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 16580, Action: TYPE, Value: love ramen noodles",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[checkbox]  All Dairy -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "21117"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "21117",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 21117, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[checkbox]  Peanuts -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24476"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "24476",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 24476, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Save -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK",
+            "[checkbox]  Peanuts -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "27882"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "27882",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 27882, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "18fc60d7-aa69-4c07-9bf1-64543eae52c9",
+      "overall_goal": "Add a e-gift card to bag of $100 for recipient John and email address abc@test.com from buckeye.foobar@gmail.com with message gift card.",
+      "website": "underarmour",
+      "domain": "Shopping",
+      "total_steps": 9,
+      "steps_correct": 8,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Gift Cards -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "139"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "139",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The page is the homepage. To add an e-gift card, the most direct visible path is the “Gift Cards” link in the footer’s Help section.\n\nElement: 139, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  SHOP NOW -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "14065",
+              "8898"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "14065",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The page shows the Gift Cards landing content with two “SHOP NOW” links. Since the task is to add an **e-gift card**, the next step is to open the **UA eGift Cards** flow by clicking the second “SHOP NOW” associated with that section.\n\nElement: 14065, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[input]   -> TYPE: John",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15001"
+            ],
+            "operation": "TYPE",
+            "value": "John"
+          },
+          "prediction": {
+            "element_id": "15001",
+            "operation": "TYPE",
+            "value": "John"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 15001, Action: TYPE, Value: John",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: abc@test.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "30831"
+            ],
+            "operation": "TYPE",
+            "value": "abc@test.com"
+          },
+          "prediction": {
+            "element_id": "30831",
+            "operation": "TYPE",
+            "value": "abc@test.com"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 30831, Action: TYPE, Value: abc@test.com",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: buckeye.foobar@gmail.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "46658"
+            ],
+            "operation": "TYPE",
+            "value": "buckeye.foobar@gmail.com"
+          },
+          "prediction": {
+            "element_id": "46658",
+            "operation": "TYPE",
+            "value": "buckeye.foobar@gmail.com"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 46658, Action: TYPE, Value: buckeye.foobar@gmail.com",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: 100",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "62445"
+            ],
+            "operation": "TYPE",
+            "value": "100"
+          },
+          "prediction": {
+            "element_id": "62445",
+            "operation": "TYPE",
+            "value": "100"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 62445, Action: TYPE, Value: 100",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "78248"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "78248",
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "The required fields already filled are recipient name, recipient email, from, and amount. The remaining task input is the message, and the message field is visible as input `backend_node_id=\"78248\"`.\n\nElement: 78248, Action: TYPE, Value: gift card",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> TYPE: gift card",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "94035"
+            ],
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "prediction": {
+            "element_id": "94035",
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Element: 94035, Action: TYPE, Value: gift card",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Add to Bag -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: gift card"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "109831"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "109831",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "All required gift card fields appear filled in, so the next step is to submit the form by clicking the “Add to Bag” button.\n\nElement: 109831, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    }
+  ]
+}

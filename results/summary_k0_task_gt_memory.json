@@ -1,0 +1,21 @@
+[
+  {
+    "n": 96,
+    "element_n": 61,
+    "element_acc": 0.6354166666666666,
+    "op_n": 77,
+    "op_acc": 0.8020833333333334,
+    "value_n": 93,
+    "value_acc": 0.96875,
+    "step_n": 55,
+    "step_acc": 0.5729166666666666,
+    "parse_n": 96,
+    "parse_rate": 1.0,
+    "total_tasks": 15,
+    "tasks_complete": 2,
+    "task_completion_rate": 0.13333333333333333,
+    "model": "google/gemma-4-31b-it",
+    "shots": 0,
+    "memory": "gt"
+  }
+]

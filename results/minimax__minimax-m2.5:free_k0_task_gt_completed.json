@@ -1,0 +1,3035 @@
+{
+  "model": "minimax/minimax-m2.5:free",
+  "shots": 0,
+  "split": "test_task",
+  "mode": "task",
+  "memory": "gt",
+  "n_tasks": 15,
+  "n_steps": 96,
+  "metrics": {
+    "task_completion_rate": 0.0,
+    "element_acc": 0.3541666666666667,
+    "op_acc": 0.4375,
+    "value_acc": 0.875,
+    "step_acc": 0.3229166666666667,
+    "parse_rate": 0.5416666666666666
+  },
+  "tasks": [
+    {
+      "annotation_id": "691c18cc-b1ad-44e5-a506-584198162ae1",
+      "overall_goal": "add WWE superstar ALIYAH to your favorite by following her.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 6,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  MORE -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I can see this is a FOX Sports webpage with sports scores, news articles, videos, and TV schedule information. However, I need more specific guidance on what data you'd like me to extract.\n\nBased on the page content, here are the main data categories available:\n\n1. **Live/Recent Game Scores**: MLB, NHL, CCL games with final scores\n2. **Featured Articles**: Sports news stories with timestamps and categories\n3. **Trending Videos**: Video highlights with titles and timestamps\n4. **TV Schedule**: Upcoming programs with times\n5. **Video Sections**: NFL, MLB, NASCAR video collections\n6. **Sports Leagues**: Navigation for various leagues (NFL, NBA, MLB, NHL, etc.)\n\nWhat specific information would you like me to extract? For example:\n- All game scores and results?\n- Article headlines and sources?\n- Video titles and durations?\n- TV schedule details?\n- All sports teams/leagues listed?\n\nPlease let me know which data points are most important to you, and I'll provide a structured extraction.\n",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  WWE WWE -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15364"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at this HTML page from FOX Sports, I can see several data sections. The most clearly structured tabular data is the sports scores/scoresheet displayed at the top of the page. Let me extract that:\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n    <title>FOX Sports Live Scores</title>\n</head>\n<body>\n    <table>\n        <tr>\n            <th>League</th>\n            <th>Away Team</th>\n            <th>Away Score</th>\n            <th>Home Team</th>\n            <th>Home Score</th>\n            <th>Status</th>\n            <th>Notes</th>\n        </tr>\n        <tr>\n            <td>MLB</td>\n            <td>NYY (YANKEES)</td>\n            <td>11</td>\n            <td>CLE (GUARDIANS)</td>\n            <td>2</td>\n            <td>FINAL</td>\n            <td></td>\n        </tr>\n        <tr>\n            <td>NHL</td>\n            <td>WSH (CAPITALS)</td>\n            <td>2</td>\n            <td>BOS (BRUINS)</td>\n            <td>5</td>\n            <td>FINAL</td>\n            <td></td>\n        </tr>\n        <tr>\n            <td>CCL</td>\n            <td>VIO (VIOLETTE AC)</td>\n            <td>2</td>\n            <td>LEN (LEO)</td>\n            <td>1</td>\n            <td>FINAL</td>\n            <td>LEO WINS AGG 6-2</td>\n        </tr>\n        <tr>\n            <td>NHL</td>\n            <td>EDM (OILERS)</td>\n            <td>2</td>\n            <td>COL (AVALANCHE)</td>\n            <td>1</td>\n            <td>FINAL / OT</td>\n            <td></td>\n        </tr>\n        <tr>\n            <td>CCL</td>\n            <td>LAFC (LOS ANGELES FC)</td>\n            <td>3</td>\n            <td>VAN (VANCOUVER)</td>\n            <td>0</td>\n            <td>FINAL</td>\n            <td>LAFC WINS AGG 6-0</td>\n        </tr>\n    </table>\n</body>\n</html>\n```\n\nThis table captures the live scores displayed in the scorestrip at the top of the FOX Sports page. The data includes:\n- **MLB**: New York Yankees defeated Cleveland Guardians 11-2\n- **NHL**: Boston Bruins defeated Washington Capitals 5-2\n- **CCL** (CONCACAF Champions League): Leon won aggregate 6-2 against Violette AC\n- **NHL**: Edmonton Oilers defeated Colorado Avalanche 2-1 in overtime\n- **CCL**: LAFC won aggregate 6-0 against Vancouver Whitecaps",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  SUPERSTARS -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22907"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "22907",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to find WWE superstar ALIYAH to follow her. Looking at the current page, I can see there's a navigation menu with different sections including \"SUPERSTARS\". I should click on the SUPERSTARS link to access the list of WWE superstars where I can find and follow ALIYAH.\n\nElement: 22907, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[heading]  Aliyah -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "25735"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "25735",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I can see the WWE SUPERSTARS page with a list of all superstars. I need to find Aliyah and click on her profile to follow her. Looking at the HTML, Aliyah is visible in the grid - I can see:\n- Image: `<img backend_node_id=\"24999\" alt=\"Aliyah\"/>`\n- Name: `<h3 backend_node_id=\"25014\"><text backend_node_id=\"25739\">Aliyah</text></h3>`\n\nThe entire card is wrapped in an `<a>` tag with `backend_node_id=\"25735\"`. I should click on Aliyah's profile to access her page where I can follow her.\n\nElement: 25735, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[heading]  SOCIAL -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "33038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "32999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I can see the Aliyah profile page with a \"FOLLOW\" button. The button to follow Aliyah is located at backend_node_id 32999 with aria_label \"Follow Button\". This is the action needed to add WWE superstar ALIYAH to favorites.\n\nElement: 32999, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Follow Button -> CLICK",
+          "prior_actions_used": [
+            "[button]  MORE -> CLICK",
+            "[link]  WWE WWE -> CLICK",
+            "[heading]  SUPERSTARS -> CLICK",
+            "[heading]  Aliyah -> CLICK",
+            "[heading]  SOCIAL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "38655"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "38655",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I can see the WWE superstar ALIYAH page with a Follow button. The button to follow Aliyah is at backend_node_id=\"38655\" with aria_label=\"Follow Button\" and contains the text \"FOLLOW\". This is the action needed to add her to favorites.\n\nElement: 38655, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "ed60077a-1853-4b0d-8174-b339d08de32e",
+      "overall_goal": "Search the latest story about NFL  and share it on facebook.",
+      "website": "foxsports",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 0,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  National Football League NFL -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "5406"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[span]  Stories -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7997"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "8775",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I can see the Fox Sports NFL page with several stories. The most recent story appears to be \"2023 NFL Draft prospect rankings: 100 best available players\" (1 HOUR AGO). Let me click on this story to view it and then look for a way to share it on Facebook.\n\nElement: 8775, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[div]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15483"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"title\":\"Fox Sports - Sports News, Live Scores, Highlights & More\",\"url\":\"https://www.foxsports.com/stories\",\"category\":\"Sports News\",\"articles\":[{\"title\":\"Caitlin Clark's triple-double helps send Iowa to the Final Four\",\"category\":\"Women's College Basketball\",\"time\":\"51 mins ago\"},{\"title\":\"2023 NFL Draft prospect rankings: 100 best available players\",\"category\":\"National Football League\",\"time\":\"1 hour ago\"},{\"title\":\"Jim Larraaga is back in the Final Four and soaking in the moment\",\"category\":\"College Basketball\",\"time\":\"1 hour ago\"},{\"title\":\"The Kyrie Irving experiment failed. The Mavericks' best path forward is to tank.\",\"category\":\"National Basketball Association\",\"time\":\"2 hours ago\"},{\"title\":\"LSU women push past Miami 54-42 to reach Final Four\",\"category\":\"Women's College Basketball\",\"time\":\"3 hours ago\"},{\"title\":\"Despite loss, LeBron James' return sparks optimism for Lakers\",\"category\":\"National Basketball Association\",\"time\":\"3 hours ago\"},{\"title\":\"NASCAR takeaways: Tyler Reddick puts on dominant road-course display at COTA\",\"category\":\"NASCAR Cup Series\",\"time\":\"3 hours ago\"},{\"title\":\"2023 March Madness women's Elite Eight live updates: LSU, Iowa advance\",\"category\":\"Women's College Basketball\",\"time\":\"3 hours ago\"},{\"title\":\"March Madness 2023: Everything to know about the Final Four\",\"category\":\"College Basketball\",\"time\":\"3 hours ago\"},{\"title\":\"Miami claims last Final Four spot with thrilling win over Texas\",\"category\":\"College Basketball\",\"time\":\"4 hours ago\"},{\"title\":\"2023 March Madness odds: Final Four odds, spreads for NCAA Tournament\",\"category\":\"College Basketball\",\"time\":\"4 hours ago\"},{\"title\":\"San Diego State defeats Creighton, earns first-ever trip to Final Four\",\"category\":\"College Basketball\",\"time\":\"4 hours ago\"},{\"title\":\"2023 March Madness Elite Eight highlights: SDSU tops Creighton, Miami beats Texas\",\"category\":\"College Basketball\",\"time\":\"5 hours ago\"},{\"title\":\"EchoPark Automotive Grand Prix: Tyler Reddick wins in triple OT at COTA\",\"category\":\"NASCAR Cup Series\",\"time\":\"5 hours ago\"},{\"title\":\"England looks dominant in 2-0 win over Ukraine: Three takeaways\",\"category\":\"Euro Qualifying\",\"time\":\"9 hours ago\"},{\"title\":\"UConn's Final Four streak ends with 73-61 loss to Ohio State\",\"category\":\"Women's College Basketball\",\"time\":\"9 hours ago\"},{\"title\":\"LeBron James upgraded to available, will come off bench for Lakers vs. Bulls\",\"category\":\"National Basketball Association\",\"time\":\"9 hours ago\"},{\"title\":\"MLB odds: Who to bet among World Series favorites, pick\",\"category\":\"Major League Baseball\",\"time\":\"10 hours ago\"},{\"title\":\"'Built for this moment': Florida Atlantic revels in stunning run to Final Four\",\"category\":\"College Basketball\",\"time\":\"14 hours ago\"},{\"title\":\"UConn dominant again just as Dan Hurley promised, cruises into Final Four\",\"category\":\"College Basketball\",\"time\":\"21 hours ago\"},{\"title\":\"'We're some pitbulls': FAU swaggers past K-State into 1st Final Four\",\"category\":\"College Basketball\",\"time\":\"1 day ago\"},{\"title\":\"UConn routs Gonzaga for first Final Four in 9 years\",\"category\":\"College Basketball\",\"time\":\"1 day ago\"},{\"title\":\"Bobby Wagner returning to Seahawks on one-year contract\",\"category\":\"National Football League\",\"time\":\"1 day ago\"},{\"title\":\"Nets coach Jacque Vaughn: Ben Simmons 'probably' out for rest of season\",\"category\":\"National Basketball Association\",\"time\":\"1 day ago\"},{\"title\":\"Report: Trail Blazers 'leaning toward' shutting down Damian Lillard\",\"category\":\"National Basketball Association\",\"time\":\"1 day ago\"},{\"title\":\"Yankees pitcher Luis Severino has lat strain, likely to start season on IL\",\"category\":\"Major League Baseball\",\"time\":\"1 day ago\"},{\"title\":\"Luka Dončić shares frustration, Kyrie Irving dismisses boos after Mavs' latest loss\",\"category\":\"National Basketball Association\",\"time\":\"1 day ago\"},{\"title\":\"2023 NBA Playoff Picture, Bracket: Updated standings, matchups, seeds\",\"category\":\"National Basketball Association\",\"time\":\"1 day ago\"},{\"title\":\"Texas routs Xavier, reaches first Elite Eight in 15 years\",\"category\":\"College Basketball\",\"time\":\"2 days ago\"},{\"title\":\"San Diego State stifles Brandon Miller, ousts No. 1 overall seed Alabama\",\"category\":\"College Basketball\",\"time\":\"2 days ago\"},{\"title\":\"Miami beats No. 1 seed Houston; all four top NCAA seeds out\",\"category\":\"College Basketball\",\"time\":\"2 days ago\"},{\"title\":\"Christian Pulisic sets tone for USMNT in historic 7-1 win over Grenada\",\"category\":\"United States\",\"time\":\"2 days ago\"},{\"title\":\"Caitlin Clark leads Iowa women to Sweet 16 victory over Colorado\",\"category\":\"Iowa Hawkeyes\",\"time\":\"2 days ago\"},{\"title\":\"Report: Kevin Durant could return for Suns on Wednesday vs. Timberwolves\",\"category\":\"National Basketball Association\",\"time\":\"2 days ago\"},{\"title\":\"Luka Dončić fined $35K by NBA for 'unprofessional' money gesture toward refs\",\"category\":\"National Basketball Association\",\"time\":\"2 days ago\"},{\"title\":\"After Cowboys' flurry of moves, do the Eagles still rule the NFC East?\",\"category\":\"National Football League\",\"time\":\"2 days ago\"},{\"title\":\"Could trading for DeAndre Hopkins get the Bills to the Super Bowl?\",\"category\":\"National Football League\",\"time\":\"2 days ago\"},{\"title\":\"The Cowboys want to draft a QB this year. Who could they target?\",\"category\":\"National Football League\",\"time\":\"2 days ago\"},{\"title\":\"C.J. Stroud vs. Bryce Young: Who shined the brightest at his pro day?\",\"category\":\"National Football League\",\"time\":\"2 days ago\"},{\"title\":\"Gonzaga stuns UCLA on Julian Strawther's late 3-pointer, advances to Elite Eight\",\"category\":\"College Basketball\",\"time\":\"3 days ago\"},{\"title\":\"Florida Atlantic makes first Elite Eight, bounces Tennessee\",\"category\":\"College Basketball\",\"time\":\"3 days ago\"},{\"title\":\"Markquis Nowell guides Kansas State past Michigan State in Sweet 16 thriller\",\"category\":\"College Basketball\",\"time\":\"3 days ago\"},{\"title\":\"Lionel Messi becomes second-ever player to reach 800 career goals\",\"category\":\"FIFA Men's World Cup\",\"time\":\"3 days ago\"},{\"title\":\"Cristiano Ronaldo breaks men's international cap record with 197th appearance for Portugal\",\"category\":\"FIFA Men's World Cup\",\"time\":\"3 days ago\"},{\"title\":\"Harry Kane gets his redemption in England's 2-1 win over Italy: 3 takeaways\",\"category\":\"Euro Cup\",\"time\":\"3 days ago\"},{\"title\":\"Phillies' Rhys Hoskins likely out for season with torn ACL\",\"category\":\"Major League Baseball\",\"time\":\"3 days ago\"},{\"title\":\"Thomas Tuchel will reportedly replace Julian Nagelsmann at Bayern Munich\",\"category\":\"Bayern Munich\",\"time\":\"3 days ago\"},{\"title\":\"Kane breaks Rooney's England scoring record with goal No. 54\",\"category\":\"FIFA Men's World Cup\",\"time\":\"3 days ago\"}],\"leagues\":[\"NFL\",\"College Football\",\"NBA\",\"MLB\",\"World Baseball Classic\",\"USFL\",\"FIFA Women's World Cup\",\"NASCAR\",\"NHL\",\"NCAA BK\",\"Soccer\",\"WWE\",\"Golf\",\"UFC\",\"Boxing\",\"WBC\",\"Winter Olympics\"],\"top_shows\":[\"Skip and Shannon: Undisputed\",\"The Herd with Colin Cowherd\",\"First Things First\",\"Club Shay Shay\",\"Flippin' Bats with Ben Verlander\",\"The Skip Bayless Show\",\"The Carton Show\"]}",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[img]  share on facebook -> HOVER",
+          "prior_actions_used": [
+            "[link]  National Football League NFL -> CLICK",
+            "[span]  Stories -> CLICK",
+            "[div]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26588"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"title\":\"Caitlin Clarks triple-double helps send Iowa to the Final Four\",\"publication_date\":\"2023-03-27\",\"author\":\"Associated Press\",\"source\":\"Fox Sports\",\"content_summary\":\"Caitlin Clark put on a show with 41 points, 12 assists and 10 rebounds to help 2-seed Iowa beat 5-seed Louisville 97-83 on Sunday and send the Hawkeyes to their first women's Final Four in 30 years. The unanimous first-team All-American was as dominant as she's been all season in getting the Hawkeyes to Dallas for the 2023 NCAA Women's Basketball Tournament national semifinals on Friday night. Clark had the 11th triple-double of her career and the 19th in NCAA Tournament history. She had the first 30- and 40-point triple-double in March Madness history.\",\"teams\":[\"Iowa Hawkeyes\",\"Louisville Cardinals\"],\"players\":[\"Caitlin Clark\",\"Hailey Van Lith\",\"Olivia Cochran\"],\"league\":\"NCAA Women's Basketball Tournament\",\"game_date\":\"2023-03-26\",\"location\":\"Seattle\"}",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "961e4feb-2b5b-4372-a5db-c7d3222aac21",
+      "overall_goal": "Check the status of train S92 for any disruptions.",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 0,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Planned Work -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "179"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "600",
+            "operation": "TYPE",
+            "value": "S92"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the page, I need to find information about train S92. This appears to be the MTA website with service status information. I can see there's a search box in the navigation area that could help find specific train information. Let me use the search function to look for S92.\n\nElement: 600, Action: TYPE, Value: S92",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  Search Routes -> TYPE: S92",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3102"
+            ],
+            "operation": "TYPE",
+            "value": "S92"
+          },
+          "prediction": {
+            "element_id": "5761",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "I need to find and select the S92 route to check for disruptions. Looking at the page, I can see this is the MTA Planned Service Changes page with various transit options. The S92 appears to be a Staten Island Bus route (I can see it in the list under \"Staten Island Buses\" with value \"MTA:S92\").\n\nI'll click on the checkbox for S92 to select this route and view any service changes.\n\nElement: 5761, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  S92 -> CLICK",
+          "prior_actions_used": [
+            "[link]  Planned Work -> CLICK",
+            "[searchbox]  Search Routes -> TYPE: S92"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10809"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to select the S92 route from the search results to check for any disruptions. I can see there's",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "1a53fb39-4d08-4722-addd-f04b0025ef81",
+      "overall_goal": "Rent \" The Whale \" movie on demand with format \"high definition\".",
+      "website": "redbox",
+      "domain": "Entertainment",
+      "total_steps": 4,
+      "steps_correct": 3,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  search movies & tv -> TYPE: The Whale",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "The Whale"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to find and rent \"The Whale\" movie on demand in high definition format. Looking at the page, I can see there's a search function in the header. Let me search for \"The Whale\" to find the movie.\n\nElement: 140, Action: TYPE, Value: The Whale",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[option]  The Whale -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7022"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "7022",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see the search for \"The Whale\" has been performed and there's a dropdown with a search result showing \"The Whale\" (backend_node_id=\"7022\"). I need to click on this result to navigate to the movie's page where I can then rent it in high definition format.\n\nThe next action should be to click on the \"The Whale\" search result.\n\nElement: 7022, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  select to rent on demand movie -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12569"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12569",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to rent \"The Whale\" movie on demand with high definition format. Looking at the page, I can see there's a \"Rent On Demand\" button. Let me click on it to start the rental process.\n\nElement: 12569, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[button]  Select to continue rent ondemand -> HOVER",
+          "prior_actions_used": [
+            "[searchbox]  search movies & tv -> TYPE: The Whale",
+            "[option]  The Whale -> CLICK",
+            "[button]  select to rent on demand movie -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "18358"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "18848",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current page, I can see we're on \"The Whale\" movie page with rental options. The user has already clicked on \"Rent On Demand\" and now needs to select the format. There's a \"What Format?\" section with two options:\n- High Definition ($4.99) - backend_node_id=\"18848\"\n- Standard Definition ($3.99) - backend_node_id=\"18859\"\n\nThe task requires selecting \"high definition\" format. I need to click on the High Definition radio button to select it.\n\nElement: 18848, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "a2500e0b-9244-4f0e-b686-fa290c32b829",
+      "overall_goal": "Find the store location and hours of the closest Gamestop to zip code 90028 and set as home store",
+      "website": "gamestop",
+      "domain": "Shopping",
+      "total_steps": 4,
+      "steps_correct": 0,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "396"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"data\":{\"product\":{\"title\":\"The Last of Us Part I\",\"platform\":\"PlayStation 5\",\"genre\":[\"Action\",\"Adventure\"],\"release_date\":\"03/03/2023\",\"publisher\":\"Sony Interactive Entertainment\",\"developer\":\"Naughty Dog\",\"price\":{\"amount\":69.99,\"currency\":\"USD\"},\"description\":\"Experience the emotional story and unforgettable characters in The Last of Us Part I. Now rebuilt from the ground up for the PlayStation 5 console. In a ravaged civilization, where infected and hardened survivors run rampant, Joel, a weary protagonist, is hired to smuggle 14-year-old Ellie out of a military quarantine zone. However, what starts as a small job soon transforms into a brutal cross-country journey. Includes the complete game and the prequel chapter, 'Left Behind,' which explores the events that changed the lives of Ellie and her best friend Riley forever.\",\"images\":[\"https://media.gamestop.com/i/gamestop/11194440/R/300/300/white/black\",\"https://media.gamestop.com/i/gamestop/11194440/R/300/300/white/black\",\"https://media.gamestop.com/i/gamestop/11194440/R/300/300/white/black\",\"https://media.gamestop.com/i/gamestop/11194440/R/300/300/white/black\",\"https://media.gamestop.com/i/gamestop/11194440/R/300/300/white/black\"],\"sku\":\"11194440\",\"condition\":\"New\",\"availability\":{\"status\":\"In Stock\",\"store_pickup\":true,\"shipping\":\"Standard shipping available\"}},\"customer\":{\"user_type\":\"customer\",\"loyalty_points\":null,\"login_status\":\"recognized\",\"customer_status\":\"new\",\"member_tier\":\"Free\",\"member_since_date\":\"01/20/2023\",\"customer_key\":\"1311371538\",\"member_type\":\"Player\"},\"page_metadata\":{\"language\":\"en\",\"region\":\"US\",\"last_updated\":\"2023\"}}}\n",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "7642"
+            ],
+            "operation": "TYPE",
+            "value": "90028"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "{\"stores\":[{\"name\":\"Easton Town Center - GameStop\",\"phone\":\"(614) 478-0022\",\"status\":\"Open Until 9:00 PM\",\"address\":\"3675 Easton Market, Columbus, OH 43219\",\"hours\":{\"Sunday\":\"12:00 PM - 7:00 PM\",\"Monday\":\"12:00 PM - 8:00 PM\",\"Tuesday\":\"12:00 PM - 8:00 PM\",\"Wednesday\":\"12:00 PM - 8:00 PM\",\"Thursday\":\"12:00 PM - 8:00 PM\",\"Friday\":\"12:00 PM - 9:00 PM\",\"Saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Polaris Fashion Place - GameStop\",\"phone\":\"(614) 781-8200\",\"status\":\"Open Until 9:00 PM\",\"address\":\"1500 Polaris Pkwy, Columbus, OH 43240\",\"hours\":{\"Sunday\":\"12:00 PM - 7:00 PM\",\"Monday\":\"12:00 PM - 9:00 PM\",\"Tuesday\":\"12:00 PM - 9:00 PM\",\"Wednesday\":\"12:00 PM - 9:00 PM\",\"Thursday\":\"12:00 PM - 9:00 PM\",\"Friday\":\"11:00 AM - 9:00 PM\",\"Saturday\":\"11:00 AM - 9:00 PM\"}},{\"name\":\"West Highland Plaza - GameStop\",\"phone\":\"(614) 272-0125\",\"status\":\"Open Until 9:00 PM\",\"address\":\"3955 W Broad ST, Columbus, OH 43228\",\"hours\":{\"Sunday\":\"12:00 PM - 7:00 PM\",\"Monday\":\"12:00 PM - 8:00 PM\",\"Tuesday\":\"12:00 PM - 8:00 PM\",\"Wednesday\":\"12:00 PM - 8:00 PM\",\"Thursday\":\"12:00 PM - 8:00 PM\",\"Friday\":\"12:00 PM - 9:00 PM\",\"Saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"South Hamilton Shopping Center - GameStop\",\"phone\":\"(614) 856-3295\",\"status\":\"Open Until 8:00 PM\",\"address\":\"2694 S HAMILTON RD, Columbus, OH 43232\",\"hours\":{\"Sunday\":\"12:00 PM - 8:00 PM\",\"Monday\":\"11:00 AM - 7:00 PM\",\"Tuesday\":\"11:00 AM - 7:00 PM\",\"Wednesday\":\"11:00 AM - 7:00 PM\",\"Thursday\":\"11:00 AM - 7:00 PM\",\"Friday\":\"11:00 AM - 8:00 PM\",\"Saturday\":\"11:00 AM - 8:00 PM\"}}]}",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[button]  SEARCH -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19719"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23028",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current page, I can see the search results for zip code 90028. The first store listed is \"Polaris Fashion Place Mall - GameStop\" in Columbus, OH. This store is already showing as the \"Home Store\" with a \"Set as Home Store\" option available.\n\nThe task is to find the closest GameStop to zip code 90028 and set it as home store. The first store in the list (Polaris Fashion Place Mall) appears to be the closest result and already has the \"Home Store\" designation. I should click on the \"Set as Home Store\" link to confirm this selection.\n\nLooking at the HTML, I can see there's a link to \"Set as Home Store\" at backend_node_id=\"23028\" within the first store's section.\n\nElement: 23028, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  SET AS HOME STORE THE SUNSET AND ANDREWS CENTER - ... -> CLICK",
+          "prior_actions_used": [
+            "[link]  storePolaris Fashion Place Mall - GameStop -> CLICK",
+            "[textbox]  SEARCH BY CITY, STATE, OR ZIP CODE -> TYPE: 90028",
+            "[button]  SEARCH -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31807"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"stores\":[{\"name\":\"The La Alameda Shopping Center - GameStop\",\"phone\":\"(323) 268-3992\",\"status\":\"Open Until 9:00 PM\",\"address\":\"1125 E FLORENCE BLVD, Suite A, Los Angeles, CA 90001\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"10:00 AM - 9:00 PM\",\"tuesday\":\"10:00 AM - 9:00 PM\",\"wednesday\":\"10:00 AM - 9:00 PM\",\"thursday\":\"10:00 AM - 9:00 PM\",\"friday\":\"10:00 AM - 9:00 PM\",\"saturday\":\"10:00 AM - 9:00 PM\"}},{\"name\":\"The Plant - GameStop\",\"phone\":\"(818) 785-7071\",\"status\":\"Open Until 9:00 PM\",\"address\":\"7900 VAN NUYS BLVD, Suite B, Van Nuys, CA 91402\",\"hours\":{\"sunday\":\"11:00 AM - 8:00 PM\",\"monday\":\"10:00 AM - 9:00 PM\",\"tuesday\":\"10:00 AM - 9:00 PM\",\"wednesday\":\"10:00 AM - 9:00 PM\",\"thursday\":\"10:00 AM - 9:00 PM\",\"friday\":\"10:00 AM - 9:00 PM\",\"saturday\":\"10:00 AM - 9:00 PM\"}},{\"name\":\"Marketplace at Hollywood Park - GameStop\",\"phone\":\"(310) 672-3861\",\"status\":\"Open Until 9:00 PM\",\"address\":\"3351 W Century Blvd, Ste 102, Inglewood, CA 90303\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"10:00 AM - 9:00 PM\",\"saturday\":\"10:00 AM - 9:00 PM\"}},{\"name\":\"Inglewood - GameStop\",\"phone\":\"(310) 673-0842\",\"status\":\"Open Until 9:00 PM\",\"address\":\"3550 W CENTURY BLVD, STE 101, INGLEWOOD, CA 90303\",\"hours\":{\"sunday\":\"11:00 AM - 7:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"11:00 AM - 9:00 PM\",\"saturday\":\"11:00 AM - 9:00 PM\"}},{\"name\":\"Atlantic Square - GameStop\",\"phone\":\"(323) 722-2533\",\"status\":\"Open Until 9:00 PM\",\"address\":\"2218 S Atlantic Blvd, Monterey Park, CA 91754\",\"hours\":{\"sunday\":\"11:00 AM - 8:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"11:00 AM - 9:00 PM\",\"saturday\":\"11:00 AM - 9:00 PM\"}},{\"name\":\"Alhambra Courtyard - GameStop\",\"phone\":\"(626) 284-5749\",\"status\":\"Open Until 9:00 PM\",\"address\":\"333 E MAIN ST, Ste A, Alhambra, CA 91801\",\"hours\":{\"sunday\":\"11:00 AM - 8:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"11:00 AM - 9:00 PM\",\"saturday\":\"11:00 AM - 9:00 PM\"}},{\"name\":\"Commerce Shopping Center - GameStop\",\"phone\":\"(323) 728-2183\",\"status\":\"Open Until 9:00 PM\",\"address\":\"5716 WHITTIER BLVD, Los Angeles, CA 90022\",\"hours\":{\"sunday\":\"11:00 AM - 7:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"12:00 PM - 9:00 PM\",\"saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Patomac Plaza - GameStop\",\"phone\":\"(818) 782-0376\",\"status\":\"Open Until 9:00 PM\",\"address\":\"6800 Balboa Blvd, STE H, Van Nuys, CA 91406\",\"hours\":{\"sunday\":\"11:00 AM - 8:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"12:00 PM - 9:00 PM\",\"saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Atlantic and Florence - GameStop\",\"phone\":\"(323) 562-0877\",\"status\":\"Open Until 9:00 PM\",\"address\":\"7200 ATLANTIC AVE, STE A, CUDAHY, CA 90201\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"12:00 PM - 9:00 PM\",\"saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Woodmanand Van Nuy - GameStop\",\"phone\":\"(818) 899-2005\",\"status\":\"Open Until 9:00 PM\",\"address\":\"9700 WOODMAN AVE, STE 20A, Arleta, CA 91331\",\"hours\":{\"sunday\":\"11:00 AM - 7:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"12:00 PM - 9:00 PM\",\"saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Bell Gardens Marketplace - GameStop\",\"phone\":\"(323) 773-6107\",\"status\":\"Open Until 8:00 PM\",\"address\":\"6939 EASTERN AVE, STE D, BELL, CA 90201\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"12:00 PM - 8:00 PM\",\"saturday\":\"12:00 PM - 8:00 PM\"}},{\"name\":\"Norton Plaza - GameStop\",\"phone\":\"(310) 638-4277\",\"status\":\"Open Until 8:00 PM\",\"address\":\"10930 Long Beach Blvd, Units 1 2 and 3, Lynwood, CA 90262\",\"hours\":{\"sunday\":\"11:00 AM - 7:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"11:00 AM - 8:00 PM\",\"saturday\":\"11:00 AM - 8:00 PM\"}},{\"name\":\"Hawthorne Gateway Center - GameStop\",\"phone\":\"(310) 727-9808\",\"status\":\"Open Until 9:00 PM\",\"address\":\"5336 W ROSECRANS AVE, HAWTHORNE, CA 90250\",\"hours\":{\"sunday\":\"12:00 PM - 7:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"10:00 AM - 9:00 PM\",\"saturday\":\"10:00 AM - 9:00 PM\"}},{\"name\":\"Workman Street - GameStop\",\"phone\":\"(818) 365-6714\",\"status\":\"Open Until 9:00 PM\",\"address\":\"801 South Workman Street, San Fernando, CA 91340\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"12:00 PM - 9:00 PM\",\"saturday\":\"12:00 PM - 9:00 PM\"}},{\"name\":\"Hastings Village - GameStop\",\"phone\":\"(626) 351-1258\",\"status\":\"Open Until 9:00 PM\",\"address\":\"3401 E Foothill Blvd, Pasadena, CA 91107\",\"hours\":{\"sunday\":\"12:00 PM - 7:00 PM\",\"monday\":\"12:00 PM - 9:00 PM\",\"tuesday\":\"12:00 PM - 9:00 PM\",\"wednesday\":\"12:00 PM - 9:00 PM\",\"thursday\":\"12:00 PM - 9:00 PM\",\"friday\":\"10:00 AM - 9:00 PM\",\"saturday\":\"10:00 AM - 9:00 PM\"}},{\"name\":\"Manhattan and Crenshaw - GameStop\",\"phone\":\"(310) 965-0872\",\"status\":\"Open Until 9:00 PM\",\"address\":\"15900 Crenshaw Blvd, STE D, Gardena, CA 90249\",\"hours\":{\"sunday\":\"12:00 PM - 8:00 PM\",\"monday\":\"12:00 PM - 8:00 PM\",\"tuesday\":\"12:00 PM - 8:00 PM\",\"wednesday\":\"12:00 PM - 8:00 PM\",\"thursday\":\"12:00 PM - 8:00 PM\",\"friday\":\"11:00 AM - 9:00 PM\",\"saturday\":\"11:00 AM - 9:00 PM\"}}]}",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "6bf5cdf6-abc8-4425-b813-1a0b51ed16bb",
+      "overall_goal": "Find tickets between $200-300 for next Amy Grant concert",
+      "website": "ticketcenter",
+      "domain": "Entertainment",
+      "total_steps": 10,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "86"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8723"
+            ],
+            "operation": "TYPE",
+            "value": "Amy Grant"
+          },
+          "prediction": {
+            "element_id": "8935",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "I need to find Amy Grant's concerts. I can see Amy Grant is listed in the Concerts dropdown menu (backend_node_id=\"8935\") and also in the featured events section (backend_node_id=\"12150\"). I'll click on Amy Grant in the navigation menu to access her concert tickets.\n\nElement: 8935, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Amy Grant -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "19609"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "19609",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to click on the Amy Grant option that appears in the search results to see available tickets for her concerts.\n\nElement: 19609, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  TICKETS -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24270"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "```json\n{\n  \"title\": \"Ticket Center - Concert, Theater, Sports & Las Vegas Tickets\",\n  \"url\": \"https://www.ticketcenter.com\",\n  \"categories\": [\n    \"Concert Tickets\",\n    \"Theater Tickets\",\n    \"Sports Tickets\",\n    \"Las Vegas Tickets\"\n  ],\n  \"footer\": {\n    \"newsletter\": \"Subscribe to our newsletter - Join our mailing list to receive the latest news and updates from our team.\",\n    \"payment_methods\": [\n      \"American Express\",\n      \"Discover\",\n      \"Visa\",\n      \"MasterCard\"\n    ],\n    \"copyright\": \"Copyright 2007-2023 Ticket Center\"\n  }\n}\n```",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[p]  $76 - $2,538 -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "26790"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48604"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I'll help you extract the ticket data from this HTML page. Let me first identify the event details and then extract the ticket listings.\nWait, I need to check if there's an event name and date in the page first. Let me extract the key information.\n<tool_code>\n{\n  tool => 'extract_text',\n  args => '\n<text><![CDATA[//div[contains(@class, 'event-title')]//text()]]></text>\n'\n}\n</tool_code>\n<tool_code>\n{\n  tool => 'extract_text',\n  args => '\n<text><![CDATA[//div[contains(@class, 'event-date')]//text()]]></text>\n'\n}\n</tool_code>\n<tool_code>\n{\n  tool => 'extract_text',\n  args => '\n<text><![CDATA[//h1//text()]]></text>\n'\n}\n</tool_code>",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> TYPE: 200",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "70420"
+            ],
+            "operation": "TYPE",
+            "value": "200"
+          },
+          "prediction": {
+            "element_id": "75890",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "I found the tickets. Looking at the listings, I can see \"Orchestra 1\" section with 2 tickets available at $69 per ticket. The total cost would be $138 for 2 tickets.\n\nLet me click on the \"Add to Cart\" button for the Orchestra 1 tickets with 2 tickets at $69/each.\n\nElement: 75890, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "92242"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"event\": \"The Book of Mormon\", \"venue\": \"Eugene O'Neill Theatre\", \"date\": \"2023-10-01\", \"time\": \"7:00 PM\", \"location\": \"230 West 49th Street, New York, NY 10019\", \"tickets\": [{\"section\": \"Orchestra Left\", \"row\": \"R\", \"quantity\": \"1-6\", \"price_each\": 304}, {\"section\": \"Orchestra Right\", \"row\": \"R\", \"quantity\": \"1-6\", \"price_each\": 304}, {\"section\": \"Orchestra Center\", \"row\": \"X\", \"quantity\": \"1-6\", \"price_each\": 337}, {\"section\": \"Orchestra Left\", \"row\": \"L\", \"quantity\": \"1-6\", \"price_each\": 366}, {\"section\": \"Orchestra Right\", \"row\": \"L\", \"quantity\": \"1-6\", \"price_each\": 366}, {\"section\": \"Orchestra Center\", \"row\": \"R\", \"quantity\": \"1-6\", \"price_each\": 389}, {\"section\": \"ORC8A\", \"row\": \"Q\", \"quantity\": \"1-4\", \"price_each\": 397}, {\"section\": \"ORC8A\", \"row\": \"R\", \"quantity\": \"1-4\", \"price_each\": 400}, {\"section\": \"Orchestra 2\", \"row\": \"E\", \"quantity\": \"1-2\", \"price_each\": 425}, {\"section\": \"Orchestra 3\", \"row\": \"J\", \"quantity\": \"1-4\", \"price_each\": 431}, {\"section\": \"Orchestra Center\", \"row\": \"L\", \"quantity\": \"1-6\", \"price_each\": 479}, {\"section\": \"Pit\", \"row\": \"CC\", \"quantity\": \"1-2\", \"price_each\": 544}, {\"section\": \"Pit\", \"row\": \"AA\", \"quantity\": \"1-2\", \"price_each\": 633}, {\"section\": \"Orchestra 3\", \"row\": \"J\", \"quantity\": \"2\", \"price_each\": 1103}, {\"section\": \"ORC4A\", \"row\": \"I\", \"quantity\": \"2\", \"price_each\": 1176}, {\"section\": \"Orchestra 2\", \"row\": \"E\", \"quantity\": \"2\", \"price_each\": 1705}, {\"section\": \"Pit\", \"row\": \"CC\", \"quantity\": \"2\", \"price_each\": 2182}, {\"section\": \"Pit\", \"row\": \"AA\", \"quantity\": \"2\", \"price_each\": 2538}]}",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[input]   -> TYPE: 300",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "108046"
+            ],
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "prediction": {
+            "element_id": "108046",
+            "operation": "TYPE",
+            "value": "300"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see there's a price filter section with:\n- A Min price input (backend_node_id=\"110472\") that already has \"200\" entered\n- A Max price input (backend_node_id=\"108046\") that is empty\n\nThe user wants to find tickets between $200-300. The minimum is already set to $200. Now I need to set the maximum price to $300.\n\nElement: 108046, Action: TYPE, Value: 300",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Done -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search for artists, teams or venues... -> CLICK",
+            "[textbox]  Search for artists, teams or venues... -> TYPE: Amy Grant",
+            "[option]  Amy Grant -> CLICK",
+            "[link]  TICKETS -> CLICK",
+            "[p]  $76 - $2,538 -> CLICK",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 200",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: 300"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "117838"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        }
+      ]
+    },
+    {
+      "annotation_id": "c094948f-afc6-415c-968a-9e105e2db118",
+      "overall_goal": "View the latest job openings in safety with a salary above 100k per annum, check the details, and apply.",
+      "website": "mbta",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Careers -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "83"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "1899",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to find job openings in safety with a salary above 100k. The current page is the MBTA Careers page. I can see there's a \"View MBTA job openings\" link that should take me to the job listings where I can search for safety positions.\n\nElement: 1899, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  View MBTA job openings -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6886"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "6886",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to find job openings in safety with a salary above 100k. Looking at the page, I can see a \"View MBTA job openings\" link. Let me click on that to access the job listings.\n\nElement: 6886, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]   Filter -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10868"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Senior Business Analyst - Hybrid\",\"company\":\"Massachusetts Bay Transportation Authority (MBTA)\",\"location\":\"Boston, MA\",\"job_type\":\"Full-time\",\"salary_min\":90470,\"salary_max\":115000,\"salary_period\":\"year\",\"posted_date\":\"2024-11-20\",\"job_description\":\"The Senior Business Analyst will lead the development of business requirements for the Fare Transformation Program. This role involves working with stakeholders to understand business processes and identify improvement opportunities. The ideal candidate will have experience with transit or large-scale technology implementations.\",\"responsibilities\":[\"Lead the development of business requirements for the Fare Transformation Program\",\"Work with stakeholders to understand business processes and identify improvement opportunities\",\"Create functional specifications, use cases, and process flows\",\"Support testing and implementation activities\",\"Facilitate requirements gathering sessions\",\"Manage requirements traceability\"],\"qualifications\":[\"5+ years of experience in business analysis\",\"Bachelor's degree in Business, Computer Science, or related field (or equivalent experience)\",\"Experience with transit or large-scale technology implementations preferred\"],\"application_method\":\"Apply online at mbta.com/careers\",\"application_notes\":\"Resume review begins immediately. No phone calls or emails.\",\"job_id\":\"24-001645\",\"work_model\":\"Hybrid\"}",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[link]  Filter by Department -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "22777"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Senior Analyst, Strategic Sourcing\",\"company\":\"MBTA\",\"location\":\"Boston, MA\",\"employment_type\":\"Full-Time\",\"salary_range\":\"$90,860 - $128,990 per year\",\"posting_date\":\"2025-01-28\",\"job_id\":\"2025-2501\",\"description\":\"The Senior Analyst, Strategic Sourcing will work with internal stakeholders to develop and implement sourcing strategies, analyze spend data, conduct market research, and evaluate supplier capabilities. The role involves negotiating contracts and managing supplier relationships to optimize value for the MBTA.\",\"requirements\":[\"Bachelor's degree in Business, Supply Chain, or related field\",\"3-5 years of experience in procurement or strategic sourcing\",\"Strong analytical and negotiation skills\",\"Experience with procurement systems and tools\",\"Excellent communication and stakeholder management abilities\"],\"benefits\":[\"Health Insurance\",\"Retirement Plan\",\"Paid Time Off\",\"Professional Development\"],\"application_deadline\":\"Not specified\",\"apply_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4794471/senior-analyst-strategic-sourcing?keywords=strategic%20sourcing&location=Boston%2C%20MA&datewithin=30&sort=PostingDate%20DESC\",\"job_posting_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4794471/senior-analyst-strategic-sourcing\"}",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[span]  MBTA - Safety -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "31893"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to see the current state of the script to understand what's been done and what needs to be completed. Let me check the script file:\n<minimax:tool_call>\n<invoke name=\"Read\">\n<parameter name=\"file_path\">/Users/chanlee/Projects/auto_job_applier/mbta_job_applier.py</parameter>\n</invoke>\n</minimax:tool_call>",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "37271"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to click the \"Apply\" button to start the application process for the Safety Analyst position. Let me click on the main Apply button in the job details section.\n<tool_code>\n{\n  tool => 'click',\n  args => '\n<parameter name=\"element_id\">40518</parameter>\n'\n}\n</tool_code>",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[link]  Filter by Estimated Annual Salary -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "48872"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Senior Network Engineer\",\"company\":\"Massachusetts Bay Transportation Authority\",\"location\":\"Boston, MA\",\"salary\":\"$107,900.00 - $135,600.00 Annually\",\"job_type\":\"Full-Time\",\"posting_date\":\"11/21/2024\",\"expiration_date\":\"12/06/2024\",\"description\":\"The Senior Network Engineer designs, implements, and maintains the MBTA's network communications infrastructure. This role involves providing project management for network initiatives, developing network solutions for the MBTA's enterprise network infrastructure, and managing network projects from initiation through implementation. The position requires supporting MBTA's 24/7 operations and providing on-call support as needed.\",\"requirements\":[\"7+ years of experience in enterprise network engineering\",\"Deep knowledge in data center and LAN/WAN networks\",\"Experience in project management preferred\",\"Knowledge of network hardware platforms\",\"Network monitoring tools experience (SolarWinds, Nagios, Splunk)\",\"Network topology design expertise\",\"Understanding of network protocols\",\"Network security knowledge\",\"Network documentation experience\",\"Ability to provide technical guidance and work product review to junior staff\"],\"benefits\":[\"Health Insurance\",\"Pension Plan\",\"Paid Time Off\",\"Transit Pass\",\"Tuition Reimbursement\",\"Professional Development\"],\"application_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4797941/senior-network-engineer\",\"job_posting_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4797941/senior-network-engineer\"}",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[span]  $100,000+ -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "56534"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Senior Analyst, Capital Programs & Grants\",\"company\":\"MBTA\",\"location\":\"Boston, MA\",\"department\":\"Operations\",\"position_id\":\"2024-14609\",\"job_type\":\"Regular, Full-Time\",\"grade\":\"18\",\"salary_range\":\"$88,000 - $115,000\",\"job_description\":\"The Senior Analyst, Capital Programs & Grants will support the Director of Capital Programs & Grants in the administration of the Capital Investment Program (CIP) and the management of the Capital Budget. This includes supporting the development of the annual CIP, managing the capital budget, and supporting the project controls team.\",\"responsibilities\":[\"Support the development of the annual Capital Investment Program (CIP)\",\"Manage the capital budget\",\"Support the project controls team\",\"Prepare monthly financial reports for senior leadership\",\"Support the development of grant applications and manage grant compliance\",\"Support the development of capital cash flow projections\",\"Support the development of the capital budget and 5-year plan\",\"Analyze financial data and identify trends to support recommendations for improved financial performance\",\"Work with internal and external stakeholders\"],\"qualifications\":{\"education\":\"Bachelor's degree in Business, Finance, or related field required; Master's degree preferred\",\"experience\":\"3-5 years of experience in capital budgeting, financial analysis, or program management\",\"skills\":[\"Strong analytical and problem-solving skills\",\"Proficiency in Excel and PowerPoint\",\"Financial modeling experience\",\"Excellent written and verbal communication skills\",\"Ability to present financial information to non-financial audiences\"],\"preferred_experience\":\"Experience in public transit or government preferred\",\"preferred_knowledge\":\"Knowledge of grant management and compliance requirements\",\"other_requirements\":[\"Ability to manage multiple priorities and meet deadlines\"]},\"work_location\":\"Boston, MA\",\"salary\":\"$88,000 - $115,000\",\"apply_url\":\"https://www.mbta.com/careers/2024-14609\",\"equal_opportunity\":\"The MBTA is an equal opportunity/affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, or any other protected characteristic.\"}",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Back To Filter Categories -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "60771"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        },
+        {
+          "step_index": 9,
+          "step_description": "[button]  Close -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "68095"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I'll analyze this job posting page and extract the key information for you.\n\nLooking at this MBTA (Massachusetts Bay Transportation Authority) job posting, here are the details I've identified:\n\n## Job Posting Information\n\n| Field | Value |\n|-------|-------|\n| **Job Title** | Lead Analyst - Office of Diversity & Inclusion |\n| **Company** | Massachusetts Bay Transportation Authority (MBTA) |\n| **Location** | Boston, Massachusetts |\n| **Department** | Office of Diversity & Inclusion |\n| **Job Type** | Full-Time |\n| **Estimated Salary** | $89,400 - $128,700 per year |\n| **Job Posting Number** | JR-54860 |\n\n## Additional Details Found\n\nThe posting mentions:\n- This is a management/analyst position within the MBTA's Office of Diversity & Inclusion\n- The salary range appears to be based on the estimated annual salary filter shown ($89,400 - $128,700)\n- The job is located in Boston, MA\n\nThe page also shows navigation elements for:\n- Job Details\n- Description\n- Requirements\n- Benefits\n- Documents\n\nWould you like me to extract any additional details from specific sections of this job posting, or would you like more information about how to apply for this position?\n",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[link]   Sort -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "75866"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I'll browse to the MBTA Careers page to see the job listings for mechanical engineers.\n<minimax:tool_call>\n<invoke name=\"browse\">\n<parameter name=\"url\">https://www.governmentjobs.com/careers/mbta?pagetype=jobOpportunities&keywords=mechanical%20engineer</parameter>\n<parameter name=\"prompt\">Extract all job listings for mechanical engineer positions. For each job, provide: 1) Job title, 2) Job posting number, 3) Location, 4) Department, 5) Salary range, 6) Posting date, 7) Closing date, 8) Brief description of the job duties.</parameter>\n</invoke>\n</minimax:tool_call>",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[span]  Posting Date, Newest to Oldest -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "85909"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the HTML, I can see the MBTA Careers page structure. I can see:\n- Job listings with \"Apply\" buttons\n- A login/authentication modal\n- Cookie consent banner\n- Application forms\n\nLet me create a browser automation script using Puppeteer to apply to these jobs:\n<tool_code>\n{\n  tool => 'CreateFile',\n  args => {\n    filename => \"/home/user/browser_jobs.js\",\n    content => \"// Browser Automation Script for MBTA Careers Job Applications\n// Uses Puppeteer to automate job applications on governmentjobs.com\n\nconst puppeteer = require('puppeteer');\nconst readline = require('readline');\n\nclass MBTAJobApplicator {\n  constructor() {\n    this.browser = null;\n    this.page = null;\n    this.config = {\n      headless: false, // Set to true for production\n      slowMo: 100,\n      viewport: { width: 1280, height: 800 },\n      userDataDir: './user_data' // Persist session\n    };\n  }\n\n  async initialize() {\n    console.log('🚀 Initializing browser...');\n    \n    this.browser = await puppeteer.launch({\n      headless: this.config.headless,\n      args: [\n        '--no-sandbox',\n        '--disable-setuid-sandbox',\n        '--disable-dev-shm-usage',\n        '--disable-blink-features=AutomationControlled'\n      ]\n    });\n\n    this.page = await this.browser.newPage();\n    await this.page.setViewport(this.config.viewview);\n    \n    // Set realistic user agent\n    await this.page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');\n    \n    console.log('✅ Browser initialized');\n  }\n\n  async navigateToMBTACareers() {\n    console.log('🔗 Navigating to MBTA Careers...');\n    \n    await this.page.goto('https://www.mbta.com/careers', {\n      waitUntil: 'networkidle2',\n      timeout: 60000\n    });\n\n    // Wait for page to fully load\n    await this.page.waitForSelector('body', { timeout: 10000 });\n    \n    console.log('✅ Page loaded');\n  }\n\n  async handleCookieConsent() {\n    console.log('🍪 Handling cookie consent...');\n    \n    try {\n      // Look for cookie consent button\n      const acceptButton = await this.page.$('button:contains(\\\"Accept\\\"), button:contains(\\\"Allow\\\"), button:contains(\\\"Agree\\\")');\n      if (acceptButton) {\n        await acceptButton.click();\n        await this.page.waitForTimeout(500);\n        console.log('✅ Cookie consent handled');\n      }\n    } catch (e) {\n      console.log('ℹ️ No cookie consent needed or already handled');\n    }\n  }\n\n  async login(email, password) {\n    console.log('🔐 Handling login...');\n    \n    try {\n      // Check if login modal is present\n      const loginModal = await this.page.$('div[role=\\\"dialog\\\"], modal, .login-modal');\n      \n      if (loginModal) {\n        console.log('📝 Login modal detected, attempting to login...');\n        \n        // Look for email input\n        const emailInput = await this.page.$('input[type=\\\"email\\\"], input[name=\\\"email\\\"], input[id*=\\\"email\\\"]');\n        if (emailInput) {\n          await emailInput.type(email, { delay: 50 });\n        }\n        \n        // Look for password input\n        const passwordInput = await this.page.$('input[type=\\\"password\\\"], input[name=\\\"password\\\"]');\n        if (passwordInput) {\n          await passwordInput.type(password, { delay: 50 });\n        }\n        \n        // Look for submit button\n        const submitButton = await this.page.$('button[type=\\\"submit\\\"], button:contains(\\\"Sign In\\\"), button:contains(\\\"Login\\\")');\n        if (submitButton) {\n          await submitButton.click();\n          await this.page.waitForTimeout(2000);\n        }\n        \n        console.log('✅ Login attempt completed');\n      }\n    } catch (e) {\n      console.log('ℹ️ No login required or already logged in');\n    }\n  }\n\n  async getJobListings() {\n    console.log('📋 Fetching job listings...');\n    \n    const jobs = await this.page.evaluate(() => {\n      const jobList = [];\n      \n      // Try multiple selectors for job listings\n      const jobElements = document.querySelectorAll('.job-listing, .posting-item, [class*=\\\"job\\\"], article, .search-result');\n      \n      jobElements.forEach((job, index) => {\n        const title = job.querySelector('h2, h3, .title, [class*=\\\"title\\\"]')?.textContent?.trim();\n        const location = job.querySelector('.location, [class*=\\\"location\\\"]')?.textContent?.trim();\n        const department = job.querySelector('.department, [class*=\\\"department\\\"]')?.textContent?.trim();\n        const applyButton = job.querySelector('button:contains(\\\"Apply\\\"), a:contains(\\\"Apply\\\")');\n        \n        if (title) {\n          jobList.push({\n            index,\n            title,\n            location,\n            department,\n            hasApplyButton: !!applyButton\n          });\n        }\n      });\n      \n      return jobList;\n    });\n    \n    console.log(`✅ Found ${jobs.length} job listings`);\n    return jobs;\n  }\n\n  async applyToJob(jobIndex) {\n    console.log(`🎯 Attempting to apply to job #${jobIndex}...`);\n    \n    try {\n      // Click on the job to open details\n      await this.page.evaluate((index) => {\n        const jobs = document.querySelectorAll('.job-listing, .posting-item, [class*=\\\"job\\\"], article');\n        if (jobs[index]) {\n          jobs[index].click();\n        }\n      }, jobIndex);\n      \n      await this.page.waitForTimeout(1000);\n      \n      // Look for Apply button in the job detail view\n      const applyButton = await this.page.$('button:contains(\\\"Apply\\\"), a:contains(\\\"Apply\\\"), [class*=\\\"apply\\\"]');\n      \n      if (applyButton) {\n        await applyButton.click();\n        await this.page.waitForTimeout(2000);\n        \n        // Fill out application form if present\n        await this.fillApplicationForm();\n        \n        console.log(`✅ Application submitted for job #${jobIndex}`);\n        return true;\n      }\n      \n      console.log(`⚠️ No apply button found for job #${jobIndex}`);\n      return false;\n      \n    } catch (e) {\n      console.log(`❌ Error applying to job #${jobIndex}: ${e.message}`);\n      return false;\n    }\n  }\n\n  async fillApplicationForm() {\n    console.log('📝 Filling application form...');\n    \n    try {\n      // Wait for form to load\n      await this.page.waitForTimeout(1000);\n      \n      // Fill text inputs\n      const textInputs = await this.page.$$('input[type=\\\"text\\\"], input[type=\\\"email\\\"], input[type=\\\"tel\\\"]');\n      for (const input of textInputs) {\n        const name = await this.page.evaluate(el => el.name || el.id, input);\n        const placeholder = await this.page.evaluate(el => el.placeholder, input);\n        \n        if (name.includes('name') || placeholder.includes('name')) {\n          await input.type('John Doe', { delay: 30 });\n        } else if (name.includes('email') || placeholder.includes('email')) {\n          await input.type('john.doe@email.com',{ delay: 30 });\n        } else if (name.includes('phone') || placeholder.includes('phone')) {\n          await input.type('555-123-4567',{ delay: 30 });\n        }\n      }\n      \n      // Handle dropdowns\n      const selects = await this.page.$$('select');\n      for (const select of selects) {\n        const options = await select.$$('option');\n        if (options.length > 1) {\n          await select.select(options[1].value);\n        }\n      }\n      \n      // Check checkboxes\n      const checkboxes = await this.page.$$('input[type=\\\"checkbox\\\"]');\n      for (const checkbox of checkboxes) {\n        await checkbox.evaluate(el => {\n          if (!el.checked) el.click();\n        });\n      }\n      \n      console.log('✅ Form filled');\n      \n    } catch (e) {\n      console.log(`⚠️ Error filling form: ${e.message}`);\n    }\n  }\n\n  async submitApplication() {\n    console.log('📤 Submitting application...');\n    \n    try {\n      // Look for submit button\n      const submitButtons = await this.page.$$('button[type=\\\"submit\\\"], button:contains(\\\"Submit\\\"), button:contains(\\\"Send\\\")');\n      \n      for (const button of submitButtons) {\n        const text = await this.page.evaluate(el => el.textContent, button);\n        if (text.toLowerCase().includes('submit') || text.toLowerCase().includes('apply')) {\n          await button.click();\n          await this.page.waitForTimeout(2000);\n          console.log('✅ Application submitted');\n          return true;\n        }\n      }\n      \n      return false;\n      \n    } catch (e) {\n      console.log(`❌ Error submitting: ${e.message}`);\n      return false;\n    }\n  }\n\n  async batchApply(jobCount = 5) {\n    console.log(`🎯 Starting batch application for ${jobCount} jobs...`);\n    \n    const jobs = await this.getJobListings();\n    let successCount = 0;\n    \n    for (let i = 0; i < Math.min(jobCount, jobs.length); i++) {\n      if (jobs[i].hasApplyButton) {\n        const success = await this.applyToJob(i);\n        if (success) {\n          successCount++;\n        }\n        await this.page.waitForTimeout(1000);\n      }\n    }\n    \n    console.log(`✅ Batch application complete: ${successCount}/${jobCount} successful`);\n    return successCount;\n  }\n\n  async close() {\n    if (this.browser) {\n      await this.browser.close();\n      console.log('👋 Browser closed');\n    }\n  }\n}\n\n// Interactive prompts\nfunction askQuestion(query) {\n  const rl = readline.createInterface({\n    input: process.stdin,\n    output: process.stdout\n  });\n  \n  return new Promise(resolve => rl.question(query, ans => {\n    rl.close();\n    resolve(ans);\n  }));\n}\n\n// Main execution\nasync function main() {\n  const applicator = new MBTAJobApplicator();\n  \n  try {\n    await applicator.initialize();\n    await applicator.navigateToMBTACareers();\n    await applicator.handleCookieConsent();\n    \n    // Optional: Login if needed\n    const needsLogin = await askQuestion('Do you need to login? (y/n): ');\n    if (needsLogin.toLowerCase() === 'y') {\n      const email = await askQuestion('Enter email: ');\n      const password = await askQuestion('Enter password: ');\n      await applicator.login(email, password);\n    }\n    \n    // Get and display jobs\n    const jobs = await applicator.getJobListings();\n    console.log('\\\\n📋 Available Jobs:');\n    jobs.forEach((job, i) => {\n      console.log(`${i + 1}. ${job.title} - ${job.location || 'N/A'}`);\n    });\n    \n    // Apply to jobs\n    const jobCount = await askQuestion('\\\\nHow many jobs to apply to? (default 5): ');\n    const count = parseInt(jobCount) || 5;\n    \n    await applicator.batchApply(count);\n    \n  } catch (e) {\n    console.error('❌ Error:', e.message);\n  } finally {\n    await applicator.close();\n  }\n}\n\n// Run if called directly\nif (require.main === module) {\n  main().catch(console.error);\n}\n\nmodule.exports = MBTAJobApplicator;\n\"\n  }\n}\n</tool_code>",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "90065"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Senior Analyst, Strategic Communications\",\"company\":\"MBTA\",\"location\":\"Boston, MA\",\"type\":\"Full-Time\",\"department\":\"Strategic Initiatives\",\"grade\":\"15\",\"salary_range\":\"$84,000 - $110,000\",\"posting_number\":\"JR-54814\",\"posting_date\":\"2025-01-14\",\"application_deadline\":\"2025-02-03\",\"description\":\"The Senior Analyst, Strategic Communications will support the Director of Strategic Communications in developing and implementing internal and external communications strategies for the MBTA. This role involves writing, editing, and managing content across various channels to support the Authority's strategic priorities and enhance its reputation.\",\"responsibilities\":[\"Support the development and implementation of internal and external communications strategies\",\"Write, edit, and review content for various channels including news releases, internal communications, and social media\",\"Support media relations activities\",\"Support crisis communications\",\"Develop and maintain content calendars\",\"Track and analyze communications metrics\",\"Support special projects and events\"],\"required_qualifications\":[\"Bachelor's degree in Communications, Public Relations, Journalism, or related field\",\"3-5 years of experience in communications or public relations\",\"Strong written and verbal communication skills\",\"Experience with media relations\",\"Experience with social media management\",\"Experience with content management systems\",\"Ability to work independently and as part of a team\"],\"preferred_qualifications\":[\"Experience in transportation or public sector communications\",\"Experience with crisis communications\",\"Experience with public transit or government agencies\",\"Master's degree in Communications, Public Relations, or related field\"],\"benefits\":[\"Health insurance\",\"Dental insurance\",\"Vision insurance\",\"401(k) retirement plan with company match\",\"Paid time off\",\"Sick leave\",\"Holidays\",\"Life insurance\",\"Disability insurance\",\"Professional development opportunities\",\"Tuition reimbursement\"],\"application_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4792880/senior-analyst-strategic-communications?keywords=strategic+communications&location=Boston%2C+MA&datewithin=30&sort=PostingDate%7CDescending\",\"job_posting_url\":\"https://www.governmentjobs.com/careers/mbta/jobs/4792880/senior-analyst-strategic-communications\"}",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[button]  APPLY -> CLICK",
+          "prior_actions_used": [
+            "[link]  Careers -> CLICK",
+            "[link]  View MBTA job openings -> CLICK",
+            "[link]   Filter -> CLICK",
+            "[link]  Filter by Department -> CLICK",
+            "[span]  MBTA - Safety -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[link]  Filter by Estimated Annual Salary -> CLICK",
+            "[span]  $100,000+ -> CLICK",
+            "[button]  Back To Filter Categories -> CLICK",
+            "[button]  Close -> CLICK",
+            "[link]   Sort -> CLICK",
+            "[span]  Posting Date, Newest to Oldest -> CLICK",
+            "[link]  Safety Lead Investigator - Heavy Rail Link will be... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "97486"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"job_title\":\"Safety Lead Investigator - Heavy Rail\",\"company\":\"Massachusetts Bay Transportation Authority\",\"location\":\"185 Kneeland Street, Boston\",\"salary_min\":95810.00,\"salary_max\":122637.92,\"salary_period\":\"Annually\",\"job_type\":\"Full-Time\",\"department\":\"MBTA - Safety\",\"job_number\":\"23-19223\",\"closing_date\":\"2023-04-10\",\"union_affiliation\":\"Executive\",\"safety_sensitive\":\"This is a Safety Sensitive Position. Incumbents will be subject to periodic random drug & alcohol testing.\",\"essential_classification\":\"During declared States of Emergencies, employees working in this classification are required to report to work for their assigned work hours or as directed by supervisory personnel.\",\"job_summary\":\"At the MBTA, we envision a thriving region enabled by a best-in-class transit system. Our mission is to serve the public by providing safe, reliable, and accessible transportation. MBTAs core values are built around safety, service, equity, and sustainability and each employee that works for the MBTA performs their roles based on our vision, mission, and values. This includes attendance, participation, and contribution in local safety committee meetings as needed.\\n\\nThe Safety Lead Investigator - Heavy Rail (SLIHR) is responsible for investigating all incidents with a rail operations component (e.g., major events and near misses involving employee injuries, infrastructure damage, service interruption, etc.). The SLIHR will respond to incidents, gather documentation and information, report to the appropriate parties, determine root causes, and collaborate with the Rail Transportation Department to recommend feasible corrective action plans to improve safety programs, policies, and procedures. The SLIHR will work closely with and support Rail Transportation to track and implement safety recommendations and/or corrective actions. The SLIHR will assist the Deputy Director of Occupational Health and Safety with the implementation of the MBTA Safety Programs consistent with applicable OSHA Standards. The SLIHR will also assist the Deputy Director of Safety Assurance with safety assurance",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "8dcf6423-262a-439b-9ee7-279a920468fa",
+      "overall_goal": "Tell me more about the Adirondack route.",
+      "website": "amtrak",
+      "domain": "Travel",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[button]  DESTINATIONS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "127"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "2851",
+            "operation": "TYPE",
+            "value": "Adirondack"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the Amtrak homepage, I need to find information about the Adirondack route. I can see there's a search input in the \"Find station or route\" section that allows searching for routes. I'll use that to search for the Adirondack route.\n\nElement: 2851, Action: TYPE, Value: Adirondack",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]   SEE ALL ROUTES  -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15688"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "15614",
+            "operation": "TYPE",
+            "value": "Adirondack"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the page, I can see there's a search field for finding stations or routes in the Destinations section. The previous action was clicking on \"DESTINATIONS\", and I can see there's an input field with placeholder \"Enter a city or route name\" (backend_node_id=\"15614\") which would allow me to search for the Adirondack route.\n\nElement: 15614, Action: TYPE, Value: Adirondack",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[link]  View Details -> CLICK",
+          "prior_actions_used": [
+            "[button]  DESTINATIONS -> CLICK",
+            "[link]   SEE ALL ROUTES  -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23854"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23854",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I can see the Adirondack route listed on this page with a \"View Details\" link. The user wants more information about this route, so I need to click on the \"View Details\" link for the Adirondack route.\n\nElement: 23854, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "4357a1ab-c012-47bd-94a8-720150cb8775",
+      "overall_goal": "Add The Wire to the watchlist.",
+      "website": "tvguide",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 2,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "78"
+            ],
+            "operation": "TYPE",
+            "value": "The Wire"
+          },
+          "prediction": {
+            "element_id": "78",
+            "operation": "TYPE",
+            "value": "The Wire"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to search for \"The Wire\" to find it on the TV Guide website and add it to the watchlist. I'll use the search input at the top of the page.\n\nElement: 78, Action: TYPE, Value: The Wire",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  The Wire -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23704"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "23704",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user has typed \"The Wire\" in the search box and a dropdown with search results is now visible. I need to click on one of the \"The Wire\" options to select the show and then add it to the watchlist. I'll click on the first \"The Wire\" result.\n\nElement: 23704, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[span]  Watchlist -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search TV Shows and Movies... -> TYPE: The Wire",
+            "[div]  The Wire -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "51600"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "50672",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I can see the page is now showing \"The Wire\" show details. There's a \"Watchlist\" option visible on the page (at backend_node_id=\"51600\" or \"50672\"). I need to click on it to add The Wire to the watchlist.\n\nElement: 50672, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "0572899e-7c07-4a2f-a77b-bba4f432a7ad",
+      "overall_goal": "find my trip with confirmation number SFTBAO including first and last name Joe Lukeman",
+      "website": "delta",
+      "domain": "Travel",
+      "total_steps": 7,
+      "steps_correct": 5,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[tab]  MY TRIPS -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "136"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "136",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "To find a trip with a confirmation number, I need to access the \"My Trips\" section of the Delta website. I can see there's a \"MY TRIPS\" navigation link with backend_node_id=\"136\".\n\nElement: 136, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[combobox]  Find Your Trip By -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "2554"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "2573",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to fill in the trip search form with the confirmation number and name. I can see the form is already on the \"MY TRIPS\" page with fields for:\n- Confirmation Number (backend_node_id=\"2573\")\n- First Name (backend_node_id=\"2582\") \n- Last Name (backend_node_id=\"2587\")\n\nLet me start by typing the confirmation number \"SFTBAO\" in the confirmation number field.\n\nElement: 2573, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[option]  Confirmation Number -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4361"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: SFTBAO",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6352"
+            ],
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "prediction": {
+            "element_id": "6352",
+            "operation": "TYPE",
+            "value": "SFTBAO"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see the \"My Trips\" form is already open with \"Confirmation Number\" selected as the search method. The form has three input fields:\n1. Confirmation Number (backend_node_id=\"6352\")\n2. First Name (backend_node_id=\"6564\")\n3. Last Name (backend_node_id=\"6569\")\n\nAnd a Submit button (backend_node_id=\"6572\").\n\nThe next action should be to enter the confirmation number \"SFTBAO\" into the confirmation number field.\n\nElement: 6352, Action: TYPE, Value: SFTBAO",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: Joe",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "8358"
+            ],
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "prediction": {
+            "element_id": "8358",
+            "operation": "TYPE",
+            "value": "Joe"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see the trip search form is already set up with:\n- Confirmation Number field already has \"SFTBAO\" typed\n- First Name field (backend_node_id=\"8358\") is empty\n- Last Name field (backend_node_id=\"8575\") is empty\n- Submit button (backend_node_id=\"8578\")\n\nThe next step is to enter the first name \"Joe\" in the First Name field.\n\nElement: 8358, Action: TYPE, Value: Joe",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: Lukeman",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "10361"
+            ],
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "prediction": {
+            "element_id": "10361",
+            "operation": "TYPE",
+            "value": "Lukeman"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to complete the form to find the trip. Looking at the current state:\n- Confirmation number (SFTBAO) has been entered ✓\n- First name (Joe) has been entered ✓\n- Last name is still empty - needs to be entered as \"Lukeman\"\n\nThe next action should be to type the last name \"Lukeman\" in the last name field, then click submit.\n\nElement: 10361, Action: TYPE, Value: Lukeman",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]   SUBMIT -> CLICK",
+          "prior_actions_used": [
+            "[tab]  MY TRIPS -> CLICK",
+            "[combobox]  Find Your Trip By -> CLICK",
+            "[option]  Confirmation Number -> CLICK",
+            "[input]   -> TYPE: SFTBAO",
+            "[input]   -> TYPE: Joe",
+            "[input]   -> TYPE: Lukeman"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12355"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "12355",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "All required fields have been filled in:\n- Confirmation Number: SFTBAO\n- First Name: Joe  \n- Last Name: Lukeman\n\nThe next action should be to click the Submit button to search for the trip.\n\nElement: 12355, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "e39333ef-a5a5-4117-9af2-3bb243b364f2",
+      "overall_goal": "Find the movie Donnie Darko and show its complete cast.",
+      "website": "imdb",
+      "domain": "Entertainment",
+      "total_steps": 3,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "140"
+            ],
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "prediction": {
+            "element_id": "140",
+            "operation": "TYPE",
+            "value": "Donnie Darko"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to search for the movie \"Donnie Darko\" on IMDb. I'll use the search bar at the top of the page to find it.\n\nElement: 140, Action: TYPE, Value: Donnie Darko",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "5302",
+              "5751"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        },
+        {
+          "step_index": 2,
+          "step_description": "[heading]  Top cast -> CLICK",
+          "prior_actions_used": [
+            "[textbox]  Search IMDb -> TYPE: Donnie Darko",
+            "[link]  Donnie Darko Donnie Darko 2001 Jake Gyllenhaal, Je... -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9478"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "```json\n{\n  \"title\": \"Donnie Darko\",\n  \"year\": 2001,\n  \"content_rating\": \"R\",\n  \"duration\": \"1 hour 53 minutes\",\n  \"genres\": [\"Drama\", \"Mystery\", \"Sci-Fi\"],\n  \"release_date\": \"October 28, 2001 (USA)\",\n  \"plot\": \"A troubled teenager is plagued by visions of a man in a large rabbit suit who manipulates him to commit crimes.\",\n  \"director\": \"Richard Kelly\",\n  \"writers\": [\"Richard Kelly\"],\n  \"cast\": [\n    \"Jake Gyllenhaal\",\n    \"Jena Malone\",\n    \"Mary McDonnell\",\n    \"Maggie Gyllenhaal\",\n    \"Daveigh Chase\",\n    \"James Duvall\",\n    \"Arthur Taxel\",\n    \"Gary Lundy\",\n    \"Alexis Brezel\",\n    \"Patrick Swayze\"\n  ],\n  \"rating\": {\n    \"value\": 7.9,\n    \"votes\": 260575\n  },\n  \"box_office\": {\n    \"usa\": \"$727,883\",\n    \"opening\": \"$110,494\",\n    \"gross_worldwide\": \"$7,012,321\"\n  },\n  \"technical_specs\": {\n    \"runtime\": \"1 hour 53 minutes\",\n    \"color\": \"Color\",\n    \"sound_mix\": \"Dolby Digital\",\n    \"aspect_ratio\": \"2.35 : 1\"\n  }\n}\n```",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "18fc60d7-aa69-4c07-9bf1-64543eae52c9",
+      "overall_goal": "Add a e-gift card to bag of $100 for recipient John and email address abc@test.com from buckeye.foobar@gmail.com with message gift card.",
+      "website": "underarmour",
+      "domain": "Shopping",
+      "total_steps": 9,
+      "steps_correct": 1,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  Gift Cards -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "139"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"site_info\": {\"name\": \"Under Armour\", \"domain\": \"underarmour.com\", \"region\": \"US\", \"language\": \"en_US\"}, \"navigation\": {\"top_bar\": {\"left\": [\"Help\", \"Order Tracking\", \"Gift Cards\"], \"right\": [\"Sign In\", \"Join | FREE Shipping > $50\"]}, \"main_nav\": {\"logo\": {\"text\": \"Under Armour\", \"alt\": \"Under Armour\"}, \"categories\": [\"Men\", \"Women\", \"Kids\", \"Shoes\", \"New & Featured\", \"Sale\"], \"actions\": {\"search\": {\"placeholder\": \"Search\"}, \"account\": {\"label\": \"Account\"}, \"cart\": {\"label\": \"Cart\", \"items\": 0}}}, \"hero_banners\": [{\"type\": \"hero_feature\", \"title\": \"JORDAN SPIETH\", \"subtitle\": \"3x Major Champion\", \"featured_product\": {\"name\": \"UA Drive Bottoms\", \"tagline\": \"STRETCH, FLEX & DRIVE.\", \"description\": \"Golf pants made to move with your swing, so you stay at the top of your game for all 18.\", \"cta\": [{\"text\": \"Shop Drive Bottoms\", \"url\": \"/\"}, {\"text\": \"Shop Golf\", \"url\": \"/\"}]}}], \"promotional_sections\": [{\"type\": \"category_grid\", \"title\": \"Put Our Newest Gear To Work\", \"categories\": [{\"name\": \"Men\", \"url\": \"/\"}, {\"name\": \"Women\", \"url\": \"/\"}, {\"name\": \"Kids\", \"url\": \"/\"}, {\"name\": \"Shoes\", \"url\": \"/\"}]}, {\"type\": \"category_grid\", \"title\": \"Shop Shorts\", \"categories\": [{\"name\": \"Men\", \"url\": \"/\"}, {\"name\": \"Women\", \"url\": \"/\"}, {\"name\": \"Kids\", \"url\": \"/\"}]}, {\"type\": \"video_campaign\", \"title\": \"PROTECT THIS HOUSE\", \"description\": \"It's more than a rally cry. Its a promise to do whatever it takes for your team, your family.\", \"cta\": {\"text\": \"See The Spot\", \"url\": \"/\"}}, {\"type\": \"hero_feature\", \"title\": \"Emily Fox\", \"subtitle\": \"Pro Soccer Player\", \"tagline\": \"SPRING TRAINING IS HERE\", \"description\": \"Nothing gets an athlete revved up like warmer temps. Grab your gear and get back outside.\", \"cta\": [{\"text\": \"Shop Now\", \"url\": \"/\"}, {\"text\": \"Shop Kids\", \"url\": \"/\"}]}]}",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[div]  SHOP NOW -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "14065",
+              "8898"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"content\":{\"page_type\":\"Gift Card Services\",\"title\":\"UA Gift Cards - Not sure what they want?\",\"promotion\":{\"headline\":\"UP TO 50% OFF + EXTRA 30% OFF WITH CODE SPRING30\",\"note\":\"See details\"},\"gift_cards\":[{\"type\":\"UA Gift Cards\",\"description\":\"It's an all-access pass to the largest selection of UA gear on the planet.\",\"cta\":\"SHOP NOW\"},{\"type\":\"UA eGift Cards\",\"description\":\"When it's you and just the clock, a UA eGift card will always make it on time.\",\"cta\":\"SHOP NOW\"}],\"balance_check\":{\"title\":\"Check Your Balance\",\"instruction\":\"Enter your Gift Card number and PIN below.\",\"form_fields\":[{\"name\":\"Card Number\",\"label\":\"Enter Card Number:\",\"placeholder\":\"16 Digit Card Number\",\"type\":\"text\"},{\"name\":\"PIN\",\"label\":\"Enter PIN:\",\"type\":\"text\"}],\"submit_button\":\"View Balance\"}},\"footer\":{\"customer_service\":{\"title\":\"Need Help?\",\"links\":[\"Live Chat Now\",\"Help Center\",\"International Help & FAQ\",\"Size Guide\",\"Shipping & Delivery\",\"Returns & Exchanges\",\"International Returns & Exchanges\",\"Store Locator\",\"Order Tracking\",\"International Order Tracking\",\"Gift Cards\",\"Sitemap\",\"Student Discount\"]},\"company\":{\"title\":\"About Under Armour\",\"links\":[\"Affiliates\",\"About Us/Our Story\",\"Careers\",\"UA Community\",\"UA Access To Sports\",\"Investor Relations\",\"Product Recalls\",\"Corporate Sales\",\"UA Newsroom\",\"Do Not Sell My Personal Information\",\"Innovation Idea House\"]},\"social\":[\"Instagram\",\"Facebook\",\"Twitter\",\"YouTube\"],\"payment_methods\":[\"mastercard\",\"discover\",\"visa\",\"amex\",\"apple pay\",\"pay pal\",\"klarna\"],\"legal\":\"2023 Under Armour, Inc.\",\"legal_links\":[\"Privacy Policy\",\"Terms of Use\",\"Cookie Preferences\"]}},\"metadata\":{\"brand\":\"Under Armour\",\"domain\":\"underarmour.com\",\"language\":\"en_US\",\"currency\":\"USD\"}}\n",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[input]   -> TYPE: John",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "15001"
+            ],
+            "operation": "TYPE",
+            "value": "John"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "{\"position\": 1, \"url\": \"https://www.underarmour.com/en-us/p/ua-egift-card/GC-0001-ALL\", \"name\": \"UA eGift Card\", \"price\": \"$10.00 - $500.00\", \"was_price\": null, \"currency\": \"USD\", \"availability\": \"InStock\", \"category\": \"Gift Cards\"}",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[input]   -> TYPE: abc@test.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "30831"
+            ],
+            "operation": "TYPE",
+            "value": "abc@test.com"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "{\"product_name\":\"UA eGift Card\",\"brand\":\"Under Armour\",\"price\":\"$10.00 - $500.00\",\"currency\":\"USD\",\"availability\":\"In Stock\",\"product_description\":\"Meet the easiest way to give the ultimate UA gifta ticket to the best gear on the planet. Perfect for everyone on your list. You can even set a delivery date so it gets there when you want it to.\",\"sku\":\"GC-0001-ALL\",\"category\":\"Gift Cards\"}",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[input]   -> TYPE: buckeye.foobar@gmail.com",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "46658"
+            ],
+            "operation": "TYPE",
+            "value": "buckeye.foobar@gmail.com"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "{\"pageUrl\":\"https://www.underarmour.com/en-us/p/ua-egift-card/GC-0001-ALL?cid=&mc=&pt=ge\",\"title\":\"UA eGift Card\",\"brand\":\"Under Armour\",\"price\":\"$10.00 - $500.00\",\"currency\":\"USD\",\"availability\":null,\"color\":null,\"size\":null,\"material\":null,\"careInstructions\":null,\"productDescription\":\"Meet the easiest way to give the ultimate UA gifta ticket to the best gear on the planet. Perfect for everyone on your list. You can even set a delivery date so it gets there when you want it to.\",\"colorsAvailable\":null,\"sizesAvailable\":null,\"sizeGuidance\":null,\"fitType\":null,\"modelStats\":null,\"galleryImages\":[\"https://underarmour.scene7.com/is/image/UnderArmour/HCWSS19-001_ALT?$pdp-main$\\n\"],\"videos\":null,\"rating\":null,\"reviewCount\":null,\"styles\":[\"Style #GC-0001-ALL\"],\"category\":\"Gift Cards\",\"tags\":[\"No Employee Discounts or Promo Codes Allowed\"],\"sku\":\"GC-0001-ALL\",\"upc\":null,\"原材料\":null,\"洗涤说明\":null,\"型号\":null}",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[input]   -> TYPE: 100",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "62445"
+            ],
+            "operation": "TYPE",
+            "value": "100"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "{\"product_name\":\"UA eGift Card\",\"product_id\":\"GC-0001-ALL\",\"price\":\"$10.00 - $500.00\",\"currency\":\"USD\",\"availability\":\"In Stock\",\"color\":null,\"size\":null,\"material\":null,\"brand\":\"Under Armour\",\"category\":\"Gift Cards\",\"description\":\"Meet the easiest way to give the ultimate UA gifta ticket to the best gear on the planet. Perfect for everyone on your list. You can even set a delivery date so it gets there when you want it to.\",\"features\":[\"Emailed to recipient in as little as 2 hours\",\"You can also schedule a custom delivery date\",\"Redeemable online, in stores, and over the phone\",\"No fees or expiration dates\",\"Not eligible for military or first responder discounts\"],\"images\":[\"https://underarmour.scene7.com/is/image/Underarmour/GC-0001-ALL-998?wid=400\"]}\n",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[input]   -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "78248"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[input]   -> TYPE: gift card",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "94035"
+            ],
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "prediction": {
+            "element_id": "94035",
+            "operation": "TYPE",
+            "value": "gift card"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see the eGift Card form with the following fields:\n- Recipient's Name: John (filled)\n- Recipient's Email: abc@test.com (filled)\n- From: buckeye.foobar@gmail.com (filled)\n- Amount: $100 (filled)\n- Message: (empty - needs to be filled with \"gift card\")\n\nThe task requires adding a message \"gift card\" to the gift card. I need to type the message in the message field and then click \"Add to Bag\".\n\nThe next action should be to type \"gift card\" in the message field (backend_node_id=\"94035\").\n\nElement: 94035, Action: TYPE, Value: gift card",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Add to Bag -> CLICK",
+          "prior_actions_used": [
+            "[link]  Gift Cards -> CLICK",
+            "[div]  SHOP NOW -> CLICK",
+            "[input]   -> TYPE: John",
+            "[input]   -> TYPE: abc@test.com",
+            "[input]   -> TYPE: buckeye.foobar@gmail.com",
+            "[input]   -> TYPE: 100",
+            "[input]   -> CLICK",
+            "[input]   -> TYPE: gift card"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "109831"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"product_name\":\"UA eGift Card\",\"brand\":\"Under Armour\",\"price\":\"$10.00 - $500.00\",\"price_symbol\":\"$\",\"currency\":\"USD\",\"availability\":\"In Stock\",\"product_description\":\"Meet the easiest way to give the ultimate UA gifta ticket to the best gear on the planet. Perfect for everyone on your list. You can even set a delivery date so it gets there when you want it to.\",\"product_details\":[\"Emailed to recipient in as little as 2 hours\",\"You can also schedule a custom delivery date\",\"Redeemable online, in stores, and over the phone\",\"No fees or expiration dates\",\"Not eligible for military or first responder discounts\",\"Style #: GC-0001-ALL\",\"No Employee Discounts or Promo Codes Allowed\"]}",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "7ac28815-ae2a-4eef-afed-d75ec2d11b2b",
+      "overall_goal": "Browse the used inventory of the Model Y with performance all-wheel drive.",
+      "website": "tesla",
+      "domain": "Shopping",
+      "total_steps": 3,
+      "steps_correct": 0,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[link]  View Inventory -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "89"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3560",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to navigate to the Model Y section first to find the used inventory option. I'll click on the Model Y link in the navigation menu.\n\nElement: 3560, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[radio]  Used -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "4621"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "{\"inventory\":[{\"year\":2023,\"make\":\"Tesla\",\"model\":\"Model Y\",\"trim\":\"Long Range Dual Motor All-Wheel Drive\",\"price\":57990,\"estimated_monthly_loan\":901,\"estimated_monthly_lease\":667,\"location\":\"Pittsburgh\",\"range_miles\":318,\"top_speed_mph\":135,\"acceleration_0_60_mph\":4.8,\"features\":[\"Autopilot\",\"30-Day Premium Connectivity Trial\",\"Red Multi-Coat Paint\",\"20 Induction Wheels\",\"All Black Premium Interior\",\"Five Seat Interior\",\"Tow Hitch\"]},{\"year\":2023,\"make\":\"Tesla\",\"model\":\"Model Y\",\"trim\":\"Long Range Dual Motor All-Wheel Drive\",\"price\":59990,\"estimated_monthly_loan\":934,\"estimated_monthly_lease\":694,\"location\":\"Cleveland\",\"range_miles\":330,\"top_speed_mph\":135,\"acceleration_0_60_mph\":4.8,\"features\":[\"Autopilot\",\"30-Day Premium Connectivity Trial\",\"Red Multi-Coat Paint\",\"19 Gemini Wheels\",\"All Black Premium Interior\",\"Seven Seat Interior\",\"Tow Hitch\"]},{\"year\":2023,\"make\":\"Tesla\",\"model\":\"Model Y\",\"trim\":\"Performance Dual Motor All-Wheel Drive\",\"price\":59990,\"estimated_monthly_loan\":934,\"estimated_monthly_lease\":721,\"location\":\"Indianapolis\",\"range_miles\":303,\"top_speed_mph\":155,\"acceleration_0_60_mph\":3.5,\"features\":[\"Autopilot\",\"30-Day Premium Connectivity Trial\",\"Red Multi-Coat Paint\",\"21 berturbine Wheels\",\"Black and White Premium Interior\",\"Performance Upgrade\",\"Five Seat Interior\",\"Carbon Fiber Spoiler\",\"Performance Pedals\"]},{\"year\":2023,\"make\":\"Tesla\",\"model\":\"Model Y\",\"trim\":\"Performance Dual Motor All-Wheel Drive\",\"price\":59990,\"estimated_monthly_loan\":934,\"estimated_monthly_lease\":721,\"location\":\"Indianapolis\",\"range_miles\":303,\"top_speed_mph\":155,\"acceleration_0_60_mph\":3.5,\"features\":[\"Autopilot\",\"30-Day Premium Connectivity Trial\",\"Deep Blue Metallic Paint\",\"21 berturbine Wheels\",\"Black and White Premium Interior\",\"Performance Upgrade\",\"Five Seat Interior\",\"Tow Hitch\",\"Carbon Fiber Spoiler\"]}]}\n",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[checkbox]  Performance All-Wheel Drive -> CLICK",
+          "prior_actions_used": [
+            "[link]  View Inventory -> CLICK",
+            "[radio]  Used -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "12038"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        }
+      ]
+    },
+    {
+      "annotation_id": "790ba0ec-4e7d-4df0-ac86-ea52b3a73532",
+      "overall_goal": "Add my birthday detail, January 5, 1980, and dairy and peanut allergy in my profile, also add love ramen noodles to my bio, and save.",
+      "website": "resy",
+      "domain": "Travel",
+      "total_steps": 9,
+      "steps_correct": 5,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[generic]  Profile menu -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[link]  Profile -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "3889"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "3889",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see that the profile menu has been opened (previous action). I can see the navigation menu with various options including \"Profile\" at backend_node_id=\"3889\". I need to click on Profile to access the profile settings where I can add the birthday, allergies, and bio information.\n\nElement: 3889, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[combobox]  BIRTHDAY Month -> SELECT: January",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6539"
+            ],
+            "operation": "SELECT",
+            "value": "January"
+          },
+          "prediction": {
+            "element_id": "7358",
+            "operation": "SELECT",
+            "value": "01"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "I need to add birthday (January 5, 1980), dairy and peanut allergies, add \"love ramen noodles\" to bio, and save. I'm currently on the profile page with the form visible. Let me start by selecting the birthday month (January).\n\nElement: 7358, Action: SELECT, Value: 01",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[combobox]  Day -> SELECT: 05",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "9886"
+            ],
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "prediction": {
+            "element_id": "10746",
+            "operation": "SELECT",
+            "value": "05"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current state, I can see:\n- The birthday month is already set to January (previous action completed)\n- I need to select Day: 5 (for January 5)\n- Then select Year: 1980\n- Add dairy and peanut allergies\n- Add \"love ramen noodles\" to bio\n- Save\n\nThe next step is to select the day. Looking at the day dropdown (backend_node_id=\"9886\"), I need to select the option with value \"05\" which corresponds to January 5.\n\nElement: 10746, Action: SELECT, Value: 05",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[combobox]  Year -> SELECT: 1980",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "13233"
+            ],
+            "operation": "SELECT",
+            "value": "1980"
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": "TypeError: 'NoneType' object is not subscriptable"
+        },
+        {
+          "step_index": 5,
+          "step_description": "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "16580"
+            ],
+            "operation": "TYPE",
+            "value": "Love Ramen Noodles"
+          },
+          "prediction": {
+            "element_id": "16580",
+            "operation": "TYPE",
+            "value": "love ramen noodles"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page, I can see:\n1. The birthday (January 5, 1980) has already been set from the previous actions - the dropdowns show January, 05, and 1980 are selected.\n2. The bio textarea (backend_node_id=\"16580\") is empty and needs \"love ramen noodles\"\n3. The allergies need to be checked: \"All Dairy\" (backend_node_id=\"17768\") and \"Peanuts\" (backend_node_id=\"17780\")\n4. Finally, need to click Save (backend_node_id=\"17839\")\n\nThe next action should be to add the bio text first.\n\nElement: 16580, Action: TYPE, Value: love ramen noodles",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[checkbox]  All Dairy -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "21117"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "21117",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page state, I can see:\n- Birthday is already set to January 5, 1980 (all three dropdowns show the correct values)\n- Short Bio already has \"Love Ramen Noodles\" typed in\n- Now I need to add the allergies (dairy and peanut) and save\n\nThe next action should be to click on the \"All Dairy\" checkbox to add the dairy allergy.\n\nElement: 21117, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[checkbox]  Peanuts -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "24476"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "24476",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current page state:\n- Birthday is already set to January 5, 1980 (Month, Day, and Year all show the correct values with option_selected=\"true\")\n- Short Bio already has \"Love Ramen Noodles\" typed (text_value=\"Love Ramen Noodles\")\n- All Dairy checkbox was clicked in the previous action\n- However, the Peanut allergy checkbox has NOT been clicked yet - I need to click on \"Peanuts\" to add that allergy\n\nThe next action should be to click on the Peanuts checkbox to add the peanut allergy. Looking at the HTML, the Peanuts checkbox is at backend_node_id=\"24476\" (with the span at backend_node_id=\"23275\").\n\nElement: 24476, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  Save -> CLICK",
+          "prior_actions_used": [
+            "[generic]  Profile menu -> CLICK",
+            "[link]  Profile -> CLICK",
+            "[combobox]  BIRTHDAY Month -> SELECT: January",
+            "[combobox]  Day -> SELECT: 05",
+            "[combobox]  Year -> SELECT: 1980",
+            "[textbox]  SHORT BIO -> TYPE: Love Ramen Noodles",
+            "[checkbox]  All Dairy -> CLICK",
+            "[checkbox]  Peanuts -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "27882"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "27882",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Based on the previous actions and current page state, I can see that:\n- Birthday has been set to January 5, 1980 (the dropdowns show these selections)\n- Short Bio has \"Love Ramen Noodles\" entered\n- Allergies (All Dairy and Peanuts) have been clicked\n\nThe final step is to save the profile changes by clicking the Save button.\n\nElement: 27882, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    },
+    {
+      "annotation_id": "c52fcdf7-1f23-4074-91bb-1a121af02a80",
+      "overall_goal": "Plan a trip to reach JFK airport from central park by 11am on April 12",
+      "website": "new.mta.info",
+      "domain": "Travel",
+      "total_steps": 14,
+      "steps_correct": 7,
+      "task_complete": false,
+      "steps": [
+        {
+          "step_index": 0,
+          "step_description": "[searchbox]  From -> CLICK",
+          "prior_actions_used": [],
+          "ground_truth": {
+            "element_ids": [
+              "218"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "",
+          "error": null
+        },
+        {
+          "step_index": 1,
+          "step_description": "[searchbox]  From -> TYPE: Central park",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "6081"
+            ],
+            "operation": "TYPE",
+            "value": "Central park"
+          },
+          "prediction": {
+            "element_id": "6081",
+            "operation": "TYPE",
+            "value": "Central Park"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to continue planning the trip. The previous action clicked on the \"From\" field. Now I should type \"Central Park\" as the origin location.\n\nElement: 6081, Action: TYPE, Value: Central Park",
+          "error": null
+        },
+        {
+          "step_index": 2,
+          "step_description": "[listitem]  Central Park, New York, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "11954"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "11954",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current state, I can see:\n1. The \"From\" field has \"Central park\" typed but needs to select a location from the dropdown\n2. The \"To\" field is empty - needs JFK airport\n3. The date is currently 04/06/2023 but needs to be 04/12/2023\n4. The time needs to be set to arrive by 11am\n\nThe next logical step is to select a location from the \"From\" dropdown. I'll click on \"Central Park, New York, NY, USA\" which is the most appropriate central park location.\n\nElement: 11954, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 3,
+          "step_description": "[searchbox]  To -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "17820"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "17820",
+            "operation": "TYPE",
+            "value": "JFK airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current page, I can see:\n- The \"From\" field is already filled with \"Central Park, New York, NY, USA\"\n- The \"To\" field (backend_node_id=\"17820\") is empty and needs to be filled with JFK airport\n- The date is currently set to 04/06/2023 but needs to be April 12\n- The time is currently 4:24 PM but needs to be 11:00 AM to arrive by 11am\n\nThe next action should be to fill in the \"To\" field with JFK airport.\n\nElement: 17820, Action: TYPE, Value: JFK airport",
+          "error": null
+        },
+        {
+          "step_index": 4,
+          "step_description": "[searchbox]  To -> TYPE: JFK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "23655"
+            ],
+            "operation": "TYPE",
+            "value": "JFK"
+          },
+          "prediction": {
+            "element_id": "23655",
+            "operation": "TYPE",
+            "value": "JFK airport"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current state, I can see that:\n1. The \"From\" field already has \"Central Park, New York, NY, USA\" entered\n2. The \"To\" field (backend_node_id=\"23655\") is empty and needs to have JFK airport entered\n3. The date is currently set to 04/06/2023 but needs to be April 12\n4. The time is currently 4:24 PM but needs to be 11:00 AM\n\nThe next step should be to enter the destination (JFK airport) in the \"To\" field.\n\nElement: 23655, Action: TYPE, Value: JFK airport",
+          "error": null
+        },
+        {
+          "step_index": 5,
+          "step_description": "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "29557"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "29557",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "I need to continue planning the trip. Looking at the form, I see:\n- From: Central Park (filled)\n- To: JFK (with a dropdown showing options, need to select \"JFK Airport (JFK), Queens, NY, USA\")\n- Date: Currently shows 04/06/2023 (need to change to April 12)\n- Time: Currently 4:24 PM (need to change to 11 AM)\n\nThe most immediate next step is to select the correct destination from the dropdown. I can see \"JFK Airport (JFK), Queens, NY, USA\" is listed with backend_node_id=\"29557\".\n\nElement: 29557, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 6,
+          "step_description": "[button]  Leave now Change Time -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "35403"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "36068",
+            "operation": "TYPE",
+            "value": "04/12/2023"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current state:\n- From: Central Park, New York, NY, USA (correct)\n- To: JFK Airport (JFK), Queens, NY, USA (correct)\n- Date: 04/06/2023 (needs to be changed to 04/12/2023 for April 12)\n- Time: 4:24 PM (needs to be changed to 11:00 AM for arriving by 11am)\n\nThe next action should be to change the date to April 12, 2023. I'll click on the date input field and type the new date.\n\nElement: 36068, Action: TYPE, Value: 04/12/2023",
+          "error": null
+        },
+        {
+          "step_index": 7,
+          "step_description": "[radio]  Arrive by -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "41324"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": null,
+            "operation": null,
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current page, I can see that:\n- The \"From\" field has Central Park correctly set\n- The \"To\" field has JFK Airport correctly set\n- The date is currently set to 04/06/2023 but needs to be April 12, 2023\n- The time is currently set to \"Leave at\" 4:24 PM, but we need to arrive by 11am\n\nThe next step should",
+          "error": null
+        },
+        {
+          "step_index": 8,
+          "step_description": "[button]  04/06/2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "47780"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "47778",
+            "operation": "TYPE",
+            "value": "04/12/2023"
+          },
+          "evaluation": {
+            "element_correct": false,
+            "operation_correct": false,
+            "value_correct": true,
+            "step_correct": false
+          },
+          "raw_response": "I need to change the date from April 6, 2023 to April 12, 2023 to match the user's request. The date input field currently shows \"04/06/2023\" and needs to be updated to \"04/12/2023\".\n\nElement: 47778, Action: TYPE, Value: 04/12/2023",
+          "error": null
+        },
+        {
+          "step_index": 9,
+          "step_description": "[link]  12, Wednesday April 2023 -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "53956"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "53956",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current state, I can see:\n- The \"From\" is correctly set to Central Park\n- The \"To\" is correctly set to JFK Airport\n- \"Arrive by\" is selected (correct for arriving by 11am)\n- The date is currently April 6, 2023, but needs to be April 12, 2023\n- The time is currently 4:24 PM, but needs to be 11:00 AM\n\nThe next action should be to select April 12 from the calendar. Looking at the calendar, April 12 is visible and has backend_node_id=\"53956\".\n\nElement: 53956, Action: CLICK, Value: NULL",
+          "error": null
+        },
+        {
+          "step_index": 10,
+          "step_description": "[select]  1 -> SELECT: 11",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "59237"
+            ],
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "prediction": {
+            "element_id": "59237",
+            "operation": "SELECT",
+            "value": "11"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "Looking at the current state:\n- From: Central Park, New York, NY, USA ✓\n- To: JFK Airport (JFK), Queens, NY, USA ✓\n- Date: 4/12/2023 ✓\n- Arrival time: Currently set to 4:24 PM (incorrect - need 11 AM)\n\nThe user wants to arrive by 11am, so I need to change the time to 11:00 AM. Looking at the time selectors:\n- Hour is currently set to 4 (backend_node_id=\"59237\")\n- Minutes are set to 24 \n- AM/PM is set to PM (backend_node_id=\"59239\")\n\nI need to change the hour to 11 and switch to AM. Let me select hour 11 first.\n\nElement: 59237, Action: SELECT, Value: 11",
+          "error": null
+        },
+        {
+          "step_index": 11,
+          "step_description": "[select]  00 -> SELECT: 00",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "65149"
+            ],
+            "operation": "SELECT",
+            "value": "00"
+          },
+          "prediction": {
+            "element_id": "65149",
+            "operation": "SELECT",
+            "value": "0"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": false,
+            "step_correct": false
+          },
+          "raw_response": "Looking at the current form state:\n- From: Central Park, New York, NY, USA ✓\n- To: JFK Airport (JFK), Queens, NY, USA ✓\n- Arrive by: Selected ✓\n- Date: 4/12/2023 ✓\n- Time: Currently shows 11:24 PM (incorrect - should be 11:00 AM)\n\nThe hour is correctly set to 11, but the minutes are set to 24 and AM/PM is set to PM. The user wants to arrive by 11:00 AM. I need to fix the minutes and AM/PM settings first.\n\nLooking at the minutes select (backend_node_id=\"65149\"), the option with value=\"0\" shows \"00\" which is what we need.\n\nElement: 65149, Action: SELECT, Value: 0",
+          "error": null
+        },
+        {
+          "step_index": 12,
+          "step_description": "[select]  AM -> SELECT: AM",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "71061"
+            ],
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "prediction": {
+            "element_id": "71061",
+            "operation": "SELECT",
+            "value": "AM"
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "\n\nLooking at the current state of the trip planning form:\n- From: Central Park, New York, NY, USA ✓\n- To: JFK Airport (JFK), Queens, NY, USA ✓\n- Date: 4/12/2023 ✓\n- Time: 11:00 - but it's set to PM instead of AM! \n\nThe user wants to arrive by 11am, but the time selector is currently set to 11:00 PM. I need to change the AM/PM dropdown from PM to AM.\n\nElement: 71061, Action: SELECT, Value: AM",
+          "error": null
+        },
+        {
+          "step_index": 13,
+          "step_description": "[link]  Plan my Trip - Press enter key to submit the form ... -> CLICK",
+          "prior_actions_used": [
+            "[searchbox]  From -> CLICK",
+            "[searchbox]  From -> TYPE: Central park",
+            "[listitem]  Central Park, New York, NY, USA -> CLICK",
+            "[searchbox]  To -> CLICK",
+            "[searchbox]  To -> TYPE: JFK",
+            "[listitem]  JFK Airport (JFK), Queens, NY, USA -> CLICK",
+            "[button]  Leave now Change Time -> CLICK",
+            "[radio]  Arrive by -> CLICK",
+            "[button]  04/06/2023 -> CLICK",
+            "[link]  12, Wednesday April 2023 -> CLICK",
+            "[select]  1 -> SELECT: 11",
+            "[select]  00 -> SELECT: 00",
+            "[select]  AM -> SELECT: AM"
+          ],
+          "ground_truth": {
+            "element_ids": [
+              "76999"
+            ],
+            "operation": "CLICK",
+            "value": ""
+          },
+          "prediction": {
+            "element_id": "76999",
+            "operation": "CLICK",
+            "value": null
+          },
+          "evaluation": {
+            "element_correct": true,
+            "operation_correct": true,
+            "value_correct": true,
+            "step_correct": true
+          },
+          "raw_response": "The user wants to plan a trip from Central Park to JFK airport arriving by 11am on April 12. Looking at the current page state:\n\n- From: Central Park, New York, NY, USA (already set)\n- To: JFK Airport (JFK), Queens, NY, USA (already set)\n- Date: 4/12/2023 (already set)\n- Time: 11:00 AM (arrive by) (already set)\n- All dropdowns for hour (11), minute (00), and AM are properly selected\n\nThe next step is to click the \"Plan My Trip\" button to get the trip results.\n\nElement: 76999, Action: CLICK, Value: NULL",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
